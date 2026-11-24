@@ -1,0 +1,13 @@
+﻿case_number,session_label,session_title,item_order,check_name,expected_value,actual_value,passed
+1,SA01,Auctions and Market Design in the age of AI,,talk_count,4,4,True
+2,SA01,Auctions and Market Design in the age of AI,1,author_names_in_order,Angela Kohlenberg|Xin Jennifer Chen|Itai Ashlagi,Angela Kohlenberg|Xin Jennifer Chen|Itai Ashlagi,True
+3,SA01,Auctions and Market Design in the age of AI,1,abstract_starts_with,Motivated by applications such as deceased-donor organ allocation,Motivated by applications such as deceased-donor organ allocation,True
+4,SA08,University Leadership Pathways for the Operations Researcher,,panel_role_count,5,5,True
+5,SA08,University Leadership Pathways for the Operations Researcher,1,role_label,Moderator Panelist,Moderator Panelist,True
+6,SA09,Healthcare Delivery Operations and Clinical Analytics,,talk_count,4,4,True
+7,SA59,"Power Grid Operations, Storage, and Large Loads",2,html_status_marker,***No Show***,***No Show***,True
+8,SA59,"Power Grid Operations, Storage, and Large Loads",5,html_status_marker,***Late Cancellation***,***Late Cancellation***,True
+9,Sunday Keynote,Omega-Rho Lecture,,room,Moscone South-153 (Upper Mezz),Moscone South-153 (Upper Mezz),True
+10,Sunday Keynote,Cynthia Dwork,,room,Moscone South-154 (Upper Mezz),Moscone South-154 (Upper Mezz),True
+11,Sunday Keynote,Philip McCord Morse Lectureship,,room,Moscone South-155 (Upper Mezz),Moscone South-155 (Upper Mezz),True
+12,,General Poster Session,,item_count,110,110,True

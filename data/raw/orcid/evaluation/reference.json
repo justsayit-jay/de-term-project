@@ -1,0 +1,1436 @@
+{
+  "program_sha256": "d0835f444974b4f5b6d86f4bda173cd356956f84311b584e0c3523ae65792a25",
+  "reviews": [
+    {
+      "source_ordinal": 138,
+      "session_code": "SB61",
+      "presentation_order": 2,
+      "title": "Case-pack allocation in e-commerce supply chains",
+      "author_order": 1,
+      "raw_name": "Myungeun Eom",
+      "raw_affiliation": "Georgia Institute of Technology, Atlanta, GA, United States",
+      "status": "verified",
+      "orcid_id": "0000-0002-0945-6253",
+      "candidate_orcids": [
+        "0000-0002-0945-6253"
+      ],
+      "reason": "Georgia Tech 연구와 학회 공저자 Toriello가 일치하고 공동 논문의 Eom 저자란에 iD가 있다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-0945-6253",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://sites.gatech.edu/myungeun-eom/",
+          "note": "Georgia Tech 연구와 학회 공저자 Toriello가 일치하고 공동 논문의 Eom 저자란에 iD가 있다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/msom.2024.1074",
+          "note": "Georgia Tech 연구와 학회 공저자 Toriello가 일치하고 공동 논문의 Eom 저자란에 iD가 있다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1698",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Myungeun+Eom%22%29+AND+affiliation-org-name%3A%22Georgia+Institute+of+Technology%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Myungeun+Eom%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 138,
+      "session_code": "SB61",
+      "presentation_order": 2,
+      "title": "Case-pack allocation in e-commerce supply chains",
+      "author_order": 2,
+      "raw_name": "Alejandro Toriello",
+      "raw_affiliation": "Georgia Tech ISyE",
+      "status": "verified",
+      "orcid_id": "0000-0002-3147-0764",
+      "candidate_orcids": [
+        "0000-0002-3147-0764"
+      ],
+      "reason": "Georgia Tech ISyE 교수 프로필과 배송 최적화 연구를 대조했고 같은 Georgia Tech 저자에게 iD가 기재됐다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-3147-0764",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://www.isye.gatech.edu/users/alejandro-toriello",
+          "note": "Georgia Tech ISyE 교수 프로필과 배송 최적화 연구를 대조했고 같은 Georgia Tech 저자에게 iD가 기재됐다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/trsc.2022.1125",
+          "note": "Georgia Tech ISyE 교수 프로필과 배송 최적화 연구를 대조했고 같은 Georgia Tech 저자에게 iD가 기재됐다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1698",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Alejandro+Toriello%22%29+AND+affiliation-org-name%3A%22Georgia+Institute+of+Technology%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Alejandro+Toriello%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 275,
+      "session_code": "SD57",
+      "presentation_order": 1,
+      "title": "Large-Scale Resilience Planning for Wildfire-Prone Electricity-System via Adaptive Robust Optimization",
+      "author_order": 1,
+      "raw_name": "Shuyi Chen",
+      "raw_affiliation": "Carnegie Mellon University, Pittsburgh, PA, United States",
+      "status": "verified",
+      "orcid_id": "0009-0005-5869-7183",
+      "candidate_orcids": [
+        "0009-0005-5869-7183"
+      ],
+      "reason": "본인 연구 페이지에 같은 iD가 있고, 전력망 복원력 공동 논문에서 Shixiang Zhu와 함께 확인된다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0009-0005-5869-7183",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://shuyiryanchen.github.io/research/",
+          "note": "본인 연구 페이지에 같은 iD가 있고, 전력망 복원력 공동 논문에서 Shixiang Zhu와 함께 확인된다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1109/tsg.2025.3642407",
+          "note": "본인 연구 페이지에 같은 iD가 있고, 전력망 복원력 공동 논문에서 Shixiang Zhu와 함께 확인된다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2469",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Shuyi+Chen%22%29+AND+affiliation-org-name%3A%22Carnegie+Mellon+University%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Shuyi+Chen%22%29&rows=12",
+          "found": 47,
+          "returned": 12
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 275,
+      "session_code": "SD57",
+      "presentation_order": 1,
+      "title": "Large-Scale Resilience Planning for Wildfire-Prone Electricity-System via Adaptive Robust Optimization",
+      "author_order": 2,
+      "raw_name": "Shixiang Woody Zhu",
+      "raw_affiliation": "Carnegie Mellon University",
+      "status": "verified",
+      "orcid_id": "0000-0002-2241-6096",
+      "candidate_orcids": [
+        "0000-0002-2241-6096"
+      ],
+      "reason": "CMU 프로필의 Shixiang (Woody) Zhu 표기와 Shuyi Chen의 공동 논문 저자란을 대조했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-2241-6096",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://www.andrew.cmu.edu/user/shixianz/",
+          "note": "CMU 프로필의 Shixiang (Woody) Zhu 표기와 Shuyi Chen의 공동 논문 저자란을 대조했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1145/3711896.3736895",
+          "note": "CMU 프로필의 Shixiang (Woody) Zhu 표기와 Shuyi Chen의 공동 논문 저자란을 대조했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2469",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Shixiang+Woody+Zhu%22+OR+given-and-family-names%3A%22Shixiang+Zhu%22%29+AND+affiliation-org-name%3A%22Carnegie+Mellon+University%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Shixiang+Woody+Zhu%22+OR+given-and-family-names%3A%22Shixiang+Zhu%22%29&rows=12",
+          "found": 3,
+          "returned": 3
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 275,
+      "session_code": "SD57",
+      "presentation_order": 1,
+      "title": "Large-Scale Resilience Planning for Wildfire-Prone Electricity-System via Adaptive Robust Optimization",
+      "author_order": 3,
+      "raw_name": "Ramteen Sioshansi",
+      "raw_affiliation": "Carnegie Mellon University",
+      "status": "verified",
+      "orcid_id": "0000-0002-1440-0158",
+      "candidate_orcids": [
+        "0000-0002-1440-0158"
+      ],
+      "reason": "CMU 전력·에너지 분야 교수 프로필과 에너지 저장 논문 저자란의 iD를 대조했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-1440-0158",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://www.ece.cmu.edu/directory/bios/Ramteen%20Sioshansi.html",
+          "note": "CMU 전력·에너지 분야 교수 프로필과 에너지 저장 논문 저자란의 iD를 대조했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1038/s41560-023-01340-6",
+          "note": "CMU 전력·에너지 분야 교수 프로필과 에너지 저장 논문 저자란의 iD를 대조했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2469",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Ramteen+Sioshansi%22+OR+given-and-family-names%3A%22Ramteen+Sioshansi%22%29+AND+affiliation-org-name%3A%22Carnegie+Mellon+University%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Ramteen+Sioshansi%22+OR+given-and-family-names%3A%22Ramteen+Sioshansi%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 335,
+      "session_code": "SE51",
+      "presentation_order": 2,
+      "title": "An Extreme Value Perspective on Learning Stress Laws",
+      "author_order": 1,
+      "raw_name": "Anand Deo",
+      "raw_affiliation": "Decision Sciences, Indian Institute of Management Bangalore, Bangalore, India",
+      "status": "verified",
+      "orcid_id": "0000-0003-3639-776X",
+      "candidate_orcids": [
+        "0000-0003-3639-776X"
+      ],
+      "reason": "IIM Bangalore Decision Sciences 교수의 꼬리위험 연구 및 중요도 샘플링 논문 저자 iD가 일치한다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0003-3639-776X",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://www.iimb.ac.in/user/244/anand-deo",
+          "note": "IIM Bangalore Decision Sciences 교수의 꼬리위험 연구 및 중요도 샘플링 논문 저자 iD가 일치한다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/opre.2021.0331",
+          "note": "IIM Bangalore Decision Sciences 교수의 꼬리위험 연구 및 중요도 샘플링 논문 저자 iD가 일치한다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1031",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Anand+Deo%22%29+AND+affiliation-org-name%3A%22Indian+Institute+of+Management+Bangalore%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Anand+Deo%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 335,
+      "session_code": "SE51",
+      "presentation_order": 2,
+      "title": "An Extreme Value Perspective on Learning Stress Laws",
+      "author_order": 2,
+      "raw_name": "Mantu Gupta",
+      "raw_affiliation": "Indian Institute of Management Bangalore",
+      "status": "candidate",
+      "orcid_id": null,
+      "candidate_orcids": [
+        "0009-0000-2110-4720"
+      ],
+      "reason": "IIM Bangalore Decision Sciences 박사과정 후보가 있으나, 공개 ORCID에 성과가 없고 Anand Deo와 쓴 스트레스 법칙 연구 등록에도 Gupta의 iD가 없다.",
+      "evidence": [
+        {
+          "kind": "researcher_profile",
+          "url": "https://www.iimb.ac.in/node/12142",
+          "note": "IIM Bangalore Decision Sciences 박사과정 후보가 있으나, 공개 ORCID에 성과가 없고 Anand Deo와 쓴 스트레스 법칙 연구 등록에도 Gupta의 iD가 없다."
+        },
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0009-0000-2110-4720",
+          "note": "IIM Bangalore의 박사과정으로 기재. 공개 성과 없음."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.2139/ssrn.7277018",
+          "note": "공동 연구의 저자 메타데이터에 iD 미기재."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1031",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Mantu+Gupta%22%29+AND+affiliation-org-name%3A%22Indian+Institute+of+Management+Bangalore%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Mantu+Gupta%22%29&rows=12",
+          "found": 3,
+          "returned": 3
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 461,
+      "session_code": "MB34",
+      "presentation_order": 5,
+      "title": "Function-free Optimization via Comparison Oracles",
+      "author_order": 1,
+      "raw_name": "Zikai Xiong",
+      "raw_affiliation": "Northwestern University, Evanston, IL, United States",
+      "status": "verified",
+      "orcid_id": "0000-0003-3025-7846",
+      "candidate_orcids": [
+        "0000-0003-3025-7846"
+      ],
+      "reason": "Northwestern 연구자의 MIT 이력, Robert Freund와의 최적화 연구, SIAM 논문의 저자 iD를 대조했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0003-3025-7846",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://zikaixiong.github.io/",
+          "note": "Northwestern 연구자의 MIT 이력, Robert Freund와의 최적화 연구, SIAM 논문의 저자 iD를 대조했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1137/22m1519286",
+          "note": "Northwestern 연구자의 MIT 이력, Robert Freund와의 최적화 연구, SIAM 논문의 저자 iD를 대조했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1082",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Zikai+Xiong%22%29+AND+affiliation-org-name%3A%22Northwestern+University%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Zikai+Xiong%22%29&rows=12",
+          "found": 2,
+          "returned": 2
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 461,
+      "session_code": "MB34",
+      "presentation_order": 5,
+      "title": "Function-free Optimization via Comparison Oracles",
+      "author_order": 2,
+      "raw_name": "Katya Scheinberg",
+      "raw_affiliation": "Georgia Institute of Technology",
+      "status": "verified",
+      "orcid_id": "0000-0003-3547-1841",
+      "candidate_orcids": [
+        "0000-0003-3547-1841"
+      ],
+      "reason": "Georgia Tech 및 Cornell의 최적화 연구 이력과 유한차분 기울기 추정 논문의 저자 iD가 일치한다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0003-3547-1841",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://sites.gatech.edu/katya-scheinberg/",
+          "note": "Georgia Tech 및 Cornell의 최적화 연구 이력과 유한차분 기울기 추정 논문의 저자 iD가 일치한다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/ijoc.2022.1218",
+          "note": "Georgia Tech 및 Cornell의 최적화 연구 이력과 유한차분 기울기 추정 논문의 저자 iD가 일치한다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1082",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Katya+Scheinberg%22+OR+given-and-family-names%3A%22Katya+Scheinberg%22%29+AND+affiliation-org-name%3A%22Georgia+Institute+of+Technology%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Katya+Scheinberg%22+OR+given-and-family-names%3A%22Katya+Scheinberg%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 464,
+      "session_code": "MB37",
+      "presentation_order": 5,
+      "title": "Explaining LLM Rankings with Human-Interpretable Concept Axes",
+      "author_order": 1,
+      "raw_name": "Yunxin Sang",
+      "raw_affiliation": "University of Texas at Austin, Austin, TX, United States",
+      "status": "verified",
+      "orcid_id": "0009-0002-4521-5796",
+      "candidate_orcids": [
+        "0009-0002-4521-5796"
+      ],
+      "reason": "UT Austin McCombs 박사과정, Yan Leng과 함께 쓴 LLM 보정 논문, 저자별 iD를 교차 확인했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0009-0002-4521-5796",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://sangyx.com/",
+          "note": "UT Austin McCombs 박사과정, Yan Leng과 함께 쓴 LLM 보정 논문, 저자별 iD를 교차 확인했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/mksc.2024.0983",
+          "note": "UT Austin McCombs 박사과정, Yan Leng과 함께 쓴 LLM 보정 논문, 저자별 iD를 교차 확인했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3274",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Yunxin+Sang%22%29+AND+affiliation-org-name%3A%22University+of+Texas+at+Austin%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Yunxin+Sang%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 464,
+      "session_code": "MB37",
+      "presentation_order": 5,
+      "title": "Explaining LLM Rankings with Human-Interpretable Concept Axes",
+      "author_order": 2,
+      "raw_name": "Yan Leng",
+      "raw_affiliation": "University of Texas at Austin",
+      "status": "verified",
+      "orcid_id": "0000-0002-7084-2700",
+      "candidate_orcids": [
+        "0000-0002-7084-2700"
+      ],
+      "reason": "UT Austin의 Yan Leng과 행동 데이터 논문의 저자 iD를 대조했다. Yunxin Sang과의 공동 LLM 논문에도 같은 iD가 있다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-7084-2700",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://ischool.utexas.edu/profiles/yan-leng",
+          "note": "UT Austin의 Yan Leng과 행동 데이터 논문의 저자 iD를 대조했다. Yunxin Sang과의 공동 LLM 논문에도 같은 iD가 있다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/isre.2024.1469",
+          "note": "UT Austin의 Yan Leng과 행동 데이터 논문의 저자 iD를 대조했다. Yunxin Sang과의 공동 LLM 논문에도 같은 iD가 있다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3274",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Yan+Leng%22%29+AND+affiliation-org-name%3A%22University+of+Texas+at+Austin%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Yan+Leng%22%29&rows=12",
+          "found": 24,
+          "returned": 12
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 653,
+      "session_code": "ME19",
+      "presentation_order": 1,
+      "title": "Degradation-Aware Workload Allocation and Maintenance Scheduling for Fleet Operations",
+      "author_order": 1,
+      "raw_name": "Ying Fu",
+      "raw_affiliation": "University of Wisconsin-Madison, Madison, WI, United States",
+      "status": "verified",
+      "orcid_id": "0000-0001-7938-9669",
+      "candidate_orcids": [
+        "0000-0001-7938-9669"
+      ],
+      "reason": "UW–Madison 연구실의 열화 예측 박사과정 연구자와 같은 팀 Huh·Liu의 IEEE 논문에서 이름·연구·iD가 일치한다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0001-7938-9669",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://kaibo.ie.wisc.edu/people.html",
+          "note": "UW–Madison 연구실의 열화 예측 박사과정 연구자와 같은 팀 Huh·Liu의 IEEE 논문에서 이름·연구·iD가 일치한다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1109/tase.2025.3530845",
+          "note": "UW–Madison 연구실의 열화 예측 박사과정 연구자와 같은 팀 Huh·Liu의 IEEE 논문에서 이름·연구·iD가 일치한다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2832",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Ying+Fu%22%29+AND+affiliation-org-name%3A%22University+of+Wisconsin-Madison%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Ying+Fu%22%29&rows=12",
+          "found": 126,
+          "returned": 12
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 795,
+      "session_code": "TB32",
+      "presentation_order": 3,
+      "title": "Optimization over Trained Neural Networks: Going Large with Gradient-Based Algorithms",
+      "author_order": 1,
+      "raw_name": "Thiago Serra",
+      "raw_affiliation": "University of Iowa, Iowa City, IA, United States",
+      "status": "verified",
+      "orcid_id": "0000-0001-8096-9804",
+      "candidate_orcids": [
+        "0000-0001-8096-9804"
+      ],
+      "reason": "Iowa 연구자의 최적화 연구 이력과 단독 논문 When Lift-and-Project Cuts Are Different의 저자 iD를 대조했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0001-8096-9804",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://thiagoserra.com/",
+          "note": "Iowa 연구자의 최적화 연구 이력과 단독 논문 When Lift-and-Project Cuts Are Different의 저자 iD를 대조했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/ijoc.2019.0943",
+          "note": "Iowa 연구자의 최적화 연구 이력과 단독 논문 When Lift-and-Project Cuts Are Different의 저자 iD를 대조했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2059",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Thiago+Serra%22%29+AND+affiliation-org-name%3A%22University+of+Iowa%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Thiago+Serra%22%29&rows=12",
+          "found": 4,
+          "returned": 4
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 795,
+      "session_code": "TB32",
+      "presentation_order": 3,
+      "title": "Optimization over Trained Neural Networks: Going Large with Gradient-Based Algorithms",
+      "author_order": 2,
+      "raw_name": "Jiatai Tong",
+      "raw_affiliation": "Northwestern University",
+      "status": "unresolved",
+      "orcid_id": null,
+      "candidate_orcids": [],
+      "reason": "동일한 신경망 최적화 연구와 네 공저자를 확인했다. 정확한 이름에 대한 ORCID 검색 결과는 0건이며 특정 iD를 확인하지 못했다.",
+      "evidence": [
+        {
+          "kind": "researcher_profile",
+          "url": "https://optimization-online.org/2026/01/optimization-over-trained-neural-networks-going-large-with-gradient-based-algorithms/",
+          "note": "동일한 신경망 최적화 연구와 네 공저자를 확인했다. 정확한 이름에 대한 ORCID 검색 결과는 0건이며 특정 iD를 확인하지 못했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2059",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Jiatai+Tong%22%29+AND+affiliation-org-name%3A%22Northwestern+University%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Jiatai+Tong%22%29&rows=12",
+          "found": 0,
+          "returned": 0
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 795,
+      "session_code": "TB32",
+      "presentation_order": 3,
+      "title": "Optimization over Trained Neural Networks: Going Large with Gradient-Based Algorithms",
+      "author_order": 3,
+      "raw_name": "Yilin Zhu",
+      "raw_affiliation": "University of Iowa",
+      "status": "verified",
+      "orcid_id": "0000-0003-0745-5182",
+      "candidate_orcids": [
+        "0000-0003-0745-5182"
+      ],
+      "reason": "Iowa 수학과 소속 및 학회 공저자 Samuel Burer가 일치하는 논문의 Zhu 저자란에 iD가 있다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0003-0745-5182",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://math.uiowa.edu/people/yilin-zhu",
+          "note": "Iowa 수학과 소속 및 학회 공저자 Samuel Burer가 일치하는 논문의 Zhu 저자란에 iD가 있다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/ijoc.2024.0815",
+          "note": "Iowa 수학과 소속 및 학회 공저자 Samuel Burer가 일치하는 논문의 Zhu 저자란에 iD가 있다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2059",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Yilin+Zhu%22%29+AND+affiliation-org-name%3A%22University+of+Iowa%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Yilin+Zhu%22%29&rows=12",
+          "found": 55,
+          "returned": 12
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 795,
+      "session_code": "TB32",
+      "presentation_order": 3,
+      "title": "Optimization over Trained Neural Networks: Going Large with Gradient-Based Algorithms",
+      "author_order": 4,
+      "raw_name": "Samuel Burer",
+      "raw_affiliation": "University of Iowa",
+      "status": "verified",
+      "orcid_id": "0000-0001-5886-458X",
+      "candidate_orcids": [
+        "0000-0001-5886-458X"
+      ],
+      "reason": "Iowa 경영분석 소속과 SIAM 논문 저자란의 iD를 확인했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0001-5886-458X",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://sburer.github.io/",
+          "note": "Iowa 경영분석 소속과 SIAM 논문 저자란의 iD를 확인했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1137/23m1545136",
+          "note": "Iowa 경영분석 소속과 SIAM 논문 저자란의 iD를 확인했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2059",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Samuel+Burer%22%29+AND+affiliation-org-name%3A%22University+of+Iowa%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Samuel+Burer%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 875,
+      "session_code": "TC52",
+      "presentation_order": 5,
+      "title": "Can Price Discrimination be Progressive?",
+      "author_order": 1,
+      "raw_name": "Enfeng Xing",
+      "raw_affiliation": "Tianjin University, Tianjin, China, People's Republic of",
+      "status": "verified",
+      "orcid_id": "0000-0002-5981-897X",
+      "candidate_orcids": [
+        "0000-0002-5981-897X"
+      ],
+      "reason": "톈진대 연구 포털에 등록된 가격 결정 논문의 제목·저자 조합이 출판사 등록과 일치하고 Xing에게 iD가 명시됐다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-5981-897X",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://tju.elsevierpure.com/en/publications/behavior-based-pricing-with-exclusivity-seeking-and-strategic-con-2/",
+          "note": "톈진대 연구 포털에 등록된 가격 결정 논문의 제목·저자 조합이 출판사 등록과 일치하고 Xing에게 iD가 명시됐다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1016/j.omega.2025.103437",
+          "note": "톈진대 연구 포털에 등록된 가격 결정 논문의 제목·저자 조합이 출판사 등록과 일치하고 Xing에게 iD가 명시됐다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=697",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Enfeng+Xing%22%29+AND+affiliation-org-name%3A%22Tianjin+University%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Enfeng+Xing%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 875,
+      "session_code": "TC52",
+      "presentation_order": 5,
+      "title": "Can Price Discrimination be Progressive?",
+      "author_order": 2,
+      "raw_name": "Max Biggs",
+      "raw_affiliation": "University of Virginia",
+      "status": "verified",
+      "orcid_id": "0000-0002-8185-7385",
+      "candidate_orcids": [
+        "0000-0002-8185-7385"
+      ],
+      "reason": "UVA Darden 교수 및 최적화 연구를 확인했다. ORCID의 UVA 이력과 랜덤 포리스트 최적화 논문의 저자 iD가 일치한다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-8185-7385",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://www.darden.virginia.edu/faculty-research/directory/max-biggs",
+          "note": "UVA Darden 교수 및 최적화 연구를 확인했다. ORCID의 UVA 이력과 랜덤 포리스트 최적화 논문의 저자 iD가 일치한다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1111/poms.13877",
+          "note": "UVA Darden 교수 및 최적화 연구를 확인했다. ORCID의 UVA 이력과 랜덤 포리스트 최적화 논문의 저자 iD가 일치한다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=697",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Max+Biggs%22%29+AND+affiliation-org-name%3A%22University+of+Virginia%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Max+Biggs%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 875,
+      "session_code": "TC52",
+      "presentation_order": 5,
+      "title": "Can Price Discrimination be Progressive?",
+      "author_order": 3,
+      "raw_name": "Titing Cui",
+      "raw_affiliation": "University of Tulsa",
+      "status": "verified",
+      "orcid_id": "0000-0003-3040-2302",
+      "candidate_orcids": [
+        "0000-0003-3040-2302"
+      ],
+      "reason": "Tulsa 소속과 학회 공저자 Hamilton을 가격 결정 공동 논문의 iD로 확인했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0003-3040-2302",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://utulsa.edu/people/titing-cui/",
+          "note": "Tulsa 소속과 학회 공저자 Hamilton을 가격 결정 공동 논문의 iD로 확인했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/opre.2022.0490",
+          "note": "Tulsa 소속과 학회 공저자 Hamilton을 가격 결정 공동 논문의 iD로 확인했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=697",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Titing+Cui%22%29+AND+affiliation-org-name%3A%22University+of+Tulsa%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Titing+Cui%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 875,
+      "session_code": "TC52",
+      "presentation_order": 5,
+      "title": "Can Price Discrimination be Progressive?",
+      "author_order": 4,
+      "raw_name": "Michael Hamilton",
+      "raw_affiliation": "University of Pittsburgh",
+      "status": "verified",
+      "orcid_id": "0000-0002-4671-395X",
+      "candidate_orcids": [
+        "0000-0002-4671-395X"
+      ],
+      "reason": "Pittsburgh 시기의 Michael L. Hamilton, 학회 공저자 Titing Cui 및 가격 결정 공동 논문의 저자 iD를 확인했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-4671-395X",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://baruch.cuny.edu/profiles/faculty/Michael-Hamilton",
+          "note": "Pittsburgh 시기의 Michael L. Hamilton, 학회 공저자 Titing Cui 및 가격 결정 공동 논문의 저자 iD를 확인했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/opre.2022.0490",
+          "note": "Pittsburgh 시기의 Michael L. Hamilton, 학회 공저자 Titing Cui 및 가격 결정 공동 논문의 저자 iD를 확인했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=697",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Michael+Hamilton%22%29+AND+affiliation-org-name%3A%22University+of+Pittsburgh%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Michael+Hamilton%22%29&rows=12",
+          "found": 21,
+          "returned": 12
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 934,
+      "session_code": "TD50",
+      "presentation_order": 1,
+      "title": "The Limit of Concave Optimal Transport",
+      "author_order": 1,
+      "raw_name": "Yash Kanoria",
+      "raw_affiliation": "Columbia Business School, New York, NY, United States",
+      "status": "verified",
+      "orcid_id": "0000-0002-7221-357X",
+      "candidate_orcids": [
+        "0000-0002-7221-357X"
+      ],
+      "reason": "Columbia Business School 소속과 동적 매칭 논문에서 저자별 iD를 대조했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-7221-357X",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://business.columbia.edu/faculty/people/yash-kanoria",
+          "note": "Columbia Business School 소속과 동적 매칭 논문에서 저자별 iD를 대조했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/mnsc.2019.3469",
+          "note": "Columbia Business School 소속과 동적 매칭 논문에서 저자별 iD를 대조했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2601",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Yash+Kanoria%22%29+AND+affiliation-org-name%3A%22Columbia+Business+School%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Yash+Kanoria%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 1048,
+      "session_code": "WA43",
+      "presentation_order": 1,
+      "title": "Reliable AI Policy Selection",
+      "author_order": 1,
+      "raw_name": "Evelyn Xiao-Yue Gong",
+      "raw_affiliation": "Carnegie Mellon University, Pittsburgh, PA, United States",
+      "status": "verified",
+      "orcid_id": "0000-0002-4647-3941",
+      "candidate_orcids": [
+        "0000-0002-4647-3941"
+      ],
+      "reason": "CMU 연구자 CV의 논문에서 Xiao-Yue Gong 표기로 같은 iD가 기재됐다. ORCID에도 Evelyn Xiao-Yue Gong과 CMU가 기재됐다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-4647-3941",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://evelyngongcmu.github.io/Evelyn%20Gong_files/CV_Gong_2026.pdf",
+          "note": "CMU 연구자 CV의 논문에서 Xiao-Yue Gong 표기로 같은 iD가 기재됐다. ORCID에도 Evelyn Xiao-Yue Gong과 CMU가 기재됐다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1287/mnsc.2023.4947",
+          "note": "CMU 연구자 CV의 논문에서 Xiao-Yue Gong 표기로 같은 iD가 기재됐다. ORCID에도 Evelyn Xiao-Yue Gong과 CMU가 기재됐다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1309",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Evelyn+Xiao-Yue+Gong%22+OR+given-and-family-names%3A%22Xiao-Yue+Gong%22+OR+given-and-family-names%3A%22Evelyn+Gong%22%29+AND+affiliation-org-name%3A%22Carnegie+Mellon+University%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Evelyn+Xiao-Yue+Gong%22+OR+given-and-family-names%3A%22Xiao-Yue+Gong%22+OR+given-and-family-names%3A%22Evelyn+Gong%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 1048,
+      "session_code": "WA43",
+      "presentation_order": 1,
+      "title": "Reliable AI Policy Selection",
+      "author_order": 2,
+      "raw_name": "Mark Sellke",
+      "raw_affiliation": "OpenAI",
+      "status": "verified",
+      "orcid_id": "0000-0001-9166-8185",
+      "candidate_orcids": [
+        "0000-0001-9166-8185"
+      ],
+      "reason": "IAS가 확률·통계 연구자 Mark Sellke에게 이 iD를 직접 명시한다. 연구자 사이트의 OpenAI 경력과 대조했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0001-9166-8185",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://www.ias.edu/scholars/mark-sellke",
+          "note": "IAS가 확률·통계 연구자 Mark Sellke에게 이 iD를 직접 명시한다. 연구자 사이트의 OpenAI 경력과 대조했다."
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://msellke.com/",
+          "note": "OpenAI 경력과 연구 분야를 확인했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1309",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Mark+Sellke%22%29+AND+affiliation-org-name%3A%22OpenAI%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Mark+Sellke%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 1048,
+      "session_code": "WA43",
+      "presentation_order": 1,
+      "title": "Reliable AI Policy Selection",
+      "author_order": 3,
+      "raw_name": "Rui Sun",
+      "raw_affiliation": "Stanford University",
+      "status": "unresolved",
+      "orcid_id": null,
+      "candidate_orcids": [],
+      "reason": "Stanford 통계학 박사과정의 공개 프로필에서 iD를 확인하지 못했다. Stanford가 겹치는 Avery Rui Sun은 심혈관·재료 분야의 별도 연구자다.",
+      "evidence": [
+        {
+          "kind": "researcher_profile",
+          "url": "https://profiles.stanford.edu/rui-sun",
+          "note": "Stanford 통계학 박사과정의 공개 프로필에서 iD를 확인하지 못했다. Stanford가 겹치는 Avery Rui Sun은 심혈관·재료 분야의 별도 연구자다."
+        },
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-5991-4435",
+          "note": "심혈관·재료 분야 동명이인으로 제외."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1309",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Rui+Sun%22%29+AND+affiliation-org-name%3A%22Stanford+University%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Rui+Sun%22%29&rows=12",
+          "found": 378,
+          "returned": 12
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 1052,
+      "session_code": "WA55",
+      "presentation_order": 4,
+      "title": "Restoring, Optimizing, and Evaluating Calibration in Large Language Models",
+      "author_order": 1,
+      "raw_name": "JIancong Xiao",
+      "raw_affiliation": "University of Pennsylvania, Philadelphia, PA, United States",
+      "status": "verified",
+      "orcid_id": "0009-0005-9306-0831",
+      "candidate_orcids": [
+        "0009-0005-9306-0831"
+      ],
+      "reason": "Penn 시절 지도교수 Qi Long·Weijie Su와의 LLM 선호 정렬 논문에서 Jiancong Xiao의 iD를 확인했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0009-0005-9306-0831",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://jiancongxiao.github.io/",
+          "note": "Penn 시절 지도교수 Qi Long·Weijie Su와의 LLM 선호 정렬 논문에서 Jiancong Xiao의 iD를 확인했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1214/26-aos2643",
+          "note": "Penn 시절 지도교수 Qi Long·Weijie Su와의 LLM 선호 정렬 논문에서 Jiancong Xiao의 iD를 확인했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2218",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22JIancong+Xiao%22%29+AND+affiliation-org-name%3A%22University+of+Pennsylvania%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22JIancong+Xiao%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 1102,
+      "session_code": "WB53",
+      "presentation_order": 2,
+      "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers Pull Drivers Pull Drivers",
+      "author_order": 1,
+      "raw_name": "Dilek Günneç",
+      "raw_affiliation": "Ozyegin University, Istanbul, Turkey",
+      "status": "verified",
+      "orcid_id": "0000-0002-0749-2584",
+      "candidate_orcids": [
+        "0000-0002-0749-2584"
+      ],
+      "reason": "Özyeğin대 연구자와 난민 구호 논문이 일치한다. 동일한 네 공저자의 논문에서 Günneç에게 명시된 iD를 확인했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-0749-2584",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://faculty.ozyegin.edu.tr/dilekg/",
+          "note": "Özyeğin대 연구자와 난민 구호 논문이 일치한다. 동일한 네 공저자의 논문에서 Günneç에게 명시된 iD를 확인했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1177/10591478251391630",
+          "note": "Özyeğin대 연구자와 난민 구호 논문이 일치한다. 동일한 네 공저자의 논문에서 Günneç에게 명시된 iD를 확인했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5247",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Dilek+G%C3%BCnne%C3%A7%22+OR+given-and-family-names%3A%22Dilek+Gunnec%22%29+AND+affiliation-org-name%3A%22Ozyegin+University%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Dilek+G%C3%BCnne%C3%A7%22+OR+given-and-family-names%3A%22Dilek+Gunnec%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 1102,
+      "session_code": "WB53",
+      "presentation_order": 2,
+      "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers Pull Drivers Pull Drivers",
+      "author_order": 2,
+      "raw_name": "Amirreza Pashapour",
+      "raw_affiliation": "University of Bath",
+      "status": "verified",
+      "orcid_id": "0000-0002-6414-4180",
+      "candidate_orcids": [
+        "0000-0002-6414-4180"
+      ],
+      "reason": "Bath 공식 개인 프로필이 iD를 명시하고, 발표와 같은 난민 구호 논문의 저자 iD와 일치한다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-6414-4180",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://researchportal.bath.ac.uk/en/persons/amirreza-pashapour/",
+          "note": "Bath 공식 개인 프로필이 iD를 명시하고, 발표와 같은 난민 구호 논문의 저자 iD와 일치한다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1177/10591478251391630",
+          "note": "Bath 공식 개인 프로필이 iD를 명시하고, 발표와 같은 난민 구호 논문의 저자 iD와 일치한다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5247",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Amirreza+Pashapour%22%29+AND+affiliation-org-name%3A%22University+of+Bath%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Amirreza+Pashapour%22%29&rows=12",
+          "found": 1,
+          "returned": 1
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 1102,
+      "session_code": "WB53",
+      "presentation_order": 2,
+      "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers Pull Drivers Pull Drivers",
+      "author_order": 3,
+      "raw_name": "Sibel Salman",
+      "raw_affiliation": "Koc University",
+      "status": "verified",
+      "orcid_id": "0000-0001-6833-2552",
+      "candidate_orcids": [
+        "0000-0001-6833-2552"
+      ],
+      "reason": "같은 난민 구호 연구와 네 공저자 조합에서 Fatma Sibel Salman이라는 전체 이름과 iD를 확인했다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0001-6833-2552",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "institution_profile",
+          "url": "https://ie.metu.edu.tr/en/announcement/seminar-june-9-2023",
+          "note": "같은 난민 구호 연구와 네 공저자 조합에서 Fatma Sibel Salman이라는 전체 이름과 iD를 확인했다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1177/10591478251391630",
+          "note": "같은 난민 구호 연구와 네 공저자 조합에서 Fatma Sibel Salman이라는 전체 이름과 iD를 확인했다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5247",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Sibel+Salman%22+OR+given-and-family-names%3A%22F.+Sibel+Salman%22+OR+given-and-family-names%3A%22Fatma+Sibel+Salman%22%29+AND+affiliation-org-name%3A%22Koc+University%22&rows=12",
+          "found": 0,
+          "returned": 0
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Sibel+Salman%22+OR+given-and-family-names%3A%22F.+Sibel+Salman%22+OR+given-and-family-names%3A%22Fatma+Sibel+Salman%22%29&rows=12",
+          "found": 2,
+          "returned": 2
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    },
+    {
+      "source_ordinal": 1102,
+      "session_code": "WB53",
+      "presentation_order": 2,
+      "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers Pull Drivers Pull Drivers",
+      "author_order": 4,
+      "raw_name": "Eda Yucel",
+      "raw_affiliation": "TOBB University",
+      "status": "verified",
+      "orcid_id": "0000-0002-3448-1522",
+      "candidate_orcids": [
+        "0000-0002-3448-1522"
+      ],
+      "reason": "난민 구호 논문의 Eda Yücel 저자에게 명시된 iD가 별도 운항 최적화 논문에도 등장한다.",
+      "evidence": [
+        {
+          "kind": "orcid_record",
+          "url": "https://orcid.org/0000-0002-3448-1522",
+          "note": "공개 레코드와 반환 iD 확인"
+        },
+        {
+          "kind": "researcher_profile",
+          "url": "https://dergipark.org.tr/en/pub/deumffmd/article/448385",
+          "note": "난민 구호 논문의 Eda Yücel 저자에게 명시된 iD가 별도 운항 최적화 논문에도 등장한다."
+        },
+        {
+          "kind": "publisher_record",
+          "url": "https://api.crossref.org/works/10.1177/10591478251391630",
+          "note": "난민 구호 논문의 Eda Yücel 저자에게 명시된 iD가 별도 운항 최적화 논문에도 등장한다."
+        },
+        {
+          "kind": "conference_program",
+          "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5247",
+          "note": "학회 저자 표기 및 공저자 대조"
+        }
+      ],
+      "searches": [
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Eda+Yucel%22+OR+given-and-family-names%3A%22Eda+Y%C3%BCcel%22%29+AND+affiliation-org-name%3A%22TOBB+University%22&rows=12",
+          "found": 1,
+          "returned": 1
+        },
+        {
+          "url": "https://pub.orcid.org/v3.0/expanded-search/?q=%28given-and-family-names%3A%22Eda+Yucel%22+OR+given-and-family-names%3A%22Eda+Y%C3%BCcel%22%29&rows=12",
+          "found": 3,
+          "returned": 3
+        }
+      ],
+      "checked_at": "2026-11-23T20:55:37.868050+00:00"
+    }
+  ]
+}

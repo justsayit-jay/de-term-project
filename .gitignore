@@ -1,4 +1,8 @@
 .venv/
 __pycache__/
-*.py[cod]
-data/orcid/raw/
+*.pyc
+.local/
+
+# Internal handoff and working notes
+/docs/handoff.md
+/docs/notes/

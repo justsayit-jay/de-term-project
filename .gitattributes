@@ -1,0 +1,4 @@
+* text=auto
+*.pdf -text
+*.dump binary
+data/raw/**/*.html -text

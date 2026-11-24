@@ -1,0 +1,199 @@
+﻿entity,source_ordinal,session_ordinal,session_label,item_order,severity,reason,evidence
+session,1,1,,,source,empty_code,"SAS Optimization, Quantum Computing, Network Analytics, and IoT"
+session,2,2,,,source,empty_code,Teaching Business Students to Build AI Applications
+session,3,3,,,source,empty_code,Analyzing Multidimensional Data in an Interactive No Code Environment
+session,4,4,,,source,empty_code,From Optimization to Intelligence: What's New in Gurobi 14 and the Future of AI
+session,4,4,,,source,empty_room,From Optimization to Intelligence: What's New in Gurobi 14 and the Future of AI
+session,5,5,,,source,empty_code,"GAMS in Production: Python, Scaling, and Modern Optimization Workflows"
+session,5,5,,,source,empty_room,"GAMS in Production: Python, Scaling, and Modern Optimization Workflows"
+session,6,6,,,source,empty_code,Model and Solve Nonlinear Optimization Problems with Artelys Knitro
+session,7,7,,,source,empty_code,"Hexaly, Beyond Traditional MIP"
+session,8,8,,,source,empty_code,Getting Optimization into Production with AMPL: From Prototype Models to Operational Decision Systems
+session,8,8,,,source,empty_room,Getting Optimization into Production with AMPL: From Prototype Models to Operational Decision Systems
+session,9,9,,,source,empty_code,"Building Decision Intelligence of the Future: AI, GPU-accelerated Optimization, and Model Governance with FICO DecisionOps and Xpress 10.0"
+session,9,9,,,source,empty_room,"Building Decision Intelligence of the Future: AI, GPU-accelerated Optimization, and Model Governance with FICO DecisionOps and Xpress 10.0"
+session,10,10,,,source,empty_code,Open Tools and Standards for the Chance Economy
+session,11,11,,,source,empty_code,Littlefield 2.0: A Factory Management Simulation for Teaching Operations Management
+item,44,19,SA08,2,source,empty_abstract,2 - Panelist
+item,45,19,SA08,3,source,empty_abstract,3 - Panelist
+item,46,19,SA08,4,source,empty_abstract,4 - Panelist
+item,47,19,SA08,5,source,empty_abstract,5 - Panelist
+item,340,87,SB10,3,source,empty_abstract,3 - Panelist
+item,341,87,SB10,4,source,empty_abstract,4 - Panelist
+item,342,87,SB10,5,source,empty_abstract,5 - Panelist
+item,343,87,SB10,6,source,empty_abstract,6 - Panelist
+item,585,143,SB66,3,source,empty_abstract,3 - Panelist
+item,586,143,SB66,4,source,empty_abstract,4 - ***Late Cancellation**Panelist
+item,587,143,SB66,5,source,empty_abstract,5 - Panelist
+item,589,144,SB67,2,source,empty_abstract,2 - Panelist
+item,590,144,SB67,3,source,empty_abstract,3 - Panelist
+item,591,144,SB67,4,source,empty_abstract,4 - Panelist
+item,592,144,SB67,5,source,empty_abstract,5 - Panelist
+item,603,147,SB70,2,source,empty_abstract,2 - Panelist
+item,604,147,SB70,3,source,empty_abstract,3 - Panelist
+item,605,147,SB70,4,source,empty_abstract,4 - Panelist
+item,606,147,SB70,5,source,empty_abstract,5 - Panelist
+item,611,149,SB72,2,source,empty_abstract,2 - Panelist
+item,612,149,SB72,3,source,empty_abstract,3 - Panelist
+item,613,149,SB72,4,source,empty_abstract,4 - Panelist
+item,614,149,SB72,5,source,empty_abstract,5 - Panelist
+session,150,150,,,source,empty_code,Poster Competition
+session,150,150,,,source,empty_track,Poster Competition
+item,660,156,SC06,3,source,empty_abstract,3 - Panelist
+item,661,156,SC06,4,source,empty_abstract,4 - ***No Show***Panelist
+item,662,156,SC06,5,source,empty_abstract,5 - Panelist
+item,676,160,SC10,2,source,empty_abstract,2 - Panelist
+item,677,160,SC10,3,source,empty_abstract,3 - Panelist
+item,678,160,SC10,4,source,empty_abstract,4 - Panelist
+item,679,160,SC10,5,source,empty_abstract,5 - Panelist
+session,205,205,SC55,,source,session_without_items,Daniel H. Wagner Prize III Hold
+item,918,216,SC66,2,source,empty_abstract,2 - Panelist
+item,919,216,SC66,3,source,empty_abstract,3 - Panelist
+item,920,216,SC66,4,source,empty_abstract,4 - Panelist
+item,940,221,SC72,2,source,empty_abstract,2 - Panelist
+item,941,221,SC72,3,source,empty_abstract,3 - Panelist
+item,942,221,SC72,4,source,empty_abstract,4 - Panelist
+item,943,221,SC72,5,source,empty_abstract,5 - Panelist
+item,944,221,SC72,6,source,empty_abstract,6 - Panelist
+item,1149,270,SD52,3,source,empty_abstract,3 - Panelist
+item,1150,270,SD52,4,source,empty_abstract,4 - Panelist
+item,1151,270,SD52,5,source,empty_abstract,5 - Panelist
+item,1152,270,SD52,6,source,empty_abstract,6 - Panelist
+item,1207,282,SD64,2,source,empty_abstract,2 - Panelist
+item,1208,282,SD64,3,source,empty_abstract,3 - Panelist
+item,1209,282,SD64,4,source,empty_abstract,4 - Panelist
+item,1210,282,SD64,5,source,empty_abstract,5 - Panelist
+item,1211,282,SD64,6,source,empty_abstract,6 - Panelist
+item,1218,284,SD66,2,source,empty_abstract,2 - ***No Show***Panelist
+item,1219,284,SD66,3,source,empty_abstract,3 - Panelist
+item,1220,284,SD66,4,source,empty_abstract,4 - Panelist
+item,1221,284,SD66,5,source,empty_abstract,5 - Panelist
+item,1233,287,SD70,3,source,empty_abstract,3 - ***No Show***Panelist
+item,1234,287,SD70,4,source,empty_abstract,4 - Panelist
+item,1235,287,SD70,5,source,empty_abstract,5 - Panelist
+item,1297,303,SE19,2,source,empty_abstract,2 - Panelist
+item,1298,303,SE19,3,source,empty_abstract,3 - Panelist
+item,1299,303,SE19,4,source,empty_abstract,4 - Panelist
+item,1300,303,SE19,5,source,empty_abstract,5 - Panelist
+item,1305,305,SE21,1,source,empty_abstract,1 - Panelist
+item,1306,305,SE21,2,source,empty_abstract,2 - Panelist
+item,1307,305,SE21,3,source,empty_abstract,3 - Panelist
+item,1308,305,SE21,4,source,empty_abstract,4 - Panelist
+item,1346,315,SE31,2,source,empty_abstract,2 - Panelist
+item,1347,315,SE31,3,source,empty_abstract,3 - Panelist
+item,1348,315,SE31,4,source,empty_abstract,4 - Panelist
+item,1349,315,SE31,5,source,empty_abstract,5 - Panelist
+item,1350,315,SE31,6,source,empty_abstract,6 - Panelist
+item,1472,341,SE58,1,source,placeholder_text,1 - TBD
+item,1512,349,SE66,2,source,empty_abstract,2 - Panelist
+item,1513,349,SE66,3,source,empty_abstract,3 - Panelist
+item,1514,349,SE66,4,source,empty_abstract,4 - Panelist
+item,1515,349,SE66,5,source,empty_abstract,5 - Panelist
+session,356,356,,,source,empty_code,General Poster Session
+session,356,356,,,source,empty_track,General Poster Session
+item,1691,367,MA10,3,source,empty_abstract,3 - Panelist
+item,1692,367,MA10,4,source,empty_abstract,4 - Panelist
+item,1693,367,MA10,5,source,empty_abstract,5 - Panelist
+item,1694,367,MA10,6,source,empty_abstract,6 - Panelist
+item,1695,367,MA10,7,source,empty_abstract,7 - Panelist
+item,1696,367,MA10,8,source,empty_abstract,8 - Panelist
+item,1697,367,MA10,9,source,empty_abstract,9 - Panelist
+item,1698,367,MA10,10,source,empty_abstract,10 - Panelist
+item,1699,367,MA10,11,source,empty_abstract,11 - Panelist
+item,1953,426,MA70,2,source,empty_abstract,2 - Moderator Panelist
+item,1954,426,MA70,3,source,empty_abstract,3 - Panelist
+item,1955,426,MA70,4,source,empty_abstract,4 - Panelist
+item,1956,426,MA70,5,source,empty_abstract,5 - Panelist
+item,1957,426,MA70,6,source,empty_abstract,6 - Panelist
+item,1958,426,MA70,7,source,empty_abstract,7 - Panelist
+item,2001,437,MB10,2,source,empty_abstract,2 - Panelist
+item,2002,437,MB10,3,source,empty_abstract,3 - Panelist
+item,2003,437,MB10,4,source,empty_abstract,4 - Panelist
+item,2004,437,MB10,5,source,empty_abstract,5 - Panelist
+item,2050,449,MB22,1,source,empty_abstract,1 - Panelist
+item,2051,449,MB22,2,source,empty_abstract,2 - Panelist
+item,2052,449,MB22,3,source,empty_abstract,3 - Panelist
+item,2054,449,MB22,5,source,empty_abstract,5 - Panelist
+session,455,455,MB28,,source,nonconsecutive_item_numbers,[2]
+item,2131,468,MB41,2,source,empty_abstract,2 - Panelist
+item,2132,468,MB41,3,source,empty_abstract,3 - Panelist
+item,2133,468,MB41,4,source,empty_abstract,4 - Panelist
+item,2134,468,MB41,5,source,empty_abstract,5 - Panelist
+item,2189,482,MB55,2,source,empty_abstract,2 - Panelist
+item,2190,482,MB55,3,source,empty_abstract,3 - Panelist
+item,2191,482,MB55,4,source,empty_abstract,4 - Panelist
+item,2192,482,MB55,5,source,empty_abstract,5 - Panelist
+item,2232,493,MB66,1,source,empty_abstract,1 - Panelist
+item,2233,493,MB66,2,source,empty_abstract,2 - Panelist
+item,2234,493,MB66,3,source,empty_abstract,3 - Panelist
+item,2235,493,MB66,4,source,empty_abstract,4 - ***No Show***Panelist
+item,2238,494,MB67,3,source,empty_abstract,3 - Panelist
+item,2239,494,MB67,4,source,empty_abstract,4 - Panelist
+item,2240,494,MB67,5,source,empty_abstract,5 - Panelist
+item,2241,494,MB67,6,source,empty_abstract,6 - Panelist
+item,2242,495,MB68,1,source,empty_abstract,1 - Panelist
+item,2244,495,MB68,3,source,empty_abstract,3 - Panelist
+item,2245,495,MB68,4,source,empty_abstract,4 - Panelist
+item,2246,495,MB68,5,source,empty_abstract,5 - Panelist
+item,2247,495,MB68,6,source,empty_abstract,6 - Panelist
+item,2248,495,MB68,7,source,empty_abstract,7 - Panelist
+item,2249,495,MB68,8,source,empty_abstract,8 - Panelist
+item,2361,518,MC20,3,source,empty_abstract,3 - Panelist
+item,2362,518,MC20,4,source,empty_abstract,4 - Panelist
+item,2516,552,MC55,2,source,empty_abstract,2 - Panelist
+item,2517,552,MC55,3,source,empty_abstract,3 - Panelist
+item,2518,552,MC55,4,source,empty_abstract,4 - Panelist
+item,2519,552,MC55,5,source,empty_abstract,5 - Panelist
+item,2647,578,MD11,1,source,empty_abstract,1 - Panelist
+item,2648,578,MD11,2,source,empty_abstract,2 - Panelist
+item,2650,578,MD11,4,source,empty_abstract,4 - Panelist
+item,2700,589,MD22,1,source,empty_abstract,1 - Panelist
+item,2701,589,MD22,2,source,empty_abstract,2 - Panelist
+item,2702,589,MD22,3,source,empty_abstract,3 - Panelist
+item,2785,607,MD40,3,source,empty_abstract,3 - Panelist
+item,2786,607,MD40,4,source,empty_abstract,4 - Panelist
+item,2787,607,MD40,5,source,empty_abstract,5 - Panelist
+item,2854,622,MD55,2,source,empty_abstract,2 - Panelist
+item,2855,622,MD55,3,source,empty_abstract,3 - Panelist
+item,2856,622,MD55,4,source,empty_abstract,4 - Panelist
+item,2857,622,MD55,5,source,empty_abstract,5 - Panelist
+item,2859,623,MD56,2,source,empty_abstract,2 - Panelist
+item,2860,623,MD56,3,source,empty_abstract,3 - Panelist
+item,2861,623,MD56,4,source,empty_abstract,4 - Panelist
+session,628,628,MD61,,source,session_without_items,TSL Best Paper Award II
+item,2900,633,MD66,2,source,empty_abstract,2 - Panelist
+item,2901,633,MD66,3,source,empty_abstract,3 - Panelist
+item,2902,633,MD66,4,source,empty_abstract,4 - Panelist
+item,2903,633,MD66,5,source,empty_abstract,5 - Panelist
+item,2908,636,MD70,1,source,empty_abstract,1 - Panelist
+item,2909,636,MD70,2,source,empty_abstract,2 - Panelist
+item,2910,636,MD70,3,source,empty_abstract,3 - Panelist
+item,2911,636,MD70,4,source,empty_abstract,4 - Panelist
+item,2912,636,MD70,5,source,empty_abstract,5 - Panelist
+item,2964,648,ME11,2,source,empty_abstract,2 - Panelist
+item,2965,648,ME11,3,source,empty_abstract,3 - ***No Show***Panelist
+item,2966,648,ME11,4,source,empty_abstract,4 - Panelist
+item,2967,648,ME11,5,source,empty_abstract,5 - Panelist
+item,2988,654,ME20,2,source,empty_abstract,2 - Moderator Panelist
+item,2989,654,ME20,3,source,empty_abstract,3 - Panelist
+item,2990,654,ME20,4,source,empty_abstract,4 - Panelist
+item,2991,654,ME20,5,source,empty_abstract,5 - Panelist
+item,2992,654,ME20,6,source,empty_abstract,6 - Panelist
+item,2997,656,ME22,1,source,empty_abstract,1 - Panelist
+item,2998,656,ME22,2,source,empty_abstract,2 - Panelist
+item,2999,656,ME22,3,source,empty_abstract,3 - Panelist
+item,3000,656,ME22,4,source,empty_abstract,4 - Panelist
+item,3001,656,ME22,5,source,empty_abstract,5 - Panelist
+item,3133,687,ME53,2,source,empty_abstract,2 - Panelist
+item,3134,687,ME53,3,source,empty_abstract,3 - Panelist
+item,3135,687,ME53,4,source,empty_abstract,4 - Panelist
+item,3136,687,ME53,5,source,empty_abstract,5 - Panelist
+item,3192,700,ME69,2,source,empty_abstract,2 - Panelist
+item,3193,700,ME69,3,source,empty_abstract,3 - Panelist
+item,3194,700,ME69,4,source,empty_abstract,4 - Panelist
+item,3195,700,ME69,5,source,empty_abstract,5 - Panelist
+item,3546,782,TB19,2,source,empty_abstract,2 - Panelist
+item,3547,782,TB19,3,source,empty_abstract,3 - Panelist
+item,3548,782,TB19,4,source,empty_abstract,4 - Panelist
+session,896,896,TD09,,source,nonconsecutive_item_numbers,"[1, 2, 4, 5]"
+session,1012,1012,WA07,,source,nonconsecutive_item_numbers,"[2, 3, 4]"

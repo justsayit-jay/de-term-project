@@ -1,0 +1,1046 @@
+﻿entity,source_ordinal,session_ordinal,session_label,item_order,severity,reason,evidence
+session,1,1,,,source,empty_code,"SAS Optimization, Quantum Computing, Network Analytics, and IoT"
+session,2,2,,,source,empty_code,Teaching Business Students to Build AI Applications
+session,3,3,,,source,empty_code,Analyzing Multidimensional Data in an Interactive No Code Environment
+session,4,4,,,source,empty_code,From Optimization to Intelligence: What's New in Gurobi 14 and the Future of AI
+session,4,4,,,source,empty_room,From Optimization to Intelligence: What's New in Gurobi 14 and the Future of AI
+session,5,5,,,source,empty_code,"GAMS in Production: Python, Scaling, and Modern Optimization Workflows"
+session,5,5,,,source,empty_room,"GAMS in Production: Python, Scaling, and Modern Optimization Workflows"
+session,6,6,,,source,empty_code,Model and Solve Nonlinear Optimization Problems with Artelys Knitro
+session,7,7,,,source,empty_code,"Hexaly, Beyond Traditional MIP"
+session,8,8,,,source,empty_code,Getting Optimization into Production with AMPL: From Prototype Models to Operational Decision Systems
+session,8,8,,,source,empty_room,Getting Optimization into Production with AMPL: From Prototype Models to Operational Decision Systems
+session,9,9,,,source,empty_code,"Building Decision Intelligence of the Future: AI, GPU-accelerated Optimization, and Model Governance with FICO DecisionOps and Xpress 10.0"
+session,9,9,,,source,empty_room,"Building Decision Intelligence of the Future: AI, GPU-accelerated Optimization, and Model Governance with FICO DecisionOps and Xpress 10.0"
+session,10,10,,,source,empty_code,Open Tools and Standards for the Chance Economy
+session,11,11,,,source,empty_code,Littlefield 2.0: A Factory Management Simulation for Teaching Operations Management
+item,12,12,SA01,1,review,abstract_boundary_join,uces further rejections.We then study two levers
+item,25,15,SA04,1,review,abstract_boundary_join,duced to several classicsequential information a
+item,44,19,SA08,2,source,empty_abstract,2 - Panelist
+item,45,19,SA08,3,source,empty_abstract,3 - Panelist
+item,46,19,SA08,4,source,empty_abstract,4 - Panelist
+item,47,19,SA08,5,source,empty_abstract,5 - Panelist
+item,55,21,SA10,4,review,abstract_boundary_join,ined largely unaffected.Using 11 years of consul
+item,57,22,SA11,1,review,abstract_boundary_join,"e-hemodialysis patients.Because CKD progression,"
+item,59,22,SA11,3,review,abstract_boundary_join,ay shape DoxyPEP uptake.We used a microsimulatio
+item,61,22,SA11,5,review,abstract_boundary_join,"into feasible decisions.Methodologically, patien"
+item,63,23,SA12,2,review,abstract_boundary_join,"r use in a Markov model.To do this, we formulate"
+item,66,23,SA12,5,review,abstract_boundary_join,y coordination failures.We study this tradeoff t
+item,68,24,SA13,2,review,abstract_boundary_join,al health supply chains.Our study examines this
+item,76,26,SA15,2,review,abstract_boundary_join,Green IS SustainabilityGenerative artificial in
+item,79,26,SA15,5,review,abstract_boundary_join,rather than improve it.Using a 2 × 2 laboratory
+item,80,26,SA15,6,review,abstract_boundary_join,"ce of financial support.Overall, this study high"
+item,89,28,SA17,4,review,abstract_boundary_join,", and costly to collect.In this talk, I will pre"
+item,104,33,SA22,1,review,abstract_boundary_join,g decisions challenging.We first analyze the sal
+item,105,33,SA22,2,review,abstract_boundary_join,lanced set of finalists.We show that single-thre
+item,106,34,SA23,1,review,abstract_boundary_join,"namic demand management.At the strategic level,"
+item,107,34,SA23,2,review,abstract_boundary_join,eir resources optimally.To tackle these challeng
+item,108,34,SA23,3,review,abstract_boundary_join,"attentional effort, areallocated based on infer"
+item,109,34,SA23,4,review,abstract_boundary_join,mer acceptance behavior.We develop an online dec
+item,111,35,SA24,2,review,abstract_boundary_join,o standard formulations.Recognizing that real-wo
+item,112,35,SA24,3,review,abstract_boundary_join,o real-world operations.Existing approaches typi
+item,114,36,SA25,1,review,abstract_boundary_join,xpected quantile regret.To complement the theore
+item,117,37,SA26,1,review,abstract_boundary_join,inside that finite set.We use the Erlang-C syst
+item,122,38,SA27,3,review,abstract_boundary_join,havior in RTO contracts.We formulate a stochasti
+item,124,39,SA28,1,review,abstract_boundary_join,ministrative rulemaking.I analyze firm participa
+item,129,40,SA29,2,review,abstract_boundary_join,"n chooses from that set.Within this framework, w"
+item,130,40,SA29,3,review,abstract_boundary_join,spare parts management.With general service tim
+item,142,43,SA32,2,review,abstract_boundary_join,em parameters that wouldrender given values of d
+item,156,45,SA34,5,review,abstract_boundary_join,t different noise levels---allows for sampling f
+item,157,46,SA35,1,review,abstract_boundary_join,hout human intervention.This talk shares the eng
+item,165,48,SA37,1,review,abstract_boundary_join,resulting SDP to solve?Exactness does not imply
+item,169,48,SA37,5,review,abstract_boundary_join,trarily many iterations.We then develop the afte
+item,174,50,SA39,2,review,abstract_boundary_join,", a > 0, and b in (0,1).We first analyze a full-"
+item,176,51,SA40,1,review,abstract_boundary_join,"measure them are treatedas fixed. Yet, in many s"
+item,181,51,SA40,6,review,abstract_boundary_join,gle-domain indices miss.The study covers all 67
+item,183,52,SA41,2,review,abstract_boundary_join,non-dominated solutionsthat are better in the r
+item,184,52,SA41,3,review,abstract_boundary_join,", and electricity price.The surrogates reveal a"
+item,189,53,SA42,3,review,abstract_boundary_join,ions are still valuable.We build a sequential ga
+item,191,53,SA42,5,review,abstract_boundary_join,"and practical adoption.In this work, we focus o"
+item,194,54,SA43,3,review,abstract_boundary_join,eviously been developed.We make two main contrib
+item,195,54,SA43,4,review,abstract_boundary_join,"cient learning pipeline.Specifically, we propose"
+item,209,58,SA48,1,review,abstract_boundary_join,"x-col="""" agent-turn""="""">We examine how different"
+item,218,60,SA50,1,review,abstract_boundary_join,"ly efficient algorithms.In this talk, we introdu"
+item,220,60,SA50,3,review,abstract_boundary_join,ethods as special cases.Using only monotonicity
+item,239,65,SA56,1,review,abstract_boundary_join,ng or avoiding upgrades.This talk synthesizes ou
+item,247,66,SA57,4,review,abstract_boundary_join,th completion deadlines.Synchronized with the bu
+item,248,66,SA57,5,review,abstract_boundary_join,h a real-time price cap.Our main result characte
+item,249,67,SA58,1,review,abstract_boundary_join,"using a single forecast.In this work, we benchma"
+item,250,67,SA58,2,review,abstract_boundary_join,n bids that incorporatesnodal network constraint
+item,259,68,SA59,6,review,abstract_boundary_join,off's voltage law (KVL).We propose the Hodge att
+item,262,69,SA60,3,review,abstract_boundary_join,enous global spillovers.We address this gap by d
+item,265,69,SA60,6,review,abstract_boundary_join,ibuted energy resources.The optimization model m
+item,283,74,SA65,1,review,abstract_boundary_join,r between 2019 and 2023.Using a staggered differ
+item,287,74,SA65,5,review,abstract_boundary_join,"rting on current events.In the first domain, we"
+item,289,75,SA70,2,review,abstract_boundary_join,ing transfer efficiency.This paper presents a hy
+item,291,75,SA70,4,review,abstract_boundary_join,lying assessment design.Using a curated sample o
+item,292,75,SA70,5,review,abstract_boundary_join,s operational scenarios.To address these challen
+item,301,78,SB01,3,review,abstract_boundary_join,"creates inefficiencies,as individuals invest in"
+item,303,78,SB01,5,review,abstract_boundary_join,egitimacy of the system.We introduce a new power
+item,305,79,SB02,2,review,abstract_boundary_join,ing food waste platform.We develop a structural
+item,315,81,SB04,2,review,abstract_boundary_join,ty and time constraints.We show that AFSPs can i
+item,335,86,SB09,2,review,abstract_boundary_join,ve-day planning horizon.The proposed model incor
+item,340,87,SB10,3,source,empty_abstract,3 - Panelist
+item,341,87,SB10,4,source,empty_abstract,4 - Panelist
+item,342,87,SB10,5,source,empty_abstract,5 - Panelist
+item,343,87,SB10,6,source,empty_abstract,6 - Panelist
+item,349,89,SB12,2,review,abstract_boundary_join,osts across both stages.We model this scenario a
+item,351,89,SB12,4,review,abstract_boundary_join,potential safety risks.We model this problem as
+item,371,93,SB16,6,review,abstract_boundary_join,st Served (FCFS) policy.We model the system as a
+item,373,94,SB17,2,review,abstract_boundary_join,should be reconfigured.We introduce configurati
+item,374,94,SB17,3,review,abstract_boundary_join,ormed during that visit.To solve the problem exa
+item,375,94,SB17,4,review,abstract_boundary_join,h-resolution telematics.The proposed framework r
+item,381,97,SB20,1,review,abstract_boundary_join,"corrupted observations.In this work, we propose"
+item,389,99,SB22,2,review,abstract_boundary_join,probability at least θ.We develop an exact mixe
+item,391,100,SB23,1,review,abstract_boundary_join,in a dual moral hazard.We develop a contract-th
+item,397,101,SB24,3,review,abstract_boundary_join,ned by the interdiction.We focus on two main con
+item,398,101,SB24,4,review,abstract_boundary_join,operational constraints.We developed a large-sca
+item,401,102,SB25,3,review,abstract_boundary_join,informed team formation.Using eight years of his
+item,402,102,SB25,4,review,status_marker,**Late Cancellation**
+item,407,104,SB27,2,review,abstract_boundary_join,class of perturbations.The proposed approach mo
+item,408,104,SB27,3,review,abstract_boundary_join,s seen in these markets.We develop a generalized
+item,411,105,SB28,2,review,abstract_boundary_join,"the underlying dynamics.In this talk, I will pre"
+item,412,105,SB28,3,review,abstract_boundary_join,ask-specific correction.We propose Calibration D
+item,414,106,SB29,1,review,abstract_boundary_join,"amely, I will show that:* Computing a normal-for"
+item,416,106,SB29,3,review,abstract_boundary_join,"id the Kessler Syndrome.Specifically, we introdu"
+item,425,108,SB31,3,review,abstract_boundary_join,nder strategic behavior.We show that learnabilit
+item,431,109,SB32,4,review,abstract_boundary_join,e model recommendations.We study this problem in
+item,434,110,SB33,3,review,abstract_boundary_join,"ted fulfillment network.To address this gap, we"
+item,441,112,SB35,1,review,abstract_boundary_join,-phase agentic workflow:Phase 1: Unstructured Da
+item,454,115,SB38,1,review,abstract_boundary_join,"closure, and homophily,as well as macro-level p"
+item,462,116,SB39,5,review,abstract_boundary_join,nt deployed at DoorDash.The framework builds on
+item,463,117,SB40,1,review,abstract_boundary_join,nize without disruption.The talk begins with a s
+item,467,118,SB41,2,review,abstract_boundary_join,accounting for fatigue.Methodology/results: We
+item,472,119,SB42,2,review,abstract_boundary_join,"ng safe decision-making.In this work, we propose"
+item,473,119,SB42,3,review,abstract_boundary_join,and AI decision-makers.We report two findings.
+item,475,119,SB42,5,review,abstract_boundary_join,ioning on the AI signal.We instantiate the frame
+item,488,122,SB45,4,review,abstract_boundary_join,it-based choice pattern.We study how to model an
+item,498,125,SB48,2,review,abstract_boundary_join,eter optimization (HPO).This paper reframes DP a
+item,501,126,SB49,1,review,abstract_boundary_join,ity generative modeling.Joint work with Jiaqi Ha
+item,502,126,SB49,2,review,abstract_boundary_join,learn Gaussian mixtures?We show that indeed they
+item,506,127,SB50,2,review,abstract_boundary_join,server queueing systems.Starting from a multicla
+item,511,128,SB51,3,review,abstract_boundary_join,"ed Storage and RetrievalSystems (ASRS), where it"
+item,516,129,SB52,3,review,abstract_boundary_join,"aking can be suboptimal.Here, we study the ident"
+item,525,130,SB53,5,review,abstract_boundary_join,joint planning problem.To address this challeng
+item,537,133,SB56,5,review,abstract_boundary_join,tial computational cost.This computational burde
+item,544,135,SB58,3,review,abstract_boundary_join,"ajor industrial sectors.However, industrial emis"
+item,545,135,SB58,4,review,abstract_boundary_join,of chemical feedstocks.A demonstration of the i
+item,557,137,SB60,6,review,abstract_boundary_join,INTRODUCTIONWildfires and extreme wi
+item,571,140,SB63,1,review,abstract_boundary_join,ptimal target occupancy.We show that the optimal
+item,585,143,SB66,3,source,empty_abstract,3 - Panelist
+item,586,143,SB66,4,review,status_marker,***Late Cancellation**
+item,586,143,SB66,4,review,role_as_talk,4 - ***Late Cancellation**Panelist
+item,586,143,SB66,4,source,empty_abstract,4 - ***Late Cancellation**Panelist
+item,587,143,SB66,5,source,empty_abstract,5 - Panelist
+item,589,144,SB67,2,source,empty_abstract,2 - Panelist
+item,590,144,SB67,3,source,empty_abstract,3 - Panelist
+item,591,144,SB67,4,source,empty_abstract,4 - Panelist
+item,592,144,SB67,5,source,empty_abstract,5 - Panelist
+item,602,147,SB70,1,review,abstract_boundary_join,onal identity over time.Panelists will discuss p
+item,603,147,SB70,2,source,empty_abstract,2 - Panelist
+item,604,147,SB70,3,source,empty_abstract,3 - Panelist
+item,605,147,SB70,4,source,empty_abstract,4 - Panelist
+item,606,147,SB70,5,source,empty_abstract,5 - Panelist
+item,611,149,SB72,2,source,empty_abstract,2 - Panelist
+item,612,149,SB72,3,source,empty_abstract,3 - Panelist
+item,613,149,SB72,4,source,empty_abstract,4 - Panelist
+item,614,149,SB72,5,source,empty_abstract,5 - Panelist
+session,150,150,,,source,empty_code,Poster Competition
+session,150,150,,,source,empty_track,Poster Competition
+item,621,150,,7,review,abstract_boundary_join,ral hours to half a day.This study develops an a
+item,622,150,,8,review,abstract_boundary_join,"cess normal-tissue dose.We propose FairDRO, an i"
+item,624,150,,10,review,abstract_boundary_join,"od pantries, focusing onfood-insecure population"
+item,625,150,,11,review,abstract_boundary_join,nsferable understanding.We present an abductive
+item,630,150,,16,review,abstract_boundary_join,financial relationships.This study presents a co
+item,636,151,SC01,2,review,abstract_boundary_join,"f time remains feasible.To address this problem,"
+item,638,151,SC01,4,review,abstract_boundary_join,d admissible valuations.Our main results provide
+item,643,152,SC02,4,review,abstract_boundary_join,nce is meant to provide.This study has direct im
+item,651,154,SC04,2,review,abstract_boundary_join,r of scarce rebin cells.We model this setting as
+item,660,156,SC06,3,source,empty_abstract,3 - Panelist
+item,661,156,SC06,4,source,empty_abstract,4 - ***No Show***Panelist
+item,662,156,SC06,5,source,empty_abstract,5 - Panelist
+item,665,157,SC07,3,review,abstract_boundary_join,ty across these regimes.Our analysis yields four
+item,674,159,SC09,6,review,abstract_boundary_join,bility mass across them.We propose a K-modal reg
+item,676,160,SC10,2,source,empty_abstract,2 - Panelist
+item,677,160,SC10,3,source,empty_abstract,3 - Panelist
+item,678,160,SC10,4,source,empty_abstract,4 - Panelist
+item,679,160,SC10,5,source,empty_abstract,5 - Panelist
+item,681,161,SC11,2,review,abstract_boundary_join,ic resource constraints.Disclaimer/funding state
+item,687,162,SC12,3,review,abstract_boundary_join,sparing organs at risk.This talk discusses AI-d
+item,689,162,SC12,5,review,abstract_boundary_join,inician characteristics.Early-stage results show
+item,691,163,SC13,2,review,abstract_boundary_join,ty of service providers.Much of the existing lit
+item,698,164,SC14,4,review,abstract_boundary_join,ogit (MNL) choice model.An experiment consists o
+item,704,166,SC16,1,review,abstract_boundary_join,rely on expert judgment.This study develops an i
+item,705,166,SC16,2,review,abstract_boundary_join,rnal available services.In executing the service
+item,713,167,SC17,4,review,abstract_boundary_join,from Bloomberg and LSEG.We employ a multi-method
+session,168,168,SC18,,review,session_cancel_marker,**CANCELED**A Tutorial on Reinforcement Learning for LLMs: RLHF and Beyond
+item,715,168,SC18,1,review,status_marker,**Canceled**
+item,715,168,SC18,1,review,abstract_boundary_join,"rn settings, we cover anextension of GRPO to ful"
+item,738,173,SC23,3,review,abstract_boundary_join,"ning, and generative AI.First, we analyze non-li"
+item,739,173,SC23,4,review,abstract_boundary_join,tainty in future demand.This study examines airp
+item,740,174,SC24,1,review,abstract_boundary_join,atch decisions are made.We develop a two-stage d
+item,746,175,SC25,4,review,abstract_boundary_join,ounterfactual reasoning.Using high-dimensional l
+item,747,176,SC26,1,review,abstract_boundary_join,r value-maximizers (VM).Our main finding is that
+item,750,176,SC26,4,review,abstract_boundary_join,dentities are concealed.We find that bidder iden
+item,753,177,SC27,3,review,abstract_boundary_join,realized demand is low.We argue that such commi
+item,771,182,SC32,2,review,abstract_boundary_join,hin an optimal solution.We characterise the pric
+item,784,185,SC35,3,review,abstract_boundary_join,"bilities across methods.In this study, we addres"
+item,785,185,SC35,4,review,abstract_boundary_join,roaches to answering it.We propose that committi
+item,786,185,SC35,5,review,abstract_boundary_join,"ects, there is a caveat.This abstract examines t"
+item,792,186,SC36,5,review,abstract_boundary_join,iod m from suppliers anda downstream credit peri
+item,809,190,SC40,2,review,abstract_boundary_join,onments is essential forunderstanding vehicle in
+item,825,194,SC44,1,review,abstract_boundary_join,f deviation constraints.The standard first-order
+item,834,196,SC46,1,review,abstract_boundary_join,"ch the customer chooses.Under a Gaussian prior,"
+item,835,196,SC46,2,review,abstract_boundary_join,"nd assortment decisions.More generally, we ident"
+item,847,198,SC48,5,review,abstract_boundary_join,to prior authorization.This study examines the
+item,848,199,SC49,1,review,abstract_boundary_join,"ivariate $U$-statistics.On the technical side, w"
+session,205,205,SC55,,source,session_without_items,Daniel H. Wagner Prize III Hold
+item,877,206,SC56,3,review,abstract_boundary_join,d nonlinearity increase.This talk will present o
+item,885,208,SC58,2,review,abstract_boundary_join,ensive power generation.This raises a broader qu
+item,893,209,SC59,5,review,abstract_boundary_join,mpact vulnerable groups.This study considers ~12
+item,894,210,SC60,1,review,abstract_boundary_join,cking and order picking.The model classifies tas
+item,896,210,SC60,3,review,abstract_boundary_join,finite uncertainty set.We develop an exact solu
+item,897,210,SC60,4,review,abstract_boundary_join,state and action spaces.This research addresses
+item,914,215,SC65,2,review,abstract_boundary_join,eriments to bridge gaps.We justify this composit
+item,918,216,SC66,2,source,empty_abstract,2 - Panelist
+item,919,216,SC66,3,source,empty_abstract,3 - Panelist
+item,920,216,SC66,4,source,empty_abstract,4 - Panelist
+item,926,217,SC68,6,review,status_marker,**Late Cancellation**
+item,926,217,SC68,6,review,abstract_boundary_join,"l, and frontline actors.This presentation introd"
+item,936,220,SC71,2,review,abstract_boundary_join,ionable recommendations.This talk presents a pro
+item,937,220,SC71,3,review,abstract_boundary_join,r operational challenge.This paper presents a pr
+item,940,221,SC72,2,source,empty_abstract,2 - Panelist
+item,941,221,SC72,3,source,empty_abstract,3 - Panelist
+item,942,221,SC72,4,source,empty_abstract,4 - Panelist
+item,943,221,SC72,5,source,empty_abstract,5 - Panelist
+item,944,221,SC72,6,source,empty_abstract,6 - Panelist
+item,946,222,SD01,2,review,abstract_boundary_join,cision-making pipelines.We study how OR algorith
+item,948,222,SD01,4,review,abstract_boundary_join,to isolate empirically.This raises a fundamenta
+item,956,224,SD03,3,review,abstract_boundary_join,ptured in court records.Using natural language p
+item,957,224,SD03,4,review,abstract_boundary_join,restores the first best.We model the advertiser-
+item,979,230,SD09,1,review,abstract_boundary_join,care and opioid misuse.We combine a large scale
+item,981,230,SD09,3,review,abstract_boundary_join,recoup investment costs.We study a combination o
+item,983,231,SD10,1,review,abstract_boundary_join,se kinds of investments.We present an integrated
+item,985,231,SD10,3,review,abstract_boundary_join,n and clinician burnout.With advances in large l
+item,988,232,SD11,1,review,abstract_boundary_join,"drive model predictions.In this talk, we formula"
+item,1001,235,SD15,2,review,abstract_boundary_join,"vessel completion time.To address this issue, a"
+item,1005,236,SD16,3,review,abstract_boundary_join,"f advanced technologies.To address this, we prop"
+item,1030,242,SD23,1,review,abstract_boundary_join,"ability, and resilience.This talk is organized a"
+item,1031,242,SD23,2,review,abstract_boundary_join,collaboration networks.Our main contribution is
+item,1040,244,SD25,4,review,abstract_boundary_join,"nds, and staff turnover.This study adopts a syst"
+item,1042,245,SD26,2,review,abstract_boundary_join,ally improve efficiency.We propose a new allocat
+item,1044,245,SD26,4,review,abstract_boundary_join,"and worst-case outcomes.To ensure tractability,"
+item,1045,246,SD27,1,review,abstract_boundary_join,"or constraints a priori.In this talk, I will exp"
+item,1050,247,SD28,3,review,abstract_boundary_join,sions under uncertainty.The model integrates pat
+item,1051,248,SD29,1,review,abstract_boundary_join,ability to buying firms.We construct a novel dat
+item,1053,248,SD29,3,review,abstract_boundary_join,nd stockouts of staples.We propose a dynamic poi
+item,1057,249,SD30,4,review,abstract_boundary_join,x solvers. The approach:(1) attains nearly zero
+item,1077,254,SD35,3,review,abstract_boundary_join,"large-scale deployment.In this work, we introdu"
+item,1078,254,SD35,4,review,abstract_boundary_join,a separate global type.This study proposes Modu
+item,1079,254,SD35,5,review,abstract_boundary_join,for clustering outcomes.The framework establishe
+item,1086,256,SD37,3,review,abstract_boundary_join,l maximizes the smallesteigenvalue of the inform
+item,1090,257,SD38,2,review,abstract_boundary_join,"ed sustained engagement.In this study, we propos"
+item,1092,257,SD38,4,review,abstract_boundary_join,"-related adverse events.To investigate this, we"
+item,1112,262,SD43,3,review,abstract_boundary_join,optimal dynamic pricing.We address this question
+item,1127,265,SD46,4,review,abstract_boundary_join,sion-making and control.Motivated in part by rid
+item,1139,268,SD50,2,review,abstract_boundary_join,"on-allocation decisions.To address this, we leve"
+item,1146,269,SD51,4,review,status_marker,**Late Cancellation**
+item,1149,270,SD52,3,source,empty_abstract,3 - Panelist
+item,1150,270,SD52,4,source,empty_abstract,4 - Panelist
+item,1151,270,SD52,5,source,empty_abstract,5 - Panelist
+item,1152,270,SD52,6,source,empty_abstract,6 - Panelist
+item,1153,271,SD53,1,review,abstract_boundary_join,"veness of such policies.In this study, we collab"
+item,1157,271,SD53,5,review,abstract_boundary_join,f a volunteer's dilemma.We show that optimal inf
+item,1177,276,SD58,1,review,abstract_boundary_join,nmental equity concerns.The project engages resi
+item,1178,276,SD58,2,review,abstract_boundary_join,standard (RPS) targets.The results show that ve
+item,1179,276,SD58,3,review,abstract_boundary_join,ower outage uncertainty.This study develops a tw
+item,1184,277,SD59,1,review,abstract_boundary_join,nts to building systems.We use high-frequency in
+item,1187,277,SD59,4,review,abstract_boundary_join,empirically evaluate thecausal effect of contrac
+item,1188,277,SD59,5,review,abstract_boundary_join,"x-col="""" agent-turn""="""">Retailers with geographi"
+item,1190,278,SD60,2,review,abstract_boundary_join,g and consuming nations.This study develops a ma
+item,1191,278,SD60,3,review,abstract_boundary_join,below a critical level.We present three linear
+item,1203,281,SD63,2,review,abstract_boundary_join,tation of fleet density.We evaluate state-of-the
+item,1205,281,SD63,4,review,abstract_boundary_join,"ved non-adopter choices.To resolve this, we prop"
+item,1207,282,SD64,2,source,empty_abstract,2 - Panelist
+item,1208,282,SD64,3,source,empty_abstract,3 - Panelist
+item,1209,282,SD64,4,source,empty_abstract,4 - Panelist
+item,1210,282,SD64,5,source,empty_abstract,5 - Panelist
+item,1211,282,SD64,6,source,empty_abstract,6 - Panelist
+item,1214,283,SD65,3,review,abstract_boundary_join,t for how they interact.Agentic systems make thi
+item,1216,283,SD65,5,review,abstract_boundary_join,level cyclical exposure.Using daily data from Ja
+item,1218,284,SD66,2,source,empty_abstract,2 - ***No Show***Panelist
+item,1219,284,SD66,3,source,empty_abstract,3 - Panelist
+item,1220,284,SD66,4,source,empty_abstract,4 - Panelist
+item,1221,284,SD66,5,source,empty_abstract,5 - Panelist
+item,1226,285,SD68,5,review,abstract_boundary_join,"eadership effectiveness.Despite this shift, exis"
+item,1233,287,SD70,3,source,empty_abstract,3 - ***No Show***Panelist
+item,1234,287,SD70,4,source,empty_abstract,4 - Panelist
+item,1235,287,SD70,5,source,empty_abstract,5 - Panelist
+item,1244,290,SE02,1,review,abstract_boundary_join,agement in search engineadvertising (SEA) for e-
+item,1251,291,SE03,2,review,abstract_boundary_join,es but a multiclass mix.This talk presents an op
+item,1252,291,SE03,3,review,abstract_boundary_join,long-run firm structure.We develop a continuous-
+item,1253,292,SE04,1,review,abstract_boundary_join,hape industry structure.This study examines eigh
+item,1256,292,SE04,4,review,abstract_boundary_join,nchronization decisions.We develop compact and p
+item,1260,293,SE05,4,review,abstract_boundary_join,a predefined threshold.We formulate the problem
+item,1271,296,SE09,2,review,abstract_boundary_join,y in follow-up behavior.Our analysis focuses on
+item,1272,296,SE09,3,review,abstract_boundary_join,r individual candidates.I will discuss implicati
+item,1291,301,SE14,1,review,abstract_boundary_join,"acts service quality. Inthis paper, we explore h"
+item,1294,301,SE14,4,review,status_marker,**Late Cancellation**
+item,1297,303,SE19,2,source,empty_abstract,2 - Panelist
+item,1298,303,SE19,3,source,empty_abstract,3 - Panelist
+item,1299,303,SE19,4,source,empty_abstract,4 - Panelist
+item,1300,303,SE19,5,source,empty_abstract,5 - Panelist
+item,1305,305,SE21,1,source,empty_abstract,1 - Panelist
+item,1306,305,SE21,2,source,empty_abstract,2 - Panelist
+item,1307,305,SE21,3,source,empty_abstract,3 - Panelist
+item,1308,305,SE21,4,source,empty_abstract,4 - Panelist
+item,1317,307,SE23,3,review,abstract_boundary_join,"ighly extreme scenarios.To address this, this pa"
+item,1328,310,SE26,4,review,abstract_boundary_join,e of central importance.This research agenda dev
+item,1331,311,SE27,3,review,abstract_boundary_join,k-based priority groups.These risk measures feed
+item,1332,311,SE27,4,review,abstract_boundary_join,true underlying network.This research addresses
+item,1333,312,SE28,1,review,abstract_boundary_join,intermediate histories.(Joint work with Tereza
+item,1334,312,SE28,2,review,abstract_boundary_join,message to the receiver.We initiate the systemat
+item,1336,312,SE28,4,review,abstract_boundary_join,"formance remains scarce.In this talk, I will add"
+item,1346,315,SE31,2,source,empty_abstract,2 - Panelist
+item,1347,315,SE31,3,source,empty_abstract,3 - Panelist
+item,1348,315,SE31,4,source,empty_abstract,4 - Panelist
+item,1349,315,SE31,5,source,empty_abstract,5 - Panelist
+item,1350,315,SE31,6,source,empty_abstract,6 - Panelist
+item,1379,321,SE37,2,review,abstract_boundary_join,ed verification budgets.We develop a machine-lea
+item,1388,323,SE39,3,review,abstract_boundary_join,umptions about arrivals.We develop computational
+item,1389,323,SE39,4,review,abstract_boundary_join,oss information sources.We formulate budgeted co
+item,1393,324,SE40,4,review,abstract_boundary_join,ummarize local evidence.We propose a scale- and
+item,1412,328,SE44,3,review,abstract_boundary_join,oved admission outcomes.Motivated by these patte
+item,1420,330,SE46,1,review,abstract_boundary_join,tering high-value users.We study an online ad al
+item,1440,334,SE50,3,review,abstract_boundary_join,ethods as special cases.Using only monotonicity
+item,1444,335,SE51,2,review,abstract_boundary_join,neration in multivariateheavy-tailed financial s
+item,1447,336,SE53,1,review,abstract_boundary_join,"oss different districts.Methodologically, we dev"
+item,1461,339,SE56,1,review,abstract_boundary_join,y in response to demand.We develop a material-fl
+item,1466,339,SE56,6,review,abstract_boundary_join,tly shape NEV diffusion.The results indicate tha
+item,1467,340,SE57,1,review,abstract_boundary_join,gated before settlement.This talk develops a mat
+item,1472,341,SE58,1,source,placeholder_text,1 - TBD
+item,1475,341,SE58,4,review,abstract_boundary_join,unprecedented scale anddeployment speed. To pow
+item,1481,342,SE59,2,review,abstract_boundary_join,of scenarios considered.To overcome the limitati
+item,1483,342,SE59,4,review,abstract_boundary_join,"ion and execution times.In this work, we address"
+item,1484,342,SE59,5,review,abstract_boundary_join,le computational effort.ORACLE is demonstrated o
+item,1488,343,SE60,4,review,abstract_boundary_join,twork interdependencies.This paper develops a tw
+item,1512,349,SE66,2,source,empty_abstract,2 - Panelist
+item,1513,349,SE66,3,source,empty_abstract,3 - Panelist
+item,1514,349,SE66,4,source,empty_abstract,4 - Panelist
+item,1515,349,SE66,5,source,empty_abstract,5 - Panelist
+item,1530,355,Sunday Keynote,1,review,abstract_boundary_join,even existential risks.I will offer a formal de
+session,356,356,,,source,empty_code,General Poster Session
+session,356,356,,,source,empty_track,General Poster Session
+item,1532,356,,2,review,abstract_boundary_join,le decision consistency.Using Design Science Res
+item,1549,356,,19,review,abstract_boundary_join,ble engineering designs.This work proposes an ef
+item,1554,356,,24,review,abstract_boundary_join,versity across products.This recommendation is d
+item,1555,356,,25,review,abstract_boundary_join,"a probability weighting.Under selfish routing, t"
+item,1560,356,,30,review,abstract_boundary_join,omputational bottleneck.To resolve this bottlene
+item,1563,356,,33,review,abstract_boundary_join,rable market conditions.The central contribution
+item,1565,356,,35,review,abstract_boundary_join,storage systems (BESS).This project develops a
+item,1569,356,,39,review,abstract_boundary_join,re a critical challenge.This study develops a pr
+item,1570,356,,40,review,abstract_boundary_join,rategy-proof mechanisms.Our primary contribution
+item,1572,356,,42,review,abstract_boundary_join,esidual-market exposure.The underlying market is
+item,1575,356,,45,review,abstract_boundary_join,sen time discretization.We approach finite-horiz
+item,1578,356,,48,review,abstract_boundary_join,reconstruction methods.This study proposes a te
+item,1580,356,,50,review,abstract_boundary_join,extraction reliability.Three independent LLMs (
+item,1586,356,,56,review,abstract_boundary_join,IntroductionStroke is a leading caus
+item,1587,356,,57,review,abstract_boundary_join,nally relevant question.This study investigates
+item,1589,356,,59,review,abstract_boundary_join,"regulatory constraints.To bridge this gap, this"
+item,1601,356,,71,review,status_marker,**Late Cancellation**
+item,1605,356,,75,review,abstract_boundary_join,ith stability estimates.We then formulate and pr
+item,1608,356,,78,review,abstract_boundary_join,"e degree of AI exposure.To address this gap, we"
+item,1621,356,,91,review,abstract_boundary_join,ramming (MINLP) problem.This study compares quan
+item,1623,356,,93,review,abstract_boundary_join,mputationally expensive.Each scenario represents
+item,1625,356,,95,review,abstract_boundary_join,manufacturing solutions.The study proposes a com
+item,1627,356,,97,review,abstract_boundary_join,scheduling constraints.Formulated as a Mixed-In
+item,1628,356,,98,review,abstract_boundary_join,cy search is infeasible.Planning is formulated a
+item,1630,356,,100,review,abstract_boundary_join,ervation-based settings.This study investigates
+item,1632,356,,102,review,abstract_boundary_join,network-wide congestion.The framework models reg
+item,1639,356,,109,review,abstract_boundary_join,future of ride-hailing.We ground this in an age
+item,1651,358,MA01,1,review,abstract_boundary_join,a fixed compute budget.The strongest model we t
+item,1656,359,MA02,1,review,abstract_boundary_join,y the sheer human effortrequired. Although recen
+item,1675,363,MA06,2,review,abstract_boundary_join,rvational data at scale.The core challenge is th
+item,1684,366,MA09,1,review,abstract_boundary_join,in higher education. Incontrast to the growing
+item,1691,367,MA10,3,source,empty_abstract,3 - Panelist
+item,1692,367,MA10,4,source,empty_abstract,4 - Panelist
+item,1693,367,MA10,5,source,empty_abstract,5 - Panelist
+item,1694,367,MA10,6,source,empty_abstract,6 - Panelist
+item,1695,367,MA10,7,source,empty_abstract,7 - Panelist
+item,1696,367,MA10,8,source,empty_abstract,8 - Panelist
+item,1697,367,MA10,9,source,empty_abstract,9 - Panelist
+item,1698,367,MA10,10,source,empty_abstract,10 - Panelist
+item,1699,367,MA10,11,source,empty_abstract,11 - Panelist
+item,1712,370,MA13,4,review,abstract_boundary_join,"entives for free-riding.In this paper, we examin"
+item,1713,370,MA13,5,review,abstract_boundary_join,ettings remains limited.We evaluate the impact o
+item,1717,371,MA14,4,review,status_marker,***No Show**
+item,1717,371,MA14,4,review,abstract_boundary_join,sions in clinical notes.Our study provides insig
+item,1721,372,MA15,4,review,abstract_boundary_join,"mon in fab applications.We present CTE-CSM, a Co"
+item,1723,372,MA15,6,review,abstract_boundary_join,and toolpath strategies.This study formulates ma
+item,1725,373,MA16,2,review,abstract_boundary_join,other strategic sectors.This paper asks: how doe
+item,1735,376,MA19,1,review,abstract_boundary_join,ayer control variations.To improve practical app
+item,1738,376,MA19,4,review,abstract_boundary_join,online decision support.We demonstrate the appro
+item,1744,378,MA21,1,review,abstract_boundary_join,umber of orders served).Motivated by the CCSO’s
+item,1757,380,MA23,4,review,abstract_boundary_join,early deployment stage.It starts with developin
+item,1760,381,MA24,3,review,abstract_boundary_join,ing the index encounter.This ongoing study exten
+item,1763,383,MA26,1,review,abstract_boundary_join,reasoning and execution.We first introduce an ag
+item,1768,384,MA27,3,review,abstract_boundary_join,r grid value in markets.The Hybrid Optimization
+item,1770,385,MA28,1,review,abstract_boundary_join,ompensate its producers.We introduce self-funded
+item,1771,385,MA28,2,review,abstract_boundary_join,e to near-global optima.Within a simple supervis
+item,1773,386,MA29,1,review,abstract_boundary_join,"me computational budget?In this talk, I present"
+item,1788,389,MA32,3,review,abstract_boundary_join,"to meet these criteria.In this work, we conside"
+item,1795,390,MA33,5,review,abstract_boundary_join,used and miles traveled.To solve industrial inst
+item,1800,392,MA35,1,review,abstract_boundary_join,healthcare policymakers.This study proposes an e
+item,1802,392,MA35,3,review,abstract_boundary_join,or operating conditions.This work presents a phy
+item,1805,392,MA35,6,review,abstract_boundary_join,ntology term prediction.The analysis shows how m
+item,1806,393,MA36,1,review,abstract_boundary_join,ime of these algorithms.This study proposes an a
+item,1818,395,MA38,3,review,abstract_boundary_join,ents in embedding space.We first examine the too
+item,1825,397,MA40,1,review,abstract_boundary_join,the optimization layer.We investigate an altern
+item,1828,397,MA40,4,review,abstract_boundary_join,", and reliability risks.This paper studies how m"
+item,1829,398,MA41,1,review,abstract_boundary_join,self-control capability.We model a monopolistic
+item,1831,398,MA41,3,review,abstract_boundary_join,s used for rack testing.The framework evaluates
+item,1836,399,MA42,3,review,abstract_boundary_join,nd equilibrium analysis.We characterize the inte
+item,1838,399,MA42,5,review,abstract_boundary_join,0 one-shot interactions.Rhetorical framing signi
+item,1839,399,MA42,6,review,abstract_boundary_join,extual meaning at scale.We encode provisions as
+item,1842,400,MA43,3,review,abstract_boundary_join,and rivals' past prices.I study a repeated Bertr
+item,1846,400,MA43,7,review,abstract_boundary_join,sources to learn about ahidden state before maki
+item,1848,401,MA44,2,review,abstract_boundary_join,the optimization engine.To evaluate this interac
+item,1851,402,MA45,1,review,abstract_boundary_join,l discrete choice model.Our empirical analysis r
+item,1852,402,MA45,2,review,abstract_boundary_join,ng model with stochasticdemand and limited inven
+item,1854,403,MA46,1,review,abstract_boundary_join,ng weather expectations.Customers often make tra
+item,1865,405,MA48,3,review,abstract_boundary_join,ora of human expression.This research examines t
+item,1868,407,MA50,1,review,abstract_boundary_join,ts not selected for HaH.To address computational
+item,1871,408,MA51,1,review,abstract_boundary_join,gital-twin environments.We propose a validation
+item,1881,410,MA53,2,review,abstract_boundary_join,"ative to the status quo.For older PEH, the housi"
+item,1898,413,MA57,4,review,abstract_boundary_join,h the remaining network.We introduce the Histori
+item,1899,413,MA57,5,review,abstract_boundary_join,existing market designs.This presentation examin
+item,1904,415,MA59,1,review,abstract_boundary_join,"ted operating scenarios.In this regard, we propo"
+item,1911,416,MA60,3,review,abstract_boundary_join,s across affected areas.The proposed framework i
+item,1918,418,MA62,1,review,abstract_boundary_join,"d carrier decomposition,achieving 9.55% MAPE on"
+item,1923,419,MA63,3,review,abstract_boundary_join,able utility parameters.Building on this foundat
+item,1930,421,MA65,1,review,abstract_boundary_join,critical infrastructure.This talk presents a com
+item,1937,422,MA66,4,review,abstract_boundary_join,educational objectives.The proposed framework d
+item,1938,423,MA67,1,review,abstract_boundary_join,r any constant $\delta$.Our results significantl
+item,1945,424,MA68,4,review,abstract_boundary_join,buried within that data.This presentation descri
+item,1947,425,MA69,2,review,abstract_boundary_join,realized service levels.We address this problem
+item,1953,426,MA70,2,source,empty_abstract,2 - Moderator Panelist
+item,1954,426,MA70,3,source,empty_abstract,3 - Panelist
+item,1955,426,MA70,4,source,empty_abstract,4 - Panelist
+item,1956,426,MA70,5,source,empty_abstract,5 - Panelist
+item,1957,426,MA70,6,source,empty_abstract,6 - Panelist
+item,1958,426,MA70,7,source,empty_abstract,7 - Panelist
+item,1964,429,MB02,1,review,abstract_boundary_join,sed advertising revenue.The analysis shows that
+item,1965,429,MB02,2,review,abstract_boundary_join,n AI-enabled workplaces.The model represents emp
+item,1966,429,MB02,3,review,abstract_boundary_join,nterprises serving them.We develop a model of th
+item,1967,429,MB02,4,review,abstract_boundary_join,"across O*NET Job Zones.Under automation, Social"
+item,1970,430,MB03,1,review,abstract_boundary_join,e-booking be restricted?We develop a game-theore
+item,1979,431,MB04,5,review,abstract_boundary_join,struction (DC) projects.Developed by Mitek Distr
+item,1981,431,MB04,7,review,abstract_boundary_join,", to increase its profitand attain SCC. Our resu"
+item,1982,432,MB05,1,review,abstract_boundary_join,between retailer types.The simulation results s
+item,1984,432,MB05,3,review,abstract_boundary_join,d vehicle-to-grid (V2G).We find that V1G under t
+item,1989,433,MB06,4,review,abstract_boundary_join,"focused model attention.In this session, we pres"
+item,1992,434,MB07,1,review,abstract_boundary_join,cer screening schedules.This talk presents two c
+item,1998,436,MB09,3,review,abstract_boundary_join,h as paths and 3-cycles.We show that strongly po
+item,2001,437,MB10,2,source,empty_abstract,2 - Panelist
+item,2002,437,MB10,3,source,empty_abstract,3 - Panelist
+item,2003,437,MB10,4,source,empty_abstract,4 - Panelist
+item,2004,437,MB10,5,source,empty_abstract,5 - Panelist
+item,2006,438,MB11,2,review,abstract_boundary_join,ency caesarean sections.We use statistical model
+item,2011,439,MB12,2,review,abstract_boundary_join,"enhance patient safety.In particular, we develo"
+item,2015,440,MB13,2,review,abstract_boundary_join,tomer abandonment costs.We derive non-asymptotic
+item,2021,441,MB14,3,review,abstract_boundary_join,"x-col="""" agent-turn""="""">Problem definition: A gr"
+item,2023,442,MB15,1,review,abstract_boundary_join,e decisions in the game.After the derecho occurs
+item,2031,443,MB16,4,review,abstract_boundary_join,at the indicator level.MADIS helps identify how
+item,2043,447,MB20,4,review,abstract_boundary_join,ning physical evolution.We propose a physics-gui
+item,2044,447,MB20,5,review,abstract_boundary_join,"an unsupervised manner.Instead, we introduce a"
+item,2050,449,MB22,1,source,empty_abstract,1 - Panelist
+item,2051,449,MB22,2,source,empty_abstract,2 - Panelist
+item,2052,449,MB22,3,source,empty_abstract,3 - Panelist
+item,2054,449,MB22,5,source,empty_abstract,5 - Panelist
+item,2059,451,MB24,2,review,abstract_boundary_join,post-consumer householdend. Unlike the commerci
+item,2061,452,MB25,1,review,abstract_boundary_join,generation approach (CGNN-DP) for machine sched
+item,2065,453,MB26,1,review,abstract_boundary_join,igns are more effective.When checkpoint placemen
+item,2067,453,MB26,3,review,abstract_boundary_join,e and emotional demands.This research introduces
+item,2071,454,MB27,3,review,abstract_boundary_join,encountered in practice?Structural estimation ad
+session,455,455,MB28,,review,session_cancel_marker,"***CANCELLED***Market Estimation, Revenue, and Competition"
+item,2073,455,MB28,2,review,status_marker,**Late Cancellation**
+session,455,455,MB28,,source,nonconsecutive_item_numbers,[2]
+item,2074,456,MB29,1,review,abstract_boundary_join,"t, retention, scrappage,charging infrastructure"
+item,2076,456,MB29,3,review,abstract_boundary_join,"ility under uncertainty.In this talk, I present"
+item,2077,456,MB29,4,review,abstract_boundary_join,traffic control center.The study proposes that
+item,2089,459,MB32,4,review,abstract_boundary_join,"xt2Zinc, and Learn2Zinc.Text2Model formalizes th"
+item,2090,459,MB32,5,review,abstract_boundary_join,ains largely unexplored.This talk demonstrates h
+item,2101,462,MB35,1,review,abstract_boundary_join,gorithmic amplification.We develop a multi-horiz
+item,2102,462,MB35,2,review,abstract_boundary_join,"x-col="""" agent-turn""="""">Donation based crowdfund"
+item,2110,463,MB36,4,review,abstract_boundary_join,ces remains challenging.To address the uncertain
+item,2130,468,MB41,1,review,abstract_boundary_join,holarly rigor and trust.This panel brings togeth
+item,2131,468,MB41,2,source,empty_abstract,2 - Panelist
+item,2132,468,MB41,3,source,empty_abstract,3 - Panelist
+item,2133,468,MB41,4,source,empty_abstract,4 - Panelist
+item,2134,468,MB41,5,source,empty_abstract,5 - Panelist
+item,2142,470,MB43,3,review,abstract_boundary_join,"difficult to interpret.In this study, we propos"
+item,2159,474,MB47,1,review,abstract_boundary_join,ule-based ADL protocols.We formulate ADL as an o
+item,2175,478,MB51,3,review,abstract_boundary_join,icult despite decades ofthermodynamics-based alg
+item,2176,479,MB52,1,review,abstract_boundary_join,en almost entirely open.This paper gives the fir
+item,2178,479,MB52,3,review,abstract_boundary_join,er capacity constraints.We develop a stylized dy
+item,2179,479,MB52,4,review,abstract_boundary_join,mizing private operator.Our main result is that
+item,2185,481,MB54,3,review,abstract_boundary_join,dgments expressed in it.This study provides a no
+item,2186,481,MB54,4,review,abstract_boundary_join,crowdsourced proposals.Since the introduction o
+item,2189,482,MB55,2,source,empty_abstract,2 - Panelist
+item,2190,482,MB55,3,source,empty_abstract,3 - Panelist
+item,2191,482,MB55,4,source,empty_abstract,4 - Panelist
+item,2192,482,MB55,5,source,empty_abstract,5 - Panelist
+item,2205,486,MB59,3,review,abstract_boundary_join,ediction accuracy alone?We study a sequential in
+item,2207,487,MB60,2,review,abstract_boundary_join,h these emerging assets.Robust decision support
+item,2208,487,MB60,3,review,abstract_boundary_join,ssion Simulator (MOVES).The model minimizes the
+item,2209,487,MB60,4,review,abstract_boundary_join,d flow allocation model.The results provide two
+item,2210,487,MB60,5,review,abstract_boundary_join,certain shipping demand.We model a decentralized
+item,2211,487,MB60,6,review,abstract_boundary_join,erogeneous participants?We propose a cooperative
+item,2232,493,MB66,1,source,empty_abstract,1 - Panelist
+item,2233,493,MB66,2,source,empty_abstract,2 - Panelist
+item,2234,493,MB66,3,source,empty_abstract,3 - Panelist
+item,2235,493,MB66,4,source,empty_abstract,4 - ***No Show***Panelist
+item,2238,494,MB67,3,source,empty_abstract,3 - Panelist
+item,2239,494,MB67,4,source,empty_abstract,4 - Panelist
+item,2240,494,MB67,5,source,empty_abstract,5 - Panelist
+item,2241,494,MB67,6,source,empty_abstract,6 - Panelist
+item,2242,495,MB68,1,source,empty_abstract,1 - Panelist
+item,2244,495,MB68,3,source,empty_abstract,3 - Panelist
+item,2245,495,MB68,4,source,empty_abstract,4 - Panelist
+item,2246,495,MB68,5,source,empty_abstract,5 - Panelist
+item,2247,495,MB68,6,source,empty_abstract,6 - Panelist
+item,2248,495,MB68,7,source,empty_abstract,7 - Panelist
+item,2249,495,MB68,8,source,empty_abstract,8 - Panelist
+item,2251,496,MB69,2,review,abstract_boundary_join,"ganizational capability.In a perfect world, port"
+item,2252,496,MB69,3,review,abstract_boundary_join,s own set of challenges.A durable production sol
+item,2253,496,MB69,4,review,abstract_boundary_join,decisions in the field.Chevron is targeting bil
+item,2288,500,MC01,3,review,abstract_boundary_join,the training processes.We would like to be able
+item,2303,503,MC04,2,review,abstract_boundary_join,"recommendation quality.We propose a two-step, r"
+item,2304,503,MC04,3,review,abstract_boundary_join,ion opioid supply chain.Leveraging comprehensive
+item,2308,504,MC05,3,review,abstract_boundary_join,profit and total waste.We develop a two-stage m
+item,2316,506,MC07,2,review,abstract_boundary_join,"ddress these challenges.In this talk, I reflect"
+item,2319,508,MC09,1,review,abstract_boundary_join,"ore surgery, requiring atrade-off between predic"
+item,2329,510,MC11,3,review,abstract_boundary_join,d telepsychiatry visits.We propose an integrated
+item,2332,511,MC13,2,review,abstract_boundary_join,omise system efficiency.We develop a framework t
+item,2334,511,MC13,4,review,abstract_boundary_join,en these two objectives.We first establish a ben
+item,2336,511,MC13,6,review,abstract_boundary_join,"assignment performance.To address this problem,"
+item,2339,512,MC14,3,review,abstract_boundary_join,GPU computing services.We study this problem th
+item,2343,513,MC15,2,review,abstract_boundary_join,ct assignment scenarios.Our results show how org
+item,2344,513,MC15,3,review,abstract_boundary_join,"before defects escalate.To bridge this gap, we p"
+item,2348,514,MC16,2,review,abstract_boundary_join,"lti-criteria assessment.To build the framework,"
+item,2353,515,MC17,3,review,abstract_boundary_join,er than point estimates.We present a forecasting
+item,2361,518,MC20,3,source,empty_abstract,3 - Panelist
+item,2362,518,MC20,4,source,empty_abstract,4 - Panelist
+item,2376,521,MC23,3,review,status_marker,**Late Cancellation**
+item,2383,523,MC25,4,review,abstract_boundary_join,"onsmoothness, and noise.As a central example, I"
+item,2384,524,MC26,1,review,abstract_boundary_join,item-specific penalties.We show that full replen
+item,2386,524,MC26,3,review,abstract_boundary_join,imited human assistance.Using large-scale transa
+item,2388,525,MC27,1,review,abstract_boundary_join,excess-inventory costs.We model the interaction
+item,2391,525,MC27,4,review,abstract_boundary_join,policy should look like.We present a model of a
+item,2392,526,MC28,1,review,abstract_boundary_join,ctly sub-Gaussian noise.To address these limitat
+item,2393,526,MC28,2,review,abstract_boundary_join,ulation characteristics.The methodological core
+item,2396,527,MC29,2,review,abstract_boundary_join,e learning optimization.We present the first ana
+item,2404,529,MC31,3,review,abstract_boundary_join,"that are nonnegative on\[F=\{(x_1,x_2)\in\mathb"
+item,2406,529,MC31,5,review,abstract_boundary_join,"ein using perturbations.""Supported in part by NS"
+item,2408,530,MC32,1,review,abstract_boundary_join,ing at realistic scales.ML-guided MILP solving o
+item,2409,530,MC32,2,review,abstract_boundary_join,certify their behavior.We will describe several
+item,2416,532,MC34,2,review,abstract_boundary_join,zation under uncertaintyrely on Monte Carlo samp
+item,2420,533,MC35,2,review,abstract_boundary_join,mixed-integer programs.EnerGNN encodes problem
+item,2425,534,MC36,1,review,abstract_boundary_join,ified greedy algorithms.Exponential Decay of Err
+item,2429,534,MC36,5,review,abstract_boundary_join,which actions to retain.To address this action-s
+item,2432,535,MC38,1,review,abstract_boundary_join,nity recovery processes.To address these challen
+item,2441,537,MC40,3,review,abstract_boundary_join,health decision-making.We describe two compleme
+item,2447,538,MC41,4,review,abstract_boundary_join,ummarize local evidence.We propose a scale- and
+item,2451,539,MC42,2,review,abstract_boundary_join,ns adopting these tools.This paper examines whet
+item,2457,540,MC43,1,review,abstract_boundary_join,well beyond the stadium.The presenter draws on e
+item,2463,541,MC44,3,review,abstract_boundary_join,from strategic creators.Characterizing the marke
+item,2466,542,MC45,1,review,abstract_boundary_join,"nd assortment decisions.More generally, we ident"
+item,2476,544,MC47,2,review,abstract_boundary_join,in a unified framework.We first consider how to
+item,2480,544,MC47,6,review,status_marker,**Late Cancellation**
+item,2487,545,MC48,7,review,abstract_boundary_join,through a Cobb--Douglassupply-chain network wit
+item,2496,547,MC50,4,review,abstract_boundary_join,"mproving load balancing.Under diffusive scaling,"
+item,2504,549,MC52,4,review,abstract_boundary_join,ood appearance increase.The effects also vary sy
+item,2516,552,MC55,2,source,empty_abstract,2 - Panelist
+item,2517,552,MC55,3,source,empty_abstract,3 - Panelist
+item,2518,552,MC55,4,source,empty_abstract,4 - Panelist
+item,2519,552,MC55,5,source,empty_abstract,5 - Panelist
+item,2534,556,MC59,1,review,abstract_boundary_join,operational objectives.We focus on LLM inferenc
+item,2536,556,MC59,3,review,abstract_boundary_join,"e, or its value to them.Building on nonmarket wa"
+item,2537,556,MC59,4,review,abstract_boundary_join,ity price differentials.This talk bridges this c
+item,2538,557,MC60,1,review,abstract_boundary_join,mization is a problem oflongstanding theoretical
+item,2541,557,MC60,4,review,abstract_boundary_join,nd avoid route failures.Treating training data c
+item,2551,560,MC63,2,review,status_marker,**Late Cancelation***
+item,2559,562,MC65,1,review,abstract_boundary_join,maximum regret observed.Extending from formulati
+item,2575,566,MC70,2,review,abstract_boundary_join,al impact of their work.Using examples from rene
+item,2639,576,MD09,1,review,abstract_boundary_join,t or equitable strategy.We introduce a novel scr
+item,2642,577,MD10,1,review,abstract_boundary_join,hold to distribute into.Methods. We simulate Ebo
+item,2643,577,MD10,2,review,abstract_boundary_join,ymptomatic transmission.We developed a compartme
+item,2644,577,MD10,3,review,abstract_boundary_join,"r across subpopulations.In this work, we study p"
+item,2647,578,MD11,1,source,empty_abstract,1 - Panelist
+item,2648,578,MD11,2,source,empty_abstract,2 - Panelist
+item,2650,578,MD11,4,source,empty_abstract,4 - Panelist
+item,2653,579,MD12,3,review,abstract_boundary_join,ips among complications.This research proposes a
+item,2654,579,MD12,4,review,abstract_boundary_join,one optimization model.This research formulates
+item,2656,579,MD12,6,review,abstract_boundary_join,not well characterized.Objectives: This study e
+item,2663,581,MD14,3,review,abstract_boundary_join,"bserved forecast errors.Finally, we extend the f"
+item,2664,581,MD14,4,review,abstract_boundary_join,"shapes cognitive costs.Specifically, customers"
+item,2676,583,MD16,5,review,abstract_boundary_join,ge demand-side pressure.This study investigates
+item,2677,584,MD17,1,review,abstract_boundary_join,headache classification.Method: A clinical Mayo
+item,2679,584,MD17,3,review,abstract_boundary_join,ear decision thresholds.This talk presents Ortho
+item,2682,585,MD18,1,review,abstract_boundary_join,"practical system scales.The transform method, pr"
+item,2687,586,MD19,5,review,abstract_boundary_join,reaches 0.972 accuracy.The results show that ac
+item,2697,588,MD21,3,review,abstract_boundary_join,acity during operations.To formally define and e
+item,2700,589,MD22,1,source,empty_abstract,1 - Panelist
+item,2701,589,MD22,2,source,empty_abstract,2 - Panelist
+item,2702,589,MD22,3,source,empty_abstract,3 - Panelist
+item,2709,591,MD24,3,review,abstract_boundary_join,dardized rescue pathway.We model rescue as two l
+item,2719,594,MD27,2,review,abstract_boundary_join,heir budget constraints.Prior work [Chaudhury et
+item,2722,595,MD28,1,review,abstract_boundary_join,mbination of modalities.We simulated ovarian can
+item,2723,595,MD28,2,review,abstract_boundary_join,"ign, large-scale freightnetwork modeling and dis"
+item,2725,595,MD28,4,review,abstract_boundary_join,t real-world operations.A sensor-informed optimi
+item,2731,596,MD29,6,review,abstract_boundary_join,to find these solutions.This presentation introd
+item,2736,597,MD30,5,review,abstract_boundary_join,"hat traps the algorithm.To overcome this, we pro"
+item,2737,598,MD31,1,review,abstract_boundary_join,the dominant bottleneck.We introduce a lifted AD
+item,2746,600,MD33,4,review,abstract_boundary_join,"ull classical solutions.In this work, we present"
+item,2747,600,MD33,5,review,abstract_boundary_join,ch toward global optima.As a first step toward t
+item,2753,602,MD35,1,review,abstract_boundary_join,"cy-gradient fine-tuning.On average, a single mod"
+item,2767,604,MD37,1,review,abstract_boundary_join,centives for prevention.Our analysis reveals thr
+item,2775,605,MD38,4,review,abstract_boundary_join,cision and deliberation.We propose a framework f
+item,2785,607,MD40,3,source,empty_abstract,3 - Panelist
+item,2786,607,MD40,4,source,empty_abstract,4 - Panelist
+item,2787,607,MD40,5,source,empty_abstract,5 - Panelist
+item,2797,609,MD42,5,review,abstract_boundary_join,he data I actually have?This talk presents a fin
+item,2800,610,MD43,3,review,abstract_boundary_join,"pattern solution space.Finally, problem instanc"
+item,2813,613,MD46,2,review,abstract_boundary_join,"s complex choice models?In particular, we propos"
+item,2824,615,MD48,5,review,abstract_boundary_join,n and order-book events.We focus on three mechan
+item,2848,621,MD54,1,review,abstract_boundary_join,"sion support approaches.In this study, we consid"
+item,2854,622,MD55,2,source,empty_abstract,2 - Panelist
+item,2855,622,MD55,3,source,empty_abstract,3 - Panelist
+item,2856,622,MD55,4,source,empty_abstract,4 - Panelist
+item,2857,622,MD55,5,source,empty_abstract,5 - Panelist
+item,2859,623,MD56,2,source,empty_abstract,2 - Panelist
+item,2860,623,MD56,3,source,empty_abstract,3 - Panelist
+item,2861,623,MD56,4,source,empty_abstract,4 - Panelist
+item,2864,624,MD57,3,review,abstract_boundary_join,ower flow can more fullycharacterize physical li
+item,2868,625,MD58,1,review,abstract_boundary_join,the binding constraint.A key bottleneck lies in
+item,2870,625,MD58,3,review,abstract_boundary_join,optimization approaches.This study develops an a
+session,628,628,MD61,,source,session_without_items,TSL Best Paper Award II
+item,2886,629,MD62,4,review,abstract_boundary_join,related delay penalties.Such a model would natur
+item,2900,633,MD66,2,source,empty_abstract,2 - Panelist
+item,2901,633,MD66,3,source,empty_abstract,3 - Panelist
+item,2902,633,MD66,4,source,empty_abstract,4 - Panelist
+item,2903,633,MD66,5,source,empty_abstract,5 - Panelist
+item,2908,636,MD70,1,source,empty_abstract,1 - Panelist
+item,2909,636,MD70,2,source,empty_abstract,2 - Panelist
+item,2910,636,MD70,3,source,empty_abstract,3 - Panelist
+item,2911,636,MD70,4,source,empty_abstract,4 - Panelist
+item,2912,636,MD70,5,source,empty_abstract,5 - Panelist
+item,2933,641,ME04,1,review,abstract_boundary_join,ons within supply sheds.Producers make decisions
+item,2939,642,ME05,3,review,abstract_boundary_join,durable-goods settings.We develop a model in wh
+item,2959,647,ME10,2,review,abstract_boundary_join,"commend the RZV vaccine.In 2024, models of COVID"
+item,2961,647,ME10,4,review,abstract_boundary_join,rly-stage data scarcity.Methods: We simulated ov
+item,2964,648,ME11,2,source,empty_abstract,2 - Panelist
+item,2965,648,ME11,3,source,empty_abstract,3 - ***No Show***Panelist
+item,2966,648,ME11,4,source,empty_abstract,4 - Panelist
+item,2967,648,ME11,5,source,empty_abstract,5 - Panelist
+item,2968,649,ME12,1,review,author_credential_as_name,"Shahd Tarman, System Science and Industrial Engineering, Binghamton University, Binghamton, NY, United States, Sreenath Chalil Madathil PhD, Mohammad T. Khasawneh, Ph.D, Harvir Singh Gambhir, MD, Amy Tucker, MD"
+item,2969,649,ME12,2,review,abstract_boundary_join,e utilized at admission.This study develops and
+item,2988,654,ME20,2,source,empty_abstract,2 - Moderator Panelist
+item,2989,654,ME20,3,source,empty_abstract,3 - Panelist
+item,2990,654,ME20,4,source,empty_abstract,4 - Panelist
+item,2991,654,ME20,5,source,empty_abstract,5 - Panelist
+item,2992,654,ME20,6,source,empty_abstract,6 - Panelist
+item,2997,656,ME22,1,source,empty_abstract,1 - Panelist
+item,2998,656,ME22,2,source,empty_abstract,2 - Panelist
+item,2999,656,ME22,3,source,empty_abstract,3 - Panelist
+item,3000,656,ME22,4,source,empty_abstract,4 - Panelist
+item,3001,656,ME22,5,source,empty_abstract,5 - Panelist
+item,3003,657,ME23,2,review,abstract_boundary_join,"y, limiting performance.To address this, disjunc"
+item,3004,657,ME23,3,review,abstract_boundary_join,e a cascade is underway.We present an adaptive m
+item,3005,657,ME23,4,review,abstract_boundary_join,tion certificate intact.This talk presents a lin
+item,3007,658,ME24,2,review,abstract_boundary_join,n difficult to validate.I address these challeng
+item,3008,658,ME24,3,review,abstract_boundary_join,"chemistry, and medicine.In this talk, we focus o"
+item,3011,659,ME25,2,review,abstract_boundary_join,this class of problems.We introduce a new spars
+item,3016,660,ME26,3,review,abstract_boundary_join,tinuous or multivariate.My goal is to inform end
+item,3017,660,ME26,4,review,abstract_boundary_join,l-and-error prescribing.Our outcome is the Patie
+item,3022,662,ME28,1,review,abstract_boundary_join,ive to human priorities.Poor allocation of scien
+item,3025,662,ME28,4,review,abstract_boundary_join,"ting clinical variables.Across MIMIC-III ICU, MI"
+item,3040,666,ME32,1,review,abstract_boundary_join,ion are fractional ones.Motivated by this perspe
+item,3053,669,ME35,1,review,abstract_boundary_join,n modelling assumptions.We compare tabular Q-lea
+item,3057,669,ME35,5,review,status_marker,**Late Cancelation***
+item,3070,672,ME38,3,review,abstract_boundary_join,onstraints between them.Another key advantage is
+item,3077,674,ME40,2,review,abstract_boundary_join,ed by global monitoring.We introduce a graph-loc
+item,3085,676,ME42,2,review,abstract_boundary_join,while reporting success.We introduce MarketingBe
+item,3086,676,ME42,3,review,status_marker,**Late Cancellation**
+item,3087,677,ME43,1,review,abstract_boundary_join,e UEFA Champions League.In contrast to conventio
+item,3088,677,ME43,2,review,abstract_boundary_join,"and how I can spend it.At first glance, this fi"
+item,3103,680,ME46,3,review,abstract_boundary_join,is weak or misspecified.We propose Generative Au
+item,3111,682,ME48,2,review,abstract_boundary_join,t-of-sample performance.We develop two noise-bas
+item,3119,683,ME49,4,review,abstract_boundary_join,real-world applications.We propose ASOCBA (Adapt
+item,3126,685,ME51,1,review,abstract_boundary_join,tailed job size setting.We will start by reviewi
+item,3127,685,ME51,2,review,role_as_talk,2 - Discussant
+item,3133,687,ME53,2,source,empty_abstract,2 - Panelist
+item,3134,687,ME53,3,source,empty_abstract,3 - Panelist
+item,3135,687,ME53,4,source,empty_abstract,4 - Panelist
+item,3136,687,ME53,5,source,empty_abstract,5 - Panelist
+item,3149,691,ME57,1,review,abstract_boundary_join,"ental inputs, is needed.We formulate a risk-weig"
+item,3150,691,ME57,2,review,abstract_boundary_join,trations of wind energy.Using phasor measurement
+item,3154,692,ME58,1,review,abstract_boundary_join,y projection activities.NEMS endogenously projec
+item,3158,692,ME58,5,review,abstract_boundary_join,across any NEMS module.The framework’s design i
+item,3164,694,ME60,2,review,abstract_boundary_join,tes of freight activity.This study proposes a co
+item,3169,695,ME61,1,review,abstract_boundary_join,molecular laboratories.We use a two-stage stoch
+item,3175,696,ME62,3,review,abstract_boundary_join,g real-world conditions.Our model relies on truc
+item,3182,698,ME64,1,review,abstract_boundary_join,of urban food networks.The framework identifies
+item,3185,698,ME64,4,review,status_marker,**No Show***
+item,3188,699,ME65,3,review,abstract_boundary_join,rely adversarial models.This research develops a
+item,3190,699,ME65,5,review,status_marker,**Late Cancellation**
+item,3192,700,ME69,2,source,empty_abstract,2 - Panelist
+item,3193,700,ME69,3,source,empty_abstract,3 - Panelist
+item,3194,700,ME69,4,source,empty_abstract,4 - Panelist
+item,3195,700,ME69,5,source,empty_abstract,5 - Panelist
+item,3198,701,ME70,3,review,abstract_boundary_join,in INFORMS OR/MS Today.This presentation report
+item,3202,705,TA01,1,review,abstract_boundary_join,e job with higher wages.We study the sequential
+item,3205,705,TA01,4,review,abstract_boundary_join,either identical or iid.When values are observab
+item,3206,705,TA01,5,review,abstract_boundary_join,past match failure rate.To interpret these findi
+item,3221,709,TA05,2,review,abstract_boundary_join,tegic market incentives.We develop a tractable e
+item,3226,710,TA06,2,review,abstract_boundary_join,and difficult to scale.This paper proposes an L
+item,3228,710,TA06,4,review,abstract_boundary_join,sorb demand variability.We formulate the problem
+item,3234,712,TA09,2,review,abstract_boundary_join,ect clinical complexity.To address these limitat
+item,3239,714,TA12,1,review,abstract_boundary_join,", and physical activity.We developed a full-stac"
+item,3242,714,TA12,4,review,abstract_boundary_join,nd largely irreversible.A discrete-event simulat
+item,3248,715,TA13,3,review,abstract_boundary_join,d benchmark evaluations.This paper provides the
+item,3249,715,TA13,4,review,abstract_boundary_join,erated synthetic demand?Motivated by this questi
+item,3250,716,TA14,1,review,abstract_boundary_join,and demand uncertainty.We find that year-end su
+item,3258,717,TA15,5,review,abstract_boundary_join,s at Bayer Crop Science.We describe a portfolio
+item,3269,719,TA17,4,review,abstract_boundary_join,"s pursue reorganization.These adjustments, howev"
+item,3275,721,TA21,3,review,abstract_boundary_join,"ce financial AI systems.First, GraphRAG for fina"
+item,3282,723,TA23,1,review,abstract_boundary_join,ompromising food access?We develop a three-tier
+item,3285,723,TA23,4,review,abstract_boundary_join,"the system performances.In general, this work co"
+item,3286,724,TA24,1,review,abstract_boundary_join,ast able to absorb them.This talk follows that a
+item,3287,724,TA24,2,review,abstract_boundary_join,times for examinations.The second project invol
+item,3288,724,TA24,3,review,abstract_boundary_join,ble resource scheduling.This talk primarily focu
+item,3292,725,TA25,4,review,abstract_boundary_join,able end-to-end methods.We introduce Dual-Guided
+item,3298,727,TA27,4,review,abstract_boundary_join,o manufacturing defects.We investigate these rel
+item,3299,728,TA28,1,review,abstract_boundary_join,"ormation into inference.Together, these directio"
+item,3305,729,TA29,4,review,abstract_boundary_join,rably with problem size.We present a GPU-native
+item,3314,731,TA31,3,review,abstract_boundary_join,value as in prior work.For product distribution
+item,3329,734,TA34,3,review,abstract_boundary_join,everal distinct regimes.As the influence of stoc
+item,3333,735,TA35,2,review,abstract_boundary_join,outinely exceeds supply.This allocation challeng
+item,3335,735,TA35,4,review,abstract_boundary_join,ring or message passing.We show that the resulti
+item,3339,736,TA36,3,review,abstract_boundary_join,ving product catalogues.We propose a trajectory-
+item,3343,737,TA37,2,review,abstract_boundary_join,than a static rulebook.I focus on three shifts.
+item,3344,737,TA37,3,review,abstract_boundary_join,underlying determinants.This study designs a cho
+item,3346,737,TA37,5,review,status_marker,**Late Cancellation**
+item,3349,738,TA38,3,review,abstract_boundary_join,house database response.We then incorporate the
+item,3364,741,TA41,3,review,abstract_boundary_join,viewership forecasts toplan content and marketi
+item,3369,742,TA42,5,review,abstract_boundary_join,"pply chain coordination.We introduce DELTA, a Dy"
+item,3371,742,TA42,7,review,abstract_boundary_join,"reproducible replanning.Built on LangGraph, the"
+item,3376,743,TA44,5,review,abstract_boundary_join,reinforcement learning.All our findings suggest
+item,3377,744,TA45,1,review,abstract_boundary_join,y the sheer human effortrequired. Although recen
+item,3381,744,TA45,5,review,abstract_boundary_join,"language models (LLMs).In this paper, we propos"
+item,3383,745,TA46,2,review,abstract_boundary_join,on over possible panels.We design algorithms tha
+item,3385,745,TA46,4,review,abstract_boundary_join,ing on AI effectiveness.When manipulation is pro
+item,3395,748,TA49,1,review,abstract_boundary_join,"and reduced food access.Overall, our study indic"
+item,3398,748,TA49,4,review,status_marker,**Late Cancellation**
+item,3404,750,TA51,1,review,abstract_boundary_join,BMs) to derive realisticstructures describing co
+item,3425,754,TA55,4,review,abstract_boundary_join,iberate jamming attacks.This study presents a ne
+item,3458,762,TA65,5,review,abstract_boundary_join,"tasked to protect from.In principle, one could"
+item,3479,767,TB04,6,review,abstract_boundary_join,"x-col="""" agent-turn""="""">Crowdsourcing platforms"
+item,3490,770,TB07,2,review,abstract_boundary_join,"nto outcome assessments.In this study, we analyz"
+item,3496,772,TB09,1,review,abstract_boundary_join,aiting itself is lethal.We model patient surviva
+item,3499,772,TB09,4,review,abstract_boundary_join,cal work in this domain.We describe the construc
+item,3500,772,TB09,5,review,abstract_boundary_join,(95% CI 0.005 to 0.021).These findings highlight
+item,3502,773,TB10,1,review,abstract_boundary_join,ch as pharmacovigilance.Objective: This study ev
+item,3515,775,TB12,4,review,abstract_boundary_join,or unevenly informative.This study proposes RiVa
+item,3525,777,TB14,3,review,abstract_boundary_join,scheduling in practice.Using a two-class fluid
+item,3527,778,TB15,1,review,abstract_boundary_join,ing strategy adaptation.The proposed framework f
+item,3531,778,TB15,5,review,abstract_boundary_join,acturing (AM) processes.This study proposes a ma
+item,3535,779,TB16,4,review,abstract_boundary_join,uce alcohol consumption.This research was design
+item,3537,779,TB16,6,review,abstract_boundary_join,ertical differentiation.The analysis yields thre
+item,3538,779,TB16,7,review,abstract_boundary_join,support for our theory.Managerial Summary: As e
+item,3539,780,TB17,1,review,abstract_boundary_join,econd-tier distribution.We formulate the problem
+item,3542,780,TB17,4,review,abstract_boundary_join,fer several benefits forpackage delivery. Drones
+item,3546,782,TB19,2,source,empty_abstract,2 - Panelist
+item,3547,782,TB19,3,source,empty_abstract,3 - Panelist
+item,3548,782,TB19,4,source,empty_abstract,4 - Panelist
+item,3549,783,TB20,1,review,abstract_boundary_join,on studies show that theproposed framework is ef
+item,3554,784,TB21,2,review,abstract_boundary_join,potential safety risks.This work proposes a sem
+item,3564,786,TB23,2,review,abstract_boundary_join,"x-col="""" agent-turn""="""">University admissions of"
+item,3567,787,TB24,1,review,abstract_boundary_join,"h numerical experiments.In the second part, we s"
+item,3570,788,TB25,1,review,abstract_boundary_join,multiple drivers accept.we formalize the single-
+item,3571,788,TB25,2,review,abstract_boundary_join,"x-col="""" agent-turn""="""">There is increasing inte"
+item,3576,789,TB26,3,review,abstract_boundary_join,earning to address both.I first study how learni
+item,3577,790,TB27,1,review,abstract_boundary_join,ixed nesting conditions.Motivated by the inheren
+item,3584,792,TB29,2,review,abstract_boundary_join,is overly conservative.The K-adaptability parad
+item,3595,794,TB31,3,review,abstract_boundary_join,es are known in advance.For the i.i.d. price set
+item,3598,795,TB32,1,review,abstract_boundary_join,"from observational data.In this talk, we focus o"
+item,3599,795,TB32,2,review,abstract_boundary_join,s tractable in practice.We investigate this trad
+item,3601,795,TB32,4,review,status_marker,**Late Cancelation**
+item,3606,796,TB33,3,review,abstract_boundary_join,ed within these methods.Our theoretical framewor
+item,3614,798,TB35,1,review,abstract_boundary_join,committing to adoption.Existing studies either
+item,3616,798,TB35,3,review,abstract_boundary_join,-fractile decision rule.The main contribution is
+item,3625,800,TB37,2,review,abstract_boundary_join,"d to atypical offerings.We choose Steam, the pre"
+item,3638,802,TB39,3,review,abstract_boundary_join,distribution satisfies.We study policy optimiza
+item,3658,806,TB43,4,review,abstract_boundary_join,"x-col="""" agent-turn""="""">Propensity score matchin"
+item,3659,806,TB43,5,review,abstract_boundary_join,", and revisit intention.This study examines how"
+item,3674,809,TB46,4,review,abstract_boundary_join,demand-response events.Collaborating with major
+item,3675,809,TB46,5,review,status_marker,***No Show**
+item,3676,810,TB47,1,review,abstract_boundary_join,"ion, and financial risk.Using China as the empir"
+item,3677,810,TB47,2,review,abstract_boundary_join,urrent and future goals.We formulate the investo
+item,3680,811,TB48,1,review,abstract_boundary_join,e competitive structure.This paper develops a th
+item,3681,811,TB48,2,review,abstract_boundary_join,"ies have recently gainedpopularity, notably the"
+item,3688,812,TB49,2,review,abstract_boundary_join,orically less realistic.We present a framework f
+item,3691,813,TB50,1,review,abstract_boundary_join,tly preemptive restarts.We begin by studying a s
+item,3694,813,TB50,4,review,abstract_boundary_join,rameters post-promotion.We study a large-scale s
+item,3695,813,TB50,5,review,abstract_boundary_join,long-run average profit.We first consider the se
+item,3700,815,TB52,1,review,abstract_boundary_join,ity of the final output.We design a randomized c
+item,3704,815,TB52,5,review,abstract_boundary_join,ested healthcare market.Our model captures heter
+item,3717,818,TB55,4,review,abstract_boundary_join,"Abstract:Over 75,000 utility-scal"
+item,3720,819,TB56,2,review,abstract_boundary_join,"under hotter conditions.In this study, we focus"
+item,3725,820,TB57,3,review,abstract_boundary_join,iability and resilience.This study develops an e
+item,3726,820,TB57,4,review,abstract_boundary_join,system could experience.Using a high resolution
+item,3733,822,TB60,3,review,abstract_boundary_join,rn to ChatGPT over time.We analyze longitudinal
+item,3735,823,TB62,1,review,abstract_boundary_join,ence-verified opponents.During the subsequent fi
+item,3739,823,TB62,5,review,abstract_boundary_join,as codeshare agreements.This study develops a bi
+item,3741,824,TB63,2,review,abstract_boundary_join,nd traveler equilibrium.The framework distinguis
+item,3753,827,TC01,2,review,abstract_boundary_join,mproves market outcomes.Our analysis shows that
+item,3761,829,TC03,1,review,abstract_boundary_join,"mine platform viability.To mitigate this, we pro"
+item,3767,830,TC04,2,review,abstract_boundary_join,cates reduce violations.We provide the first qua
+item,3774,831,TC05,4,review,abstract_boundary_join,stainability objectives.We study sustainable pro
+item,3775,831,TC05,5,review,abstract_boundary_join,oss a network containingreverse-flow arcs (retur
+item,3777,832,TC06,2,review,abstract_boundary_join,buyer-supplier setting.Using a game-theoretic m
+item,3781,833,TC07,2,review,abstract_boundary_join,rtainty-aware rerouting.We combine predictions o
+item,3795,836,TC11,3,review,abstract_boundary_join,"or “two-capital,” model.In the proposed model, e"
+item,3796,836,TC11,4,review,abstract_boundary_join,erationally inefficient.This study proposes a da
+item,3800,837,TC12,3,review,abstract_boundary_join,tainty in future demand.Using data from the Arka
+item,3801,837,TC12,4,review,abstract_boundary_join,tigation remain limited.Our goal was to develop
+item,3822,841,TC16,6,review,abstract_boundary_join,geospatial data sources.This study proposes a hi
+item,3823,841,TC16,7,review,abstract_boundary_join,inces from 2002 to 2021.The results support the
+item,3829,842,TC17,6,review,abstract_boundary_join,he financial multiplier.This talk provides the e
+item,3843,846,TC21,3,review,abstract_boundary_join,mited experimental data.We propose Decision-Awar
+item,3856,849,TC24,5,review,abstract_boundary_join,"ty, and waste reduction.In this paper, we study"
+item,3858,850,TC25,2,review,abstract_boundary_join,"fault diagnosis, energysavings, and reliable bu"
+item,3859,850,TC25,3,review,abstract_boundary_join,tion remain unaddressed.We combine tensor decomp
+item,3865,851,TC26,2,review,abstract_boundary_join,and improves efficiency.Each snapshot is represe
+item,3870,852,TC27,2,review,abstract_boundary_join,sponding buffer is full.We develop a regulated m
+item,3872,852,TC27,4,review,abstract_boundary_join,edule generation scheme.To improve search qualit
+item,3898,857,TC33,4,review,abstract_boundary_join,conditions hold at everyupper-level variable $x$
+item,3901,858,TC34,3,review,abstract_boundary_join,"ction descent arguments.In this work, we study q"
+item,3904,859,TC35,2,review,abstract_boundary_join,ation remain incomplete.Recent theoretical resul
+item,3909,860,TC37,1,review,abstract_boundary_join,erate this relationship.Methodology & findings:
+item,3931,864,TC41,3,review,abstract_boundary_join,"ng decision tree models.First, we introduce SPLI"
+item,3937,865,TC42,5,review,abstract_boundary_join,omplete historical data.Our approach leverages a
+item,3938,866,TC43,1,review,abstract_boundary_join,wise met proportionally.We then characterize the
+item,3942,867,TC44,1,review,abstract_boundary_join,terminants across tasks.We propose a new meta-le
+item,3952,869,TC46,2,review,abstract_boundary_join,item under an exogenousdeadline: a seller makes
+item,3953,869,TC46,3,review,abstract_boundary_join,ing independent demands.Motivated by our collabo
+item,3958,870,TC47,3,review,abstract_boundary_join,rrent trading volume is.To test whether there wa
+item,3971,874,TC51,1,review,abstract_boundary_join,failure and system exit.The analysis identifies
+item,3977,875,TC52,3,review,abstract_boundary_join,cross hotels and nights.Our central finding is t
+item,3996,879,TC56,4,review,abstract_boundary_join,power shutoff planning.We present an early-stag
+item,3997,879,TC56,5,review,abstract_boundary_join,"cs, and social behavior.We present a GraphRAG fr"
+item,4003,880,TC57,5,review,abstract_boundary_join,"led counterfactual data.To address this, this st"
+item,4012,882,TC59,4,review,status_marker,***no Show**
+item,4014,882,TC59,6,review,abstract_boundary_join,ed into economic assets.Drawing on Alienation Th
+item,4016,883,TC60,1,review,abstract_boundary_join,", and expected outcomes.This study examines Sens"
+item,4022,884,TC61,3,review,abstract_boundary_join,d lower truck fill rate.The routing system plans
+item,4023,884,TC61,4,review,abstract_boundary_join,neck for plan promotion.This work presents the p
+item,4025,885,TC62,1,review,abstract_boundary_join,ing mothership movement.For a fixed target order
+item,4045,889,TD01,4,review,abstract_boundary_join,xchange for flexibility.To investigate the accep
+item,4049,890,TD02,3,review,abstract_boundary_join,or personal experiences.While contextual private
+item,4066,894,TD06,1,review,abstract_boundary_join,eory suggests otherwise.Our findings provide gui
+session,896,896,TD09,,source,nonconsecutive_item_numbers,"[1, 2, 4, 5]"
+item,4095,900,TD13,3,review,abstract_boundary_join,te for limited capacity.Motivated by this settin
+item,4111,904,TD19,2,review,status_marker,**No Show***
+item,4114,904,TD19,5,review,abstract_boundary_join,"true anomaly semantics.We present a two-stage,"
+item,4118,905,TD20,4,review,abstract_boundary_join,e experts across tokens.We propose a hardware-aw
+item,4123,906,TD21,4,review,abstract_boundary_join,nder no-regret learning.The talk will then move
+item,4129,907,TD22,4,review,abstract_boundary_join,hrough natural language.Building on our previous
+item,4131,908,TD23,2,review,abstract_boundary_join,ired for implementation.I show this is because t
+item,4132,908,TD23,3,review,abstract_boundary_join,nd ecosystem thickening.Using panel data for Chi
+item,4135,909,TD24,2,review,abstract_boundary_join,rent dual-task settings.This study is conducted
+item,4136,909,TD24,3,review,abstract_boundary_join,credibility assessment.This research proposes a
+item,4142,910,TD25,3,review,abstract_boundary_join,amming (MILP) model thatleverages a voxel-based
+item,4143,910,TD25,4,review,abstract_boundary_join,thematical optimization.Structural solutions are
+item,4144,910,TD25,5,review,abstract_boundary_join,ed oscillatory behavior.Because the shape and dy
+item,4146,911,TD26,2,review,abstract_boundary_join,odeling aging processes.This work presents a uni
+item,4147,911,TD26,3,review,abstract_boundary_join,n in biological systems.We propose a multivariat
+item,4149,911,TD26,5,review,abstract_boundary_join,manufacturing processes.To address this limitati
+item,4154,912,TD27,5,review,abstract_boundary_join,ing set of vertex bases.Our approach centers on
+item,4165,915,TD31,1,review,abstract_boundary_join,n explicit running time.We give the first single
+item,4167,915,TD31,3,review,abstract_boundary_join,able nonconvex problems.Given its foundational n
+item,4174,917,TD33,1,review,abstract_boundary_join,iple problem structures.Experiments performing f
+item,4176,917,TD33,3,review,abstract_boundary_join,"x-row""=""""><div grow""=""""><div py-1""="""" data-testi"
+item,4195,920,TD36,6,review,abstract_boundary_join,-of-success constraints.The framework integrates
+item,4198,921,TD37,2,review,abstract_boundary_join,"branch-and-bound paths.<div awi2gc""="""" data-sfc"
+item,4199,921,TD37,3,review,abstract_boundary_join,er linear program (ILP).Our formulation explicit
+item,4202,921,TD37,6,review,abstract_boundary_join,"nning network expansion.This problem, typically"
+item,4204,922,TD38,1,review,abstract_boundary_join,r-level heterogeneities.Our empirical analysis r
+item,4208,923,TD39,1,review,abstract_boundary_join,"ode--view-mode-full""=""""><div card--default""=""""><"
+item,4214,924,TD40,3,review,abstract_boundary_join,y used to track weapons.The same vulnerability e
+item,4223,927,TD43,1,review,abstract_boundary_join,dmissible perturbations.The robust support vecto
+item,4225,927,TD43,3,review,abstract_boundary_join,er to sustain over time.In a laboratory experime
+item,4235,929,TD45,4,review,abstract_boundary_join,"f time remains feasible.To address this problem,"
+item,4254,933,TD49,3,review,abstract_boundary_join,"ural Diffusion IntensityModels, a variational fr"
+item,4258,934,TD50,2,review,abstract_boundary_join,d admissible valuations.Our main results provide
+item,4281,938,TD54,7,review,abstract_boundary_join,"rvision for every class.Despite this progress, m"
+item,4292,941,TD57,2,review,abstract_boundary_join,remuneration mechanisms.This paper analyzes the
+item,4298,942,TD58,4,review,abstract_boundary_join,s and analyst workflows.We present a high-throug
+item,4301,943,TD59,3,review,abstract_boundary_join,r informational support.Although social media co
+item,4302,943,TD59,4,review,abstract_boundary_join,ine their effectiveness.We collected a three-mon
+item,4318,946,TD62,7,review,abstract_boundary_join,easible solution spaces.This study proposes a Ba
+item,4320,947,TD63,2,review,abstract_boundary_join,feeder overloading risk?We propose a mobility-aw
+item,4328,948,TD64,5,review,abstract_boundary_join,g for large-scale cases.The proposed approach is
+item,4335,950,TE02,2,review,abstract_boundary_join,"018; Dyer et al., 2003).This creates a clear tra"
+item,4339,951,TE03,1,review,abstract_boundary_join,igital content platform.We conduct a large-scale
+item,4340,951,TE03,2,review,abstract_boundary_join,oversight is necessary.We develop a benchmark t
+item,4362,955,TE07,4,review,abstract_boundary_join,gan offer for a patient.We develop a novel empir
+item,4381,960,TE14,1,review,abstract_boundary_join,under these conditions.The framework operates a
+item,4384,960,TE14,4,review,abstract_boundary_join,d research per customer.<div awsui_header_164jl_
+item,4388,962,TE19,1,review,abstract_boundary_join,n across domains costly.This paper presents D2LD
+item,4396,964,TE21,1,review,abstract_boundary_join,splay threshold effects.The empirical specificat
+item,4402,965,TE22,4,review,abstract_boundary_join,"ined variance estimates.In this paper, we propos"
+item,4404,966,TE23,1,review,abstract_boundary_join,l engineering solutions.Analysis indicates that
+item,4405,966,TE23,2,review,abstract_boundary_join,or product commingling.Our analysis identifies
+item,4408,966,TE23,5,review,abstract_boundary_join,"decision tools in wastemanagement, including li"
+item,4414,967,TE24,5,review,abstract_boundary_join,s of AI-based standards.This study aims to ident
+item,4417,968,TE25,3,review,abstract_boundary_join,served outcome directly.We propose a structured
+item,4428,970,TE28,2,review,abstract_boundary_join,ployment infrastructure.We will explore our ongo
+item,4430,970,TE28,4,review,abstract_boundary_join,nd their implementation.We will introduce the un
+item,4431,970,TE28,5,review,abstract_boundary_join,What'sBest Excel Add-in:Support for more Excel f
+item,4435,971,TE29,4,review,abstract_boundary_join,"t and device sizes grow.In this work, we investi"
+item,4438,972,TE30,2,review,abstract_boundary_join,on with local stability.Assuming the true distri
+item,4442,973,TE31,1,review,abstract_boundary_join,"has treewidth at most 2.In this work, we extend"
+item,4460,977,TE35,1,review,abstract_boundary_join,vorable risk conditions.We formulate the problem
+item,4461,977,TE35,2,review,abstract_boundary_join,in yield and throughput.We study the daily opera
+item,4462,977,TE35,3,review,abstract_boundary_join,onnected decision space.The framework formulates
+item,4466,978,TE36,2,review,abstract_boundary_join,ecomposition algorithms.2LRC-TND is evaluated th
+item,4468,978,TE36,4,review,abstract_boundary_join,exact bilevel framework.We model the problem as
+item,4475,979,TE37,6,review,abstract_boundary_join,"rgy optimization models.For model developers, MO"
+item,4490,983,TE41,2,review,abstract_boundary_join,es in a new environment.The method first identif
+item,4493,984,TE42,1,review,abstract_boundary_join,es from residual errors.Our central result is th
+item,4497,984,TE42,5,review,abstract_boundary_join,nger digital footprints.The study draws on algor
+item,4498,985,TE44,1,review,abstract_boundary_join,ives such as coupons anddiscounts to stimulate d
+item,4501,985,TE44,4,review,abstract_boundary_join,cale trained predictors.Our algorithm has an int
+item,4502,985,TE44,5,review,abstract_boundary_join,reveal only query type.We propose a novel type-
+item,4504,986,TE45,2,review,abstract_boundary_join,"paces like deep kernels.To break this dichotomy,"
+item,4512,988,TE47,2,review,abstract_boundary_join,al and retail investors.To resolve this architec
+item,4517,989,TE48,2,review,abstract_boundary_join,o the hindsight optimal.We design two policies:
+item,4521,990,TE49,2,review,abstract_boundary_join,ng from the comparisons.Each option has its own
+item,4523,990,TE49,4,review,abstract_boundary_join,roducing hallucinations.Our framework integrates
+item,4524,991,TE50,1,review,abstract_boundary_join,"neration, finite quantummemories, and decoherenc"
+item,4526,991,TE50,3,review,abstract_boundary_join,e for subsequent rounds.We formulate linear prog
+item,4534,992,TE51,6,review,abstract_boundary_join,latform ranking effects.This paper studies clust
+item,4551,996,TE56,2,review,abstract_boundary_join,"one-step regression, yetoscillation monitoring,"
+item,4553,996,TE56,4,review,abstract_boundary_join,hardness of the problem.We propose both compact
+item,4557,997,TE57,3,review,abstract_boundary_join,nd service requirements.Although demand response
+item,4563,998,TE58,4,review,abstract_boundary_join,"timate investment costs.In this talk, we introdu"
+item,4565,999,TE59,2,review,abstract_boundary_join,es read sponsored posts.A creator's incentive to
+item,4568,1000,TE60,2,review,abstract_boundary_join,cisions with AI support.Prior ERP education rese
+item,4578,1002,TE62,3,review,abstract_boundary_join,ion around school zones.This study proposes a de
+item,4595,1005,TE65,4,review,abstract_boundary_join,earch and non-detection.We then study the comput
+item,4604,1010,WA05,1,review,abstract_boundary_join,closed commercial APIs.We introduce a clinicall
+item,4606,1010,WA05,3,review,abstract_boundary_join,cognized as justifiable.This study assesses the
+item,4608,1010,WA05,5,review,abstract_boundary_join,ressed by either regime.We apply offline reinfor
+session,1012,1012,WA07,,source,nonconsecutive_item_numbers,"[2, 3, 4]"
+item,4616,1013,WA08,1,review,abstract_boundary_join,ndard retrieval metrics.We develop a patch-aware
+item,4620,1013,WA08,5,review,abstract_boundary_join,"ted mail correspondence.To achieve this, the sys"
+item,4621,1013,WA08,6,review,abstract_boundary_join,r than model preference.Our workflow externalize
+item,4625,1014,WA09,4,review,abstract_boundary_join,"ucture (i.e., priority).For large systems, we us"
+item,4626,1015,WA10,1,review,abstract_boundary_join,ne collaboration betweenthe hospitals. This cont
+item,4631,1016,WA11,2,review,abstract_boundary_join,and facility congestion.This study proposes a ma
+item,4633,1016,WA11,4,review,abstract_boundary_join,ough interfirm networks.We develop an LLM-based
+item,4636,1017,WA12,3,review,abstract_boundary_join,t-AI disagreement rates.The proposed framework a
+item,4639,1017,WA12,6,review,status_marker,**Late Cancellation**
+item,4639,1017,WA12,6,review,abstract_boundary_join,"rms in Punjab, Pakistan.In the first analytical"
+item,4645,1019,WA14,2,review,abstract_boundary_join,s the cost of borrowing.Methodology/results: We
+item,4646,1019,WA14,3,review,abstract_boundary_join,s and analyst forecasts.We measure NPOV by adapt
+item,4648,1020,WA15,1,review,abstract_boundary_join,"tant research challenge.To address this issue, t"
+item,4660,1022,WA17,2,review,abstract_boundary_join,and charging decisions.We propose a transformer
+item,4662,1022,WA17,4,review,abstract_boundary_join,delivery to the people.As these challenges appl
+item,4667,1023,WA18,5,review,abstract_boundary_join,rved county differences.We study 973 U.S. counti
+item,4670,1024,WA19,3,review,abstract_boundary_join,improving care delivery.Existing studies often a
+item,4677,1026,WA21,1,review,abstract_boundary_join,ke investment decisions.Using mixed-methods rese
+item,4678,1026,WA21,2,review,abstract_boundary_join,", Sri Lanka, and Uganda.Following Orlando et al."
+item,4680,1026,WA21,4,review,abstract_boundary_join,"x-col="""" agent-turn""="""">Neutrophil-to-lymphocyte"
+item,4681,1026,WA21,5,review,status_marker,**Late Cancellation**
+item,4681,1026,WA21,5,review,abstract_boundary_join,a-driven transformation.Keywords: Chief Data Off
+item,4683,1027,WA22,2,review,abstract_boundary_join,decision system itself.This study proposes a de
+item,4700,1030,WA25,3,review,abstract_boundary_join,rlier model generations.Prior work on model coll
+item,4701,1030,WA25,4,review,abstract_boundary_join,hes to these challenges.The first part develops
+item,4702,1031,WA26,1,review,abstract_boundary_join,icitly attributed to AI.Using a sample of public
+item,4704,1031,WA26,3,review,abstract_boundary_join,bor displacement using acontinuous-time birth-de
+item,4726,1036,WA31,1,review,abstract_boundary_join,"notone circuit diameter.The circuit diameter, in"
+item,4729,1036,WA31,4,review,abstract_boundary_join,liminate this ambiguity.I then discuss how these
+item,4735,1037,WA32,5,review,abstract_boundary_join,erent optimal decisions.We propose Decision-Focu
+item,4745,1039,WA34,5,review,abstract_boundary_join,electrostatic repulsion.The central modeling cha
+item,4748,1040,WA35,3,review,abstract_boundary_join,al omnichannel retailer.The problem couples two
+item,4749,1040,WA35,4,review,abstract_boundary_join,"ed using our algorithms.Time permitting, we shal"
+item,4752,1041,WA36,3,review,abstract_boundary_join,"ast horizon has elapsed.In this work, we study o"
+item,4754,1041,WA36,5,review,abstract_boundary_join,fit for bias correction.From a management perspe
+item,4756,1041,WA36,7,review,abstract_boundary_join,target error tolerance.We then extend the frame
+item,4757,1042,WA37,1,review,abstract_boundary_join,ph under node deletions.The design of sparse net
+item,4759,1042,WA37,3,review,abstract_boundary_join,statistics for recovery.We settle (up to logarit
+item,4766,1044,WA39,1,review,abstract_boundary_join,ss-relevant information.To address these challen
+item,4768,1044,WA39,3,review,abstract_boundary_join,"on, and fault diagnosis.We propose Nonstationary"
+item,4778,1047,WA42,2,review,abstract_boundary_join,using them effectively.Partnering with NABU—a t
+item,4780,1047,WA42,4,review,abstract_boundary_join,ctical dynamic policies.We compare common dynami
+item,4781,1048,WA43,1,review,abstract_boundary_join,the following question:Given a large number of
+item,4783,1048,WA43,3,review,abstract_boundary_join,with log-loss training.We develop a sharp oracl
+item,4791,1050,WA53,3,review,abstract_boundary_join,average coverage levels.This paper attempts to a
+item,4810,1055,WA58,1,review,abstract_boundary_join,can explicitly consider.This work presents a seq
+item,4812,1055,WA58,3,review,abstract_boundary_join,"al network requirements.To address this, we intr"
+item,4819,1056,WA59,5,review,abstract_boundary_join,CPU-GPU data transfers.We present and compare f
+item,4824,1057,WA60,5,review,abstract_boundary_join,behavioral information.We present two Quantum R
+item,4829,1058,WA61,5,review,abstract_boundary_join,upply-demand mismatches.These trade-offs warrant
+item,4830,1059,WA62,1,review,abstract_boundary_join,ravel-time improvements.To solve the resulting d
+item,4831,1059,WA62,2,review,abstract_boundary_join,er each design variable.We develop a Generalized
+item,4838,1061,WA64,1,review,abstract_boundary_join,terpretable policy code.We propose a bi-level au
+item,4842,1061,WA64,5,review,abstract_boundary_join,"s algorithm and viewers.In a slide interface, vi"
+item,4843,1062,WA65,1,review,abstract_boundary_join,mited customer evidence.The core contribution of
+item,4844,1062,WA65,2,review,abstract_boundary_join,cost-sharing strategies.The results show that op
+item,4848,1063,WB04,1,review,abstract_boundary_join,es them to replicate it.Using the Amazon Last-Mi
+item,4850,1063,WB04,3,review,abstract_boundary_join,the same logistics park.We formulate a Mixed-Int
+item,4851,1063,WB04,4,review,abstract_boundary_join,d fleet electrification.The strategic component
+item,4861,1066,WB07,2,review,abstract_boundary_join,ate-term staff planning.Using historical surgica
+item,4865,1067,WB08,2,review,abstract_boundary_join,t effects of promotions.To alleviate the blackbo
+item,4867,1067,WB08,4,review,abstract_boundary_join,"eting, finance, and IoT.This talk focuses on the"
+item,4873,1068,WB09,3,review,abstract_boundary_join,by clinician expertise.The response variable fo
+item,4885,1071,WB12,3,review,abstract_boundary_join,ngoing healthcare needs.Methods: This study deve
+item,4889,1072,WB13,3,review,abstract_boundary_join,ayed by their opponents.We introduce conditional
+item,4890,1072,WB13,4,review,abstract_boundary_join,mation during execution.We term this new framewo
+item,4895,1073,WB14,5,review,abstract_boundary_join,s of tradability in LPs.Methodology/Results. We
+item,4900,1074,WB15,5,review,abstract_boundary_join,"order deadlines are met.In this study, we analyz"
+item,4901,1075,WB16,1,review,abstract_boundary_join,quantitative validation.This paper develops an a
+item,4924,1080,WB21,2,review,abstract_boundary_join,"t pricing, respectively.Evaluating regulatory ad"
+item,4927,1080,WB21,5,review,abstract_boundary_join,meter-dependent support.We establish a unified o
+item,4939,1083,WB24,1,review,abstract_boundary_join,r temporal observations.We propose a Bayesian fr
+item,4949,1085,WB26,2,review,abstract_boundary_join,g heavy-traffic regimes.We show that for a syste
+item,4955,1086,WB27,4,review,abstract_boundary_join,ective: risk mitigation.We propose a novel decis
+item,4959,1087,WB28,3,review,abstract_boundary_join,with underlying solvers.This presentation review
+item,4961,1087,WB28,5,review,abstract_boundary_join,els from free-form text.Rather than producing so
+item,4963,1088,WB29,2,review,abstract_boundary_join,ms that incorporate dis-crete decisions. We intr
+item,4967,1089,WB30,2,review,abstract_boundary_join,"tied to a fixed traininghorizon, making them poo"
+item,4979,1091,WB32,4,review,abstract_boundary_join,e AppExchange ecosystem.Using a novel dataset tr
+item,4987,1093,WB34,2,review,abstract_boundary_join,one weighting up front.Existing first-order met
+item,4998,1095,WB36,3,review,abstract_boundary_join,er the same time limits.Keywords: Eigenvector ce
+item,5001,1095,WB36,6,review,abstract_boundary_join,odities to be available.Our formulation captures
+item,5011,1097,WB38,3,review,abstract_boundary_join,"ed problem in the field.Adoption, however, is th"
+item,5012,1097,WB38,4,review,abstract_boundary_join,"2023, attacks in Israel.Risk prediction was perf"
+item,5013,1098,WB41,1,review,abstract_boundary_join,selected several times.We show that the proport
+item,5017,1098,WB41,5,review,abstract_boundary_join,tment under uncertainty.We study sequential deci
+item,5024,1100,WB43,3,review,abstract_boundary_join,welfare and EV adoption.We then develop and esti
+item,5025,1100,WB43,4,review,abstract_boundary_join,"mputationally expensive.As a result, data-driven"
+item,5034,1103,WB54,3,review,abstract_boundary_join,namic pricing benchmark.We first derive an asymp
+item,5036,1104,WB55,1,review,abstract_boundary_join,on all previous bounds.Our algorithm is remarka
+item,5040,1105,WB56,2,review,abstract_boundary_join,"-scale entrants coexist.In this study, we constr"
+item,5041,1105,WB56,3,review,abstract_boundary_join,only partially explored.This work explores data-
+item,5043,1105,WB56,5,review,status_marker,**Late Cancellation**
+item,5045,1106,WB57,2,review,abstract_boundary_join,ble computational loads.To address the uncertain
+item,5048,1106,WB57,5,review,abstract_boundary_join,-driven decision-making.This work presents a hig
+item,5053,1107,WB58,5,review,abstract_boundary_join,as a transmission asset.This work develops a rel
+item,5061,1109,WB60,2,review,abstract_boundary_join,"technological frontier.For GPUs, competitive ad"
+item,5073,1112,WB63,3,review,abstract_boundary_join,he number of CAV agents.To ensure feasibility an
+item,5075,1112,WB63,5,review,abstract_boundary_join,e safe control solution.This work presents a sto
+item,5077,1112,WB63,7,review,abstract_boundary_join,freight transportation.Realizing the energy and
+item,5078,1113,WB64,1,review,abstract_boundary_join,"laces, understanding howthey shape competitive o"

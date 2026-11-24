@@ -1,0 +1,2985 @@
+{
+  "https://api.crossref.org/works?query.title=Case-pack+allocation+in+e-commerce+supply+chains&query.author=Myungeun+Eom&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:19.748690+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Myungeun+Eom&query.affiliation=Georgia+Institute+of+Technology&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:22.441623+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/msom.2024.1074",
+        "title": "Batching and Greedy Policies: How Good Are They in Dynamic Matching?",
+        "authors": [
+          {
+            "name": "Myungeun Eom",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0945-6253"
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      },
+      {
+        "doi": "10.1049/itr2.12542",
+        "title": "Two‐stage algorithm for traffic signal optimization and web‐service system development",
+        "authors": [
+          {
+            "name": "Seungyeop Lee",
+            "orgs": [
+              "Department of Industrial and Management Engineering Pohang University of Science and Technology (POSTECH)  Pohang Gyeongbuk Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2087-113X"
+          },
+          {
+            "name": "Myungeun Eom",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering Georgia Institute of Technology  Atlanta Georgia USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0945-6253"
+          },
+          {
+            "name": "Byung‐In Kim",
+            "orgs": [
+              "Department of Industrial and Management Engineering Pohang University of Science and Technology (POSTECH)  Pohang Gyeongbuk Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4526-2509"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Myungeun+Eom&query.bibliographic=Alejandro+Toriello+Case-pack+allocation+in+e-commerce+supply+chains&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:23.031797+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/msom.2024.1074",
+        "title": "Batching and Greedy Policies: How Good Are They in Dynamic Matching?",
+        "authors": [
+          {
+            "name": "Myungeun Eom",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0945-6253"
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Alejandro+Toriello&query.affiliation=Georgia+Tech+ISyE&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:23.110815+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/msom.2024.1074",
+        "title": "Batching and Greedy Policies: How Good Are They in Dynamic Matching?",
+        "authors": [
+          {
+            "name": "Myungeun Eom",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0945-6253"
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/opre.2022.0327",
+        "title": "Optimizing the Trade-off Between Batching and Waiting: Subadditive Dispatching",
+        "authors": [
+          {
+            "name": "Ignacio Erazo",
+            "orgs": [
+              "Amazon Fulfillment Technologies & Robotics, Amazon Science, Bellevue, Washington 98004"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6935-0864"
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/ijoo.2023.0002",
+        "title": "Temporal Bin Packing with Half-Capacity Jobs",
+        "authors": [
+          {
+            "name": "Christopher Muir",
+            "orgs": [
+              "School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2867-5662"
+          },
+          {
+            "name": "Luke Marshall",
+            "orgs": [
+              "Cloud Operations Research, Microsoft Research, Redmond, Washington 98052"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0633-4004"
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/moor.2021.1239",
+        "title": "Adaptive Bin Packing with Overflow",
+        "authors": [
+          {
+            "name": "Sebastian Perez-Salazar",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4534-7721"
+          },
+          {
+            "name": "Mohit Singh",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0827-233X"
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/moor.2023.0210",
+        "title": "Robust Online Selection with Uncertain Offer Acceptance",
+        "authors": [
+          {
+            "name": "Sebastian Perez-Salazar",
+            "orgs": [
+              "Department of Computational Applied Mathematics and Operations Research, Rice University, Houston, Texas 77005"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4534-7721"
+          },
+          {
+            "name": "Mohit Singh",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/trsc.2022.1125",
+        "title": "Fleet Sizing and Service Region Partitioning for Same-Day Delivery Systems",
+        "authors": [
+          {
+            "name": "Dipayan Banerjee",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0003-1888-0272"
+          },
+          {
+            "name": "Alan L. Erera",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Alejandro+Toriello&query.bibliographic=Myungeun+Eom+Case-pack+allocation+in+e-commerce+supply+chains&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:26.378978+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/msom.2024.1074",
+        "title": "Batching and Greedy Policies: How Good Are They in Dynamic Matching?",
+        "authors": [
+          {
+            "name": "Myungeun Eom",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0945-6253"
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/opre.2021.2138",
+        "title": "Dynamic Resource Allocation in the Cloud with Near-Optimal Efficiency",
+        "authors": [
+          {
+            "name": "Sebastian Perez-Salazar",
+            "orgs": [
+              "Georgia Institute of Technology, Atlanta, Georgia 30332;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4534-7721"
+          },
+          {
+            "name": "Ishai Menache",
+            "orgs": [
+              "Microsoft Research, Redmond, Washington 98052"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2540-236X"
+          },
+          {
+            "name": "Mohit Singh",
+            "orgs": [
+              "Georgia Institute of Technology, Atlanta, Georgia 30332;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0827-233X"
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "Georgia Institute of Technology, Atlanta, Georgia 30332;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/inte.2020.1068",
+        "title": "Dynamic Inventory Allocation for Seasonal Merchandise at Dillard’s",
+        "authors": [
+          {
+            "name": "Junxuan Li",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332;"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Alejandro Toriello",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3147-0764"
+          },
+          {
+            "name": "He Wang",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332;"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7444-2053"
+          },
+          {
+            "name": "Seth Borin",
+            "orgs": [
+              "Dillard’s Inc., Little Rock, Arkansas 72201"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Christina Gallarno",
+            "orgs": [
+              "Dillard’s Inc., Little Rock, Arkansas 72201"
+            ],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Large-Scale+Resilience+Planning+for+Wildfire-Prone+Electricity-System+via+Adaptive+Robust+Optimization&query.author=Shuyi+Chen&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:26.475721+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Shuyi+Chen&query.affiliation=Carnegie+Mellon+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:35.595304+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3711896.3736895",
+        "title": "Counterfactual Fairness Through Transforming Data Orthogonal to Bias",
+        "authors": [
+          {
+            "name": "Shuyi Chen",
+            "orgs": [
+              "Carnegie Mellon University, Pittsburgh, PA, USA"
+            ],
+            "orcid": "https://orcid.org/0009-0005-5869-7183"
+          },
+          {
+            "name": "Shixiang Zhu",
+            "orgs": [
+              "Carnegie Mellon University, Pittsburgh, PA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2241-6096"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/tsg.2025.3642407",
+        "title": "Global-Decision-Focused Neural ODEs for Proactive Grid Resilience Management",
+        "authors": [
+          {
+            "name": "Shuyi Chen",
+            "orgs": [
+              "Heinz College of Information Systems and Public Policy, Carnegie Mellon University, Pittsburgh, USA"
+            ],
+            "orcid": "https://orcid.org/0009-0005-5869-7183"
+          },
+          {
+            "name": "Ferdinando Fioretto",
+            "orgs": [
+              "School of Engineering and Applied Science, University of Virginia, Charlottesville, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1381-6776"
+          },
+          {
+            "name": "Feng Qiu",
+            "orgs": [
+              "Argonne National Laboratory, Lemont, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2819-2764"
+          },
+          {
+            "name": "Shixiang Zhu",
+            "orgs": [
+              "Heinz College of Information Systems and Public Policy, Carnegie Mellon University, Pittsburgh, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2241-6096"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Shuyi+Chen&query.bibliographic=Shixiang+Woody+Zhu+Large-Scale+Resilience+Planning+for+Wildfire-Prone+Electricity-System+via+Adaptive+Robust+Optimization&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:29.893302+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Shixiang+Woody+Zhu&query.affiliation=Carnegie+Mellon+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:30.700761+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3711896.3736895",
+        "title": "Counterfactual Fairness Through Transforming Data Orthogonal to Bias",
+        "authors": [
+          {
+            "name": "Shuyi Chen",
+            "orgs": [
+              "Carnegie Mellon University, Pittsburgh, PA, USA"
+            ],
+            "orcid": "https://orcid.org/0009-0005-5869-7183"
+          },
+          {
+            "name": "Shixiang Zhu",
+            "orgs": [
+              "Carnegie Mellon University, Pittsburgh, PA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2241-6096"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/ijds.2026.cfp.v05.n1",
+        "title": "Call for Papers—<i>INFORMS Journal on Data Science</i> Virtual Special Issue on the Dual Edge of AI: Catalyzing and Challenging the Future of Energy Systems",
+        "authors": [
+          {
+            "name": "Ahmed Aziz Ezzat",
+            "orgs": [
+              "Rutgers University, New Brunswick, New Jersey 08901"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5580-5223"
+          },
+          {
+            "name": "Merve Bodur",
+            "orgs": [
+              "The University of Edinburgh, Edinburgh EH8 9YL, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9276-3755"
+          },
+          {
+            "name": "Ramteen Sioshansi",
+            "orgs": [
+              "Carnegie Mellon University, Pittsburgh, Pennsylvania 15213"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1440-0158"
+          },
+          {
+            "name": "Zijun Zhang",
+            "orgs": [
+              "City University of Hong Kong, Hong Kong M5014, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2717-5033"
+          },
+          {
+            "name": "Shixiang (Woody) Zhu",
+            "orgs": [
+              "Carnegie Mellon University, Pittsburgh, Pennsylvania 15213"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2241-6096"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Shixiang+Woody+Zhu&query.bibliographic=Shuyi+Chen+Large-Scale+Resilience+Planning+for+Wildfire-Prone+Electricity-System+via+Adaptive+Robust+Optimization&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:31.501426+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Ramteen+Sioshansi&query.affiliation=Carnegie+Mellon+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:32.161842+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1109/jsyst.2026.3716565",
+        "title": "Relaxations of Operational Models of Electricity and Water Systems With Variable-Speed Pumps",
+        "authors": [
+          {
+            "name": "Weiying Gu",
+            "orgs": [
+              "The Ohio State University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6028-3706"
+          },
+          {
+            "name": "Ramteen Sioshansi",
+            "orgs": [
+              "Carnegie Mellon University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1440-0158"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/tpwrs.2024.3397590",
+        "title": "Comparing Participation Models in Electricity Markets for Hybrid Energy-Storage Resources",
+        "authors": [
+          {
+            "name": "Shubhrajit Bhattacharjee",
+            "orgs": [
+              "New York Independent System Operator, Rensselaer, NY, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4041-1416"
+          },
+          {
+            "name": "Ramteen Sioshansi",
+            "orgs": [
+              "Department of Engineering and Public Policy, Carnegie Mellon Electricity Industry Center, Department of Electrical and Computer Engineering, and Wilton E. Scott Institute for Energy Innovation, Carnegie Mellon University, Pittsburgh, PA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1440-0158"
+          },
+          {
+            "name": "Hamidreza Zareipour",
+            "orgs": [
+              "Department of Electrical and Computer Engineering, Schulich School of Engineering, University of Calgary, Calgary, AB, Canada"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2889-0386"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/ijds.2026.cfp.v05.n1",
+        "title": "Call for Papers—<i>INFORMS Journal on Data Science</i> Virtual Special Issue on the Dual Edge of AI: Catalyzing and Challenging the Future of Energy Systems",
+        "authors": [
+          {
+            "name": "Ahmed Aziz Ezzat",
+            "orgs": [
+              "Rutgers University, New Brunswick, New Jersey 08901"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5580-5223"
+          },
+          {
+            "name": "Merve Bodur",
+            "orgs": [
+              "The University of Edinburgh, Edinburgh EH8 9YL, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9276-3755"
+          },
+          {
+            "name": "Ramteen Sioshansi",
+            "orgs": [
+              "Carnegie Mellon University, Pittsburgh, Pennsylvania 15213"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1440-0158"
+          },
+          {
+            "name": "Zijun Zhang",
+            "orgs": [
+              "City University of Hong Kong, Hong Kong M5014, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2717-5033"
+          },
+          {
+            "name": "Shixiang (Woody) Zhu",
+            "orgs": [
+              "Carnegie Mellon University, Pittsburgh, Pennsylvania 15213"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2241-6096"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/tpwrs.2024.3501095",
+        "title": "Assessing the Capacity Value of Energy Storage That Provides Frequency Regulation",
+        "authors": [
+          {
+            "name": "Hyeong Jun Kim",
+            "orgs": [
+              "Department of Integrated Systems Engineering, The Ohio State University, Columbus, OH, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9811-4203"
+          },
+          {
+            "name": "Ramteen Sioshansi",
+            "orgs": [
+              "Department of Engineering and Public Policy, Carnegie Mellon Electricity Industry Center, Department of Electrical and Computer Engineering, Wilton E. Scott Institute for Energy Innovation, Carnegie Mellon University, Pittsburgh, PA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1440-0158"
+          },
+          {
+            "name": "Eamonn Lannoye",
+            "orgs": [
+              "Grid Operations &amp; Planning, EPRI Europe, Dublin, Ireland"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1370-2859"
+          },
+          {
+            "name": "Erik Ela",
+            "orgs": [
+              "Power Delivery and Utilization Department, Electric Power Research Institute, Palo Alto, CA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4459-7331"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Ramteen+Sioshansi&query.bibliographic=Shuyi+Chen+Large-Scale+Resilience+Planning+for+Wildfire-Prone+Electricity-System+via+Adaptive+Robust+Optimization&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:33.878354+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/s40518-026-00292-1",
+        "title": "Can Large-Scale Thermal Energy Storage Exploit the Effects of Renewable Generation on Wholesale Electricity Prices?",
+        "authors": [
+          {
+            "name": "Kenjiro Yagi",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Ramteen Sioshansi",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-1440-0158"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=An+Extreme+Value+Perspective+on+Learning+Stress+Laws&query.author=Anand+Deo&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:41.758433+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Anand+Deo&query.affiliation=Decision+Sciences&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:36.293573+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/opre.2021.0331",
+        "title": "Achieving Efficiency in Black-Box Simulation of Distribution Tails with Self-Structuring Importance Samplers",
+        "authors": [
+          {
+            "name": "Anand Deo",
+            "orgs": [
+              "Decision Sciences, Indian Institute of Management, Bangalore 560076, India"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3639-776X"
+          },
+          {
+            "name": "Karthyek Murthy",
+            "orgs": [
+              "Engineering Systems & Design, Singapore University of Technology & Design, Singapore 487372"
+            ],
+            "orcid": "https://orcid.org/0000-0003-1071-0981"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/lcsys.2024.3515861",
+        "title": "Reduced Sample Complexity in Scenario-Based Control System Design via Constraint Scaling",
+        "authors": [
+          {
+            "name": "Jaeseok Choi",
+            "orgs": [
+              "Department of Industrial and Manufacturing Engineering, The Pennsylvania State University, University Park, PA, USA"
+            ],
+            "orcid": "https://orcid.org/0009-0004-6867-1107"
+          },
+          {
+            "name": "Anand Deo",
+            "orgs": [
+              "Decision Sciences Area, Indian Institute of Management Bangalore, Bengaluru, India"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3639-776X"
+          },
+          {
+            "name": "Constantino Lagoa",
+            "orgs": [
+              "School of Electrical Engineering and Computer Science, The Pennsylvania State University, University Park, PA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6871-3240"
+          },
+          {
+            "name": "Anirudh Subramanyam",
+            "orgs": [
+              "Department of Industrial and Manufacturing Engineering, The Pennsylvania State University, University Park, PA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0001-5255-8821"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Anand+Deo&query.bibliographic=Mantu+Gupta+An+Extreme+Value+Perspective+on+Learning+Stress+Laws&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:39.622658+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Mantu+Gupta&query.affiliation=Indian+Institute+of+Management+Bangalore&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:47.759737+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Mantu+Gupta&query.bibliographic=Anand+Deo+An+Extreme+Value+Perspective+on+Learning+Stress+Laws&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:45.031812+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.title=Function-free+Optimization+via+Comparison+Oracles&query.author=Zikai+Xiong&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:48.317667+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Zikai+Xiong&query.affiliation=Northwestern+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:48.443260+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/moor.2024.0738",
+        "title": "Accessible Complexity Bounds for Restarted PDHG on Linear Programs with a Unique Optimizer",
+        "authors": [
+          {
+            "name": "Zikai Xiong",
+            "orgs": [
+              "Department of Industrial Engineering and Management Sciences, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3025-7846"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/moor.2024.0853",
+        "title": "High-Probability Polynomial-Time Complexity of Restarted Primal-Dual Hybrid Gradient Method for Linear Programming",
+        "authors": [
+          {
+            "name": "Zikai Xiong",
+            "orgs": [
+              "Department of Industrial Engineering and Management Sciences, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3025-7846"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/ijoc.2022.0291",
+        "title": "From an Interior Point to a Corner Point: Smart Crossover",
+        "authors": [
+          {
+            "name": "Dongdong Ge",
+            "orgs": [
+              "Antai School of Economics and Management, Shanghai Jiao Tong University, Shanghai 200030, China"
+            ],
+            "orcid": "https://orcid.org/0009-0006-9328-527X"
+          },
+          {
+            "name": "Chengwenjian Wang",
+            "orgs": [
+              "Department of Industrial and Systems Engineering, University of Minnesota, Minneapolis, Minnesota 55414"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4201-5433"
+          },
+          {
+            "name": "Zikai Xiong",
+            "orgs": [
+              "MIT Operations Research Center, Cambridge, Massachusetts 02139"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3025-7846"
+          },
+          {
+            "name": "Yinyu Ye",
+            "orgs": [
+              "Department of Management Science and Engineering, Stanford University, Stanford, California 94305"
+            ],
+            "orcid": "https://orcid.org/0009-0001-3239-2622"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Zikai+Xiong&query.bibliographic=Katya+Scheinberg+Function-free+Optimization+via+Comparison+Oracles&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:56.226676+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1137/22m1519286",
+        "title": "Using Taylor-Approximated Gradients to Improve the Frank–Wolfe Method for Empirical Risk Minimization",
+        "authors": [
+          {
+            "name": "Zikai Xiong",
+            "orgs": [
+              "MIT Operations Research Center, Cambridge, MA 02139 USA."
+            ],
+            "orcid": "https://orcid.org/0000-0003-3025-7846"
+          },
+          {
+            "name": "Robert M. Freund",
+            "orgs": [
+              "MIT Sloan School of Management, Cambridge, MA 02139 USA."
+            ],
+            "orcid": "https://orcid.org/0000-0002-1733-5363"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Katya+Scheinberg&query.affiliation=Georgia+Institute+of+Technology&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:04.954584+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/ijoo.2025.0123",
+        "title": "First- and Second-Order Stochastic Adaptive Regularization with Cubics: High-Probability Iteration and Sample Complexity",
+        "authors": [
+          {
+            "name": "Katya Scheinberg",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3547-1841"
+          },
+          {
+            "name": "Miaolan Xie",
+            "orgs": [
+              "Edwardson School of Industrial Engineering, Purdue University, West Lafayette, Indiana 47906"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8511-9649"
+          }
+        ]
+      },
+      {
+        "doi": "10.1080/24725854.2025.2469839",
+        "title": "Stochastic Gradients: Optimization, Simulation, Randomization, and Sensitivity Analysis",
+        "authors": [
+          {
+            "name": "Michael C. Fu",
+            "orgs": [
+              "Robert H. Smith School of Business & Institute for Systems Research, University of Maryland, College Park, MD, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2105-4932"
+          },
+          {
+            "name": "Jiaqiao Hu",
+            "orgs": [
+              "Department of Applied Mathematics and Statistics, State University of New York, Stony Brook, NY, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9999-672X"
+          },
+          {
+            "name": "Katya Scheinberg",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, GA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3547-1841"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/ijoo.2019.0016",
+        "title": "Convergence Rate Analysis of a Stochastic Trust-Region Method via Supermartingales",
+        "authors": [
+          {
+            "name": "Jose Blanchet",
+            "orgs": [
+              "Department of Industrial Engineering and Operations Research, Columbia University, New York, New York 10027"
+            ],
+            "orcid": "https://orcid.org/0000-0001-5895-0912"
+          },
+          {
+            "name": "Coralia Cartis",
+            "orgs": [
+              "Mathematical Institute, University of Oxford, Oxford OX1 3LB, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0963-5550"
+          },
+          {
+            "name": "Matt Menickelly",
+            "orgs": [
+              "Mathematics and Computer Science Division, Argonne National Laboratory, Lemont, Illinois 60439"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2023-0837"
+          },
+          {
+            "name": "Katya Scheinberg",
+            "orgs": [
+              "Department of Industrial and Systems Engineering, Lehigh University, Bethlehem, Pennsylvania 18015"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3547-1841"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Katya+Scheinberg&query.bibliographic=Zikai+Xiong+Function-free+Optimization+via+Comparison+Oracles&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:04.074994+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.title=Explaining+LLM+Rankings+with+Human-Interpretable+Concept+Axes&query.author=Yunxin+Sang&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:08.542816+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/mksc.2024.0983",
+        "title": "Frontiers: Reducing Disparity Between LLMs and Humans: Optimal LLM Sample Calibration",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Yunxin Sang",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0009-0002-4521-5796"
+          },
+          {
+            "name": "Ashish Agarwal",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9259-0113"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Yunxin+Sang&query.affiliation=University+of+Texas+at+Austin&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:05.678915+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/mksc.2024.0983",
+        "title": "Frontiers: Reducing Disparity Between LLMs and Humans: Optimal LLM Sample Calibration",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Yunxin Sang",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0009-0002-4521-5796"
+          },
+          {
+            "name": "Ashish Agarwal",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9259-0113"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Yunxin+Sang&query.bibliographic=Yan+Leng+Explaining+LLM+Rankings+with+Human-Interpretable+Concept+Axes&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:08.956714+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/mksc.2024.0983",
+        "title": "Frontiers: Reducing Disparity Between LLMs and Humans: Optimal LLM Sample Calibration",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Yunxin Sang",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0009-0002-4521-5796"
+          },
+          {
+            "name": "Ashish Agarwal",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9259-0113"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Yan+Leng&query.affiliation=University+of+Texas+at+Austin&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:16.547164+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3670865.3673632",
+        "title": "Can LLMs Mimic Human-Like Mental Accounting and Behavioral Biases?",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "University of Texas at Austin, Austin, Texas, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mnsc.2022.01130",
+        "title": "Adaptive Data Acquisition for Personalized Recommendations with Optimality Guarantees on Short-Form Video Platforms",
+        "authors": [
+          {
+            "name": "Junyu Cao",
+            "orgs": [
+              "McCombs School of Business, The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9235-1411"
+          },
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "McCombs School of Business, The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3736252.3742588",
+        "title": "Latent Neural Coupling of Risk and Time Preferences in LLMs Mirrors Human Biases",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "The University of Texas at Austin, Austin, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Trung Nguyen",
+            "orgs": [
+              "University of Texas at Austin, Austin, USA"
+            ],
+            "orcid": "https://orcid.org/0009-0003-3101-8078"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mksc.2024.0983",
+        "title": "Frontiers: Reducing Disparity Between LLMs and Humans: Optimal LLM Sample Calibration",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Yunxin Sang",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0009-0002-4521-5796"
+          },
+          {
+            "name": "Ashish Agarwal",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9259-0113"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/isre.2021.0343",
+        "title": "Calibration of Heterogeneous Treatment Effects in Randomized Experiments",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "McCombs School of Business, The University of Texas at Austin, Austin, Texas 78705"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Drew Dimmery",
+            "orgs": [
+              "Research Network Data Science, University of Vienna, 1090 Vienna, Austria"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9602-6325"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/isre.2024.0857",
+        "title": "SUVA: A Probabilistic Framework for Auditing LLMs with an Application to Social Preferences",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "McCombs School of Business, The University of Texas at Austin, Austin, Texas 78705"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Yuan Yuan",
+            "orgs": [
+              "Graduate School of Management,  University of California, Davis, Davis, California 95616"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6681-5710"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/isre.2023.0549",
+        "title": "Interpretable Recommendations and Parameter-Grounded LLM Explanations with Multigraph Attention",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "McCombs School of Business, The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Xiao Liu",
+            "orgs": [
+              "Leonard N. Stern School of Business, New York University, New York, New York 10012"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7093-8534"
+          },
+          {
+            "name": "Rodrigo Ruiz",
+            "orgs": [
+              "Neighborly, Waco, Texas 76707"
+            ],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/isre.2024.1097",
+        "title": "Beyond Pairwise Network Interactions: Implications for Information Centrality",
+        "authors": [
+          {
+            "name": "Sandro Claudio Lera",
+            "orgs": [
+              "Institute of Risk Analysis, Prediction and Management (Risks-X), Academy for Advanced Interdisciplinary Sciences, Southern University of Science and Technology, Shenzhen 518055, China; and College of Business, Southern University of Science and Technology, Shenzhen 518055, China"
+            ],
+            "orcid": "https://orcid.org/0009-0009-1359-565X"
+          },
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "McCombs School of Business, University of Texas at Austin, Austin, Texas 78705"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3479975",
+        "title": "Tourism Event Analytics with Mobile Phone Data",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "The University of Texas at Austin, Austin, TX, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Alejandro Noriega",
+            "orgs": [
+              "MIT, Amherst Street, MA, United States, USA"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Alex Pentland",
+            "orgs": [
+              "MIT, Amherst Street, MA, United States, USA"
+            ],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Yan+Leng&query.bibliographic=Yunxin+Sang+Explaining+LLM+Rankings+with+Human-Interpretable+Concept+Axes&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:09.619212+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/isre.2023.0549",
+        "title": "Interpretable Recommendations and Parameter-Grounded LLM Explanations with Multigraph Attention",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "McCombs School of Business, The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Xiao Liu",
+            "orgs": [
+              "Leonard N. Stern School of Business, New York University, New York, New York 10012"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7093-8534"
+          },
+          {
+            "name": "Rodrigo Ruiz",
+            "orgs": [
+              "Neighborly, Waco, Texas 76707"
+            ],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mksc.2024.0983",
+        "title": "Frontiers: Reducing Disparity Between LLMs and Humans: Optimal LLM Sample Calibration",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          },
+          {
+            "name": "Yunxin Sang",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0009-0002-4521-5796"
+          },
+          {
+            "name": "Ashish Agarwal",
+            "orgs": [
+              "The University of Texas at Austin, Austin, Texas 78712"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9259-0113"
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3670865.3673632",
+        "title": "Can LLMs Mimic Human-Like Mental Accounting and Behavioral Biases?",
+        "authors": [
+          {
+            "name": "Yan Leng",
+            "orgs": [
+              "University of Texas at Austin, Austin, Texas, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7084-2700"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Degradation-Aware+Workload+Allocation+and+Maintenance+Scheduling+for+Fleet+Operations&query.author=Ying+Fu&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:10.260404+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1109/tgrs.2026.3726938",
+        "title": "RDANet: Relative Degradation Aware Network for Infrared Small Target Detection",
+        "authors": [
+          {
+            "name": "Rui Liu",
+            "orgs": [
+              "Beijing Institute of Technology"
+            ],
+            "orcid": "https://orcid.org/0009-0006-7957-0947"
+          },
+          {
+            "name": "Jing Nie",
+            "orgs": [
+              "Beijing Institute of Technology"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Ying Fu",
+            "orgs": [
+              "Beijing Institute of Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6677-694X"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Ying+Fu&query.affiliation=University+of+Wisconsin-Madison&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:11.104153+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1109/tase.2025.3555165",
+        "title": "A Bayesian Spike-and-Slab Sensor Selection Approach for High-Dimensional Prognostics",
+        "authors": [
+          {
+            "name": "Ye Kwon Huh",
+            "orgs": [
+              "Department of Industrial and Systems Engineering, University of Wisconsin-Madison, Madison, WI, USA"
+            ],
+            "orcid": "https://orcid.org/0009-0003-6268-3724"
+          },
+          {
+            "name": "Ying Fu",
+            "orgs": [
+              "Department of Industrial and Systems Engineering, University of Wisconsin-Madison, Madison, WI, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7938-9669"
+          },
+          {
+            "name": "Kaibo Liu",
+            "orgs": [
+              "Department of Industrial and Systems Engineering, University of Wisconsin-Madison, Madison, WI, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2863-5748"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/tase.2025.3530845",
+        "title": "Degradation Modeling and Prognostic Analysis Under Unknown Failure Modes",
+        "authors": [
+          {
+            "name": "Ying Fu",
+            "orgs": [
+              "Department of Industrial and Systems Engineering, University of Wisconsin-Madison, Madison, WI, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7938-9669"
+          },
+          {
+            "name": "Ye Kwon Huh",
+            "orgs": [
+              "Department of Industrial and Systems Engineering, University of Wisconsin-Madison, Madison, WI, USA"
+            ],
+            "orcid": "https://orcid.org/0009-0003-6268-3724"
+          },
+          {
+            "name": "Kaibo Liu",
+            "orgs": [
+              "Department of Industrial and Systems Engineering, University of Wisconsin-Madison, Madison, WI, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2863-5748"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/tkde.2023.3328952",
+        "title": "Instance Selection via Voronoi Neighbors for Binary Classification Tasks",
+        "authors": [
+          {
+            "name": "Ying Fu",
+            "orgs": [
+              "School of Business Administration, South China University of Technology, Guangzhou, Guangdong, China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7938-9669"
+          },
+          {
+            "name": "Kaibo Liu",
+            "orgs": [
+              "Department of Industrial and Systems Engineering, University of Wisconsin-Madison, Madison, WI, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2863-5748"
+          },
+          {
+            "name": "Wenbin Zhu",
+            "orgs": [
+              "School of Business Administration, South China University of Technology, Guangzhou, Guangdong, China"
+            ],
+            "orcid": "https://orcid.org/0000-0003-1208-980X"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Optimization+over+Trained+Neural+Networks%3A+Going+Large+with+Gradient-Based+Algorithms&query.author=Thiago+Serra&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:14.328010+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/ijoc.2021.1065",
+        "title": "Template-Based Minor Embedding for Adiabatic Quantum Optimization",
+        "authors": [
+          {
+            "name": "Thiago Serra",
+            "orgs": [
+              "Bucknell University, Lewisburg, Pennsylvania 17837;"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8096-9804"
+          },
+          {
+            "name": "Teng Huang",
+            "orgs": [
+              "Lingnan (University) College, Sun Yat-sen University, 510275 Guangzhou, People’s Republic of China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-5718-2333"
+          },
+          {
+            "name": "Arvind U. Raghunathan",
+            "orgs": [
+              "Mitsubishi Electric Research Laboratories, Cambridge, Massachusetts 02139;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3173-3875"
+          },
+          {
+            "name": "David Bergman",
+            "orgs": [
+              "University of Connecticut, Storrs, Connecticut 06269"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5566-5224"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Thiago+Serra&query.affiliation=University+of+Iowa&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:14.984505+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/ijoc.2024.0902",
+        "title": "When Deep Learning Meets Polyhedral Theory: A Survey",
+        "authors": [
+          {
+            "name": "Joey Huchette",
+            "orgs": [
+              "Google Research, Cambridge, Massachusetts 02142"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3552-0316"
+          },
+          {
+            "name": "Gonzalo Muñoz",
+            "orgs": [
+              "Universidad de Chile, Santiago 8330111, Chile"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9003-441X"
+          },
+          {
+            "name": "Thiago Serra",
+            "orgs": [
+              "University of Iowa, Iowa City, Iowa 52242"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8096-9804"
+          },
+          {
+            "name": "Calvin Tsay",
+            "orgs": [
+              "Imperial College London, London SW7 2AZ, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2848-2809"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/ijoc.2019.0943",
+        "title": "When Lift-and-Project Cuts Are Different",
+        "authors": [
+          {
+            "name": "Egon Balas",
+            "orgs": [
+              "Tepper School of Business, Carnegie Mellon University, Pittsburgh, Pennsylvania 15213;"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Thiago Serra",
+            "orgs": [
+              "Freeman College of Management, Bucknell University, Lewisburg, Pennsylvania 17837"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8096-9804"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/inte.2025.0262",
+        "title": "Final Exam Scheduling at Bucknell University: A Case Study and Open-Source Tool",
+        "authors": [
+          {
+            "name": "Clara Chaplin",
+            "orgs": [
+              "Department of Mathematics & Statistics, Bucknell University, Lewisburg, Pennsylvania 17837"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Stanley Gai",
+            "orgs": [
+              "Department of Analytics and Operations Management, Bucknell University, Lewisburg, Pennsylvania 17837"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Samuel C. Gutekunst",
+            "orgs": [
+              "Department of Computer Science, Mathematics & Statistics, Bucknell University, Lewisburg, Pennsylvania 17837"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3516-2996"
+          },
+          {
+            "name": "Tsugunobu Miyake",
+            "orgs": [
+              "Department of Computer Science, Bucknell University, Lewisburg, Pennsylvania 17837"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Thiago Serra",
+            "orgs": [
+              "Department of Business Analytics, University of Iowa, Iowa City, Iowa 52242"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8096-9804"
+          },
+          {
+            "name": "Luke Snyder",
+            "orgs": [
+              "Department of Computer Science, Bucknell University, Lewisburg, Pennsylvania 17837"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Vy Tran",
+            "orgs": [
+              "Department of Computer Science, Bucknell University, Lewisburg, Pennsylvania 17837"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Lucas Waddell",
+            "orgs": [
+              "Department of Mathematics & Statistics, Bucknell University, Lewisburg, Pennsylvania 17837"
+            ],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Thiago+Serra&query.bibliographic=Jiatai+Tong+Optimization+over+Trained+Neural+Networks%3A+Going+Large+with+Gradient-Based+Algorithms&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:18.246858+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Jiatai+Tong&query.affiliation=Northwestern+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:17.225789+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Jiatai+Tong&query.bibliographic=Thiago+Serra+Optimization+over+Trained+Neural+Networks%3A+Going+Large+with+Gradient-Based+Algorithms&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:18.672243+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Yilin+Zhu&query.affiliation=University+of+Iowa&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:19.052216+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/ijoc.2024.0815",
+        "title": "An Extended Validity Domain for Constraint Learning",
+        "authors": [
+          {
+            "name": "Yilin Zhu",
+            "orgs": [
+              "Department of Mathematics, University of Iowa, Iowa City, Iowa 52242"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0745-5182"
+          },
+          {
+            "name": "Samuel Burer",
+            "orgs": [
+              "Department of Business Analytics, University of Iowa, Iowa City, Iowa 52242"
+            ],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.3390/educsci14121271",
+        "title": "The Contribution of Linguistic Distance to L3 Learning Motivation: A Cross-L2 Comparison of University English as a Foreign Language Learners",
+        "authors": [
+          {
+            "name": "Xuan Wang",
+            "orgs": [
+              "School of Foreign Studies, Northwestern Polytechnical University, Xi’an 710072, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5741-0065"
+          },
+          {
+            "name": "Yilin Zhu",
+            "orgs": [
+              "School of English Studies, Shanghai International Studies University, Shanghai 201620, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7838-7175"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Yilin+Zhu&query.bibliographic=Thiago+Serra+Optimization+over+Trained+Neural+Networks%3A+Going+Large+with+Gradient-Based+Algorithms&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:19.334530+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Samuel+Burer&query.affiliation=University+of+Iowa&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:19.700766+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/ijoc.2024.0815",
+        "title": "An Extended Validity Domain for Constraint Learning",
+        "authors": [
+          {
+            "name": "Yilin Zhu",
+            "orgs": [
+              "Department of Mathematics, University of Iowa, Iowa City, Iowa 52242"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0745-5182"
+          },
+          {
+            "name": "Samuel Burer",
+            "orgs": [
+              "Department of Business Analytics, University of Iowa, Iowa City, Iowa 52242"
+            ],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.1137/23m1545136",
+        "title": "A Semidefinite Relaxation for Sums of Heterogeneous Quadratic Forms on the Stiefel Manifold",
+        "authors": [
+          {
+            "name": "Kyle Gilman",
+            "orgs": [
+              "Department of Electrical and Computer Engineering, University of Michigan, Ann Arbor, MI 48109 USA."
+            ],
+            "orcid": "https://orcid.org/0000-0003-0370-5834"
+          },
+          {
+            "name": "Samuel Burer",
+            "orgs": [
+              "Department of Business Analytics, University of Iowa, Iowa City, IA 52242-1994 USA."
+            ],
+            "orcid": "https://orcid.org/0000-0001-5886-458X"
+          },
+          {
+            "name": "Laura Balzano",
+            "orgs": [
+              "Department of Electrical and Computer Engineering, University of Michigan, Ann Arbor, MI 48109 USA."
+            ],
+            "orcid": "https://orcid.org/0000-0003-2914-123X"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Samuel+Burer&query.bibliographic=Thiago+Serra+Optimization+over+Trained+Neural+Networks%3A+Going+Large+with+Gradient-Based+Algorithms&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:20.086708+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/s10957-023-02168-6",
+        "title": "A Strengthened SDP Relaxation for Quadratic Optimization Over the Stiefel Manifold",
+        "authors": [
+          {
+            "name": "Samuel Burer",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-5886-458X"
+          },
+          {
+            "name": "Kyungchan Park",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Can+Price+Discrimination+be+Progressive%3F&query.author=Enfeng+Xing&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:20.406895+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Enfeng+Xing&query.affiliation=Tianjin+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:23.346804+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Enfeng+Xing&query.bibliographic=Max+Biggs+Can+Price+Discrimination+be+Progressive%3F&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:23.748582+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Max+Biggs&query.affiliation=University+of+Virginia&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:23.977007+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/mnsc.2023.00122",
+        "title": "Convex Surrogate Loss Functions for Contextual Pricing with Transaction Data",
+        "authors": [
+          {
+            "name": "Max Biggs",
+            "orgs": [
+              "Darden School of Business, University of Virginia, Charlottesville, Virginia 22902"
+            ],
+            "orcid": "https://orcid.org/0000-0002-8185-7385"
+          }
+        ]
+      },
+      {
+        "doi": "10.1111/poms.13877",
+        "title": "Constrained optimization of objective functions determined from random forests",
+        "authors": [
+          {
+            "name": "Max Biggs",
+            "orgs": [
+              "University of Virginia, Darden School of Business, Charlottesville, Virginia, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-8185-7385"
+          },
+          {
+            "name": "Rim Hariss",
+            "orgs": [
+              "McGill University, Desautels Faculty of Management, Montreal, Canada"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Georgia Perakis",
+            "orgs": [
+              "Massachusetts Institute of Technology, Sloan School of Management, Cambridge, Massachusetts, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0888-9030"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/msom.2021.1065",
+        "title": "Pricing for Heterogeneous Products: Analytics for Ticket Reselling",
+        "authors": [
+          {
+            "name": "Michael Alley",
+            "orgs": [
+              "StubHub, San Francisco, California 94105;"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Max Biggs",
+            "orgs": [
+              "Darden School of Business, University of Virginia, Charlottesville, Virginia 22903;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-8185-7385"
+          },
+          {
+            "name": "Rim Hariss",
+            "orgs": [
+              "Desautels Faculty of Management, McGill University, Montreal, Quebec H3A 1G5, Canada;"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6981-1299"
+          },
+          {
+            "name": "Charles Herrmann",
+            "orgs": [
+              "BCG Gamma, Boston, Massachusetts 02210;"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Michael Lingzhi Li",
+            "orgs": [
+              "Operations Research Center, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2456-4834"
+          },
+          {
+            "name": "Georgia Perakis",
+            "orgs": [
+              "Sloan School of Management, Massachusetts Institute of Technology, Cambridge, Massachusetts 02142"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0888-9030"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Max+Biggs&query.bibliographic=Enfeng+Xing+Can+Price+Discrimination+be+Progressive%3F&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:27.014903+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Titing+Cui&query.affiliation=University+of+Tulsa&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:27.266812+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/opre.2022.0490",
+        "title": "Optimal Feature-Based Market Segmentation and Pricing",
+        "authors": [
+          {
+            "name": "Titing Cui",
+            "orgs": [
+              "Collins College of Business, University of Tulsa, Tulsa, Oklahoma 74104"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3040-2302"
+          },
+          {
+            "name": "Michael L. Hamilton",
+            "orgs": [
+              "School of Business, University of Pittsburgh, Pittsburgh, Pennsylvania 15213"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4671-395X"
+          }
+        ]
+      },
+      {
+        "doi": "10.1177/10591478261505531",
+        "title": "Design and pricing of online dating subscriptions",
+        "authors": [
+          {
+            "name": "Titing Cui",
+            "orgs": [
+              "University of Tulsa"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3040-2302"
+          },
+          {
+            "name": "Michael L Hamilton",
+            "orgs": [
+              "City University of New York"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4671-395X"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/tits.2022.3213549",
+        "title": "Optimizing Two-Truck Platooning With Deadlines",
+        "authors": [
+          {
+            "name": "Wenjie Xu",
+            "orgs": [
+              "Department of Information of Engineering, The Chinese University of Hong Kong, Shatin, New Territories, Hong Kong"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Titing Cui",
+            "orgs": [
+              "Department of Information of Engineering, The Chinese University of Hong Kong, Shatin, New Territories, Hong Kong"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3040-2302"
+          },
+          {
+            "name": "Minghua Chen",
+            "orgs": [
+              "Department of Information of Engineering, The Chinese University of Hong Kong, Shatin, New Territories, Hong Kong"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4763-0037"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Titing+Cui&query.bibliographic=Enfeng+Xing+Can+Price+Discrimination+be+Progressive%3F&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:27.662709+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Michael+Hamilton&query.affiliation=University+of+Pittsburgh&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:30.575047+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/opre.2022.0490",
+        "title": "Optimal Feature-Based Market Segmentation and Pricing",
+        "authors": [
+          {
+            "name": "Titing Cui",
+            "orgs": [
+              "Collins College of Business, University of Tulsa, Tulsa, Oklahoma 74104"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3040-2302"
+          },
+          {
+            "name": "Michael L. Hamilton",
+            "orgs": [
+              "School of Business, University of Pittsburgh, Pittsburgh, Pennsylvania 15213"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4671-395X"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Michael+Hamilton&query.bibliographic=Enfeng+Xing+Can+Price+Discrimination+be+Progressive%3F&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:30.989478+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.title=The+Limit+of+Concave+Optimal+Transport&query.author=Yash+Kanoria&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:31.214058+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Yash+Kanoria&query.affiliation=Columbia+Business+School&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:31.648495+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3640457.3688144",
+        "title": "The Fault in Our Recommendations: On the Perils of Optimizing the Measurable",
+        "authors": [
+          {
+            "name": "Omar Besbes",
+            "orgs": [
+              "Graduate School of Business, Columbia University, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2982-3794"
+          },
+          {
+            "name": "Yash Kanoria",
+            "orgs": [
+              "Graduate School of Business, Columbia University, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7221-357X"
+          },
+          {
+            "name": "Akshit Kumar",
+            "orgs": [
+              "Graduate School of Business, Columbia University, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3418-2514"
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3670865.3673637",
+        "title": "The Impact of Race-Blind and Test-Optional Admissions on Racial Diversity and Merit",
+        "authors": [
+          {
+            "name": "Allen Sirolly",
+            "orgs": [
+              "Columbia Business School, New York, New York, United States of America"
+            ],
+            "orcid": "https://orcid.org/0009-0009-0352-2166"
+          },
+          {
+            "name": "Yash Kanoria",
+            "orgs": [
+              "Columbia Business School, New York, New York, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7221-357X"
+          },
+          {
+            "name": "Hongyao Ma",
+            "orgs": [
+              "Columbia Business School, New York, New York, United States of America"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4272-7107"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mnsc.2020.3794",
+        "title": "Facilitating the Search for Partners on Matching Platforms",
+        "authors": [
+          {
+            "name": "Yash Kanoria",
+            "orgs": [
+              "Decision, Risk and Operations Division, Columbia Business School, New York, New York 10027;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7221-357X"
+          },
+          {
+            "name": "Daniela Saban",
+            "orgs": [
+              "Operations, Information and Technology, Stanford Graduate School of Business, Stanford, California 94305"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5217-4112"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/opre.2020.2007",
+        "title": "Incentive-Compatible Learning of Reserve Prices for Repeated Auctions",
+        "authors": [
+          {
+            "name": "Yash Kanoria",
+            "orgs": [
+              "Graduate School of Business, Columbia University, New York, New York 10027;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7221-357X"
+          },
+          {
+            "name": "Hamid Nazerzadeh",
+            "orgs": [
+              "Marshall School of Business, University of Southern California, Los Angeles, California 90089"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0433-3318"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mnsc.2023.4934",
+        "title": "Blind Dynamic Resource Allocation in Closed Networks via Mirror Backpressure",
+        "authors": [
+          {
+            "name": "Yash Kanoria",
+            "orgs": [
+              "Decision, Risk and Operations Division, Columbia Business School, New York, New York 10027;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7221-357X"
+          },
+          {
+            "name": "Pengyu Qian",
+            "orgs": [
+              "Daniels School of Business, Purdue University, West Lafayette, Indiana 47907"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1759-1009"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/opre.2022.0504",
+        "title": "Dynamic Resource Allocation: Algorithmic Design Principles and Spectrum of Achievable Performances",
+        "authors": [
+          {
+            "name": "Omar Besbes",
+            "orgs": [
+              "Graduate School of Business, Columbia University, New York, New York 10027"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2982-3794"
+          },
+          {
+            "name": "Yash Kanoria",
+            "orgs": [
+              "Graduate School of Business, Columbia University, New York, New York 10027"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7221-357X"
+          },
+          {
+            "name": "Akshit Kumar",
+            "orgs": [
+              "Graduate School of Business, Columbia University, New York, New York 10027"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3418-2514"
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3736252.3742547",
+        "title": "Impact of Rankings and Personalized Recommendations in Marketplaces",
+        "authors": [
+          {
+            "name": "Omar Besbes",
+            "orgs": [
+              "Decision, Risk and Operations division, Columbia University, Graduate School of Business, New York, New York, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2982-3794"
+          },
+          {
+            "name": "Yash Kanoria",
+            "orgs": [
+              "Decision, Risk and Operations division, Columbia University, Graduate School of Business, New York, New York, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-7221-357X"
+          },
+          {
+            "name": "Akshit Kumar",
+            "orgs": [
+              "Decision, Risk and Operations Division, Columbia University, Graduate School of Business, New York, New York, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3418-2514"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Reliable+AI+Policy+Selection&query.author=Evelyn+Xiao-Yue+Gong&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:31.884158+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Evelyn+Xiao-Yue+Gong&query.affiliation=Carnegie+Mellon+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:34.890610+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Evelyn+Xiao-Yue+Gong&query.bibliographic=Mark+Sellke+Reliable+AI+Policy+Selection&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:39.741401+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Mark+Sellke&query.affiliation=OpenAI&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:35.728263+00:00",
+    "returned": 3,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Mark+Sellke&query.bibliographic=Evelyn+Xiao-Yue+Gong+Reliable+AI+Policy+Selection&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:43.576738+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Rui+Sun&query.affiliation=Stanford+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:40.402833+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Rui+Sun&query.bibliographic=Evelyn+Xiao-Yue+Gong+Reliable+AI+Policy+Selection&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:41.049679+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.11648/j.ijalt.20261204.11",
+        "title": "Explicitation in Generative AI Translation: A Comparative Analysis of ChatGPT and DeepSeek in Translating a Chinese Policy Text",
+        "authors": [
+          {
+            "name": "Rui Sun",
+            "orgs": [
+              "School of Foreign Studies, University of Science and Technology Beijing, Beijing, China"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3552-9601"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Restoring%2C+Optimizing%2C+and+Evaluating+Calibration+in+Large+Language+Models&query.author=JIancong+Xiao&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:41.720869+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=JIancong+Xiao&query.affiliation=University+of+Pennsylvania&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:45.022628+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1214/26-aos2643",
+        "title": "Statistical impossibility and possibility of aligning LLMs with human preferences: From Condorcet paradox to Nash equilibrium",
+        "authors": [
+          {
+            "name": "Kaizhao Liu",
+            "orgs": [
+              "Department of Mathematics, Massachusetts Institute of Technology"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Qi Long",
+            "orgs": [
+              "Department of Biostatistics, Epidemiology and Informatics, University of Pennsylvania"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Zhekun Shi",
+            "orgs": [
+              "Department of Operations Research and Financial Engineering, Princeton University"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Weijie J. Su",
+            "orgs": [
+              "Department of Statistics and Data Science, University of Pennsylvania"
+            ],
+            "orcid": "https://orcid.org/0000-0003-1787-1219"
+          },
+          {
+            "name": "Jiancong Xiao",
+            "orgs": [
+              "Department of Biostatistics, Epidemiology and Informatics, University of Pennsylvania"
+            ],
+            "orcid": "https://orcid.org/0009-0005-9306-0831"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Dynamic+Relief+Provision+Planning+for+En+Route+Refugees%3A+Modeling+Probabilistic+Movements+Using+Migration+Pull+Drivers+Pull+Drivers+Pull+Drivers&query.author=Dilek+G%C3%BCnne%C3%A7&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:51.581492+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1177/10591478251391630",
+        "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, Özyeğin University, Istanbul, Turkey"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Fatma Sibel Salman",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [
+              "TOBB University of Economics and Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.omega.2024.103138",
+        "title": "Capacitated Mobile Facility Location Problem with Mobile Demand: Efficient Relief Aid Provision to En Route Refugees",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.ejor.2021.11.011",
+        "title": "Relief Aid Provision to En Route Refugees: Multi-Period Mobile Facility Location with Mobile Demand",
+        "authors": [
+          {
+            "name": "O. Baturhan Bayraktar",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.seps.2024.102089",
+        "title": "Simulation of migration paths using agent-based modeling: The case of Syrian refugees en route to Turkey",
+        "authors": [
+          {
+            "name": "Özlem Güngör",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-2285-670X"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Sibel Salman",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Dilek+G%C3%BCnne%C3%A7&query.affiliation=Ozyegin+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:45.839052+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1002/net.21941",
+        "title": "A branch‐and‐cut approach for the least cost influence problem on social networks",
+        "authors": [
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering Ozyegin University  Istanbul Turkey"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "S. Raghavan",
+            "orgs": [
+              "Robert H. Smith School of Business Institute for Systems Research, University of Maryland  College Park Maryland USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9656-5596"
+          },
+          {
+            "name": "Rui Zhang",
+            "orgs": [
+              "Leeds School of Business University of Colorado  Boulder Colorado USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4029-6585"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/ijoc.2019.0886",
+        "title": "Least-Cost Influence Maximization on Social Networks",
+        "authors": [
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, Ozyegin University, Istanbul 34794, Turkey;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "S. Raghavan",
+            "orgs": [
+              "Robert H. Smith School of Business and Institute for Systems Research, University of Maryland, College Park, Maryland 20742;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9656-5596"
+          },
+          {
+            "name": "Rui Zhang",
+            "orgs": [
+              "Leeds School of Business, University of Colorado, Boulder, Colorado 80309"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4029-6585"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/access.2026.3661434",
+        "title": "Network-Aware Campaign Optimization in Telecommunications Under Communication Constraints",
+        "authors": [
+          {
+            "name": "Dursun Koç",
+            "orgs": [
+              "Turkcell Communication Services, Istanbul, T&#x00FC;rkiye"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0391-2422"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, &#x00D6;zye&#x011F;in University, Istanbul, T&#x00FC;rkiye"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          }
+        ]
+      },
+      {
+        "doi": "10.1177/10591478251391630",
+        "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, Özyeğin University, Istanbul, Turkey"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Fatma Sibel Salman",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [
+              "TOBB University of Economics and Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Dilek+G%C3%BCnne%C3%A7&query.bibliographic=Amirreza+Pashapour+Dynamic+Relief+Provision+Planning+for+En+Route+Refugees%3A+Modeling+Probabilistic+Movements+Using+Migration+Pull+Drivers+Pull+Drivers+Pull+Drivers&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:53.676607+00:00",
+    "returned": 6,
+    "works": [
+      {
+        "doi": "10.1177/10591478251391630",
+        "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, Özyeğin University, Istanbul, Turkey"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Fatma Sibel Salman",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [
+              "TOBB University of Economics and Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.omega.2024.103138",
+        "title": "Capacitated Mobile Facility Location Problem with Mobile Demand: Efficient Relief Aid Provision to En Route Refugees",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.seps.2024.102089",
+        "title": "Simulation of migration paths using agent-based modeling: The case of Syrian refugees en route to Turkey",
+        "authors": [
+          {
+            "name": "Özlem Güngör",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-2285-670X"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Sibel Salman",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.ejor.2021.11.011",
+        "title": "Relief Aid Provision to En Route Refugees: Multi-Period Mobile Facility Location with Mobile Demand",
+        "authors": [
+          {
+            "name": "O. Baturhan Bayraktar",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Amirreza+Pashapour&query.affiliation=University+of+Bath&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:52.254166+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1177/10591478251391630",
+        "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, Özyeğin University, Istanbul, Turkey"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Fatma Sibel Salman",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [
+              "TOBB University of Economics and Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/ijoc.2024.0574",
+        "title": "A Quantum-Inspired Bilevel Optimization Algorithm for the First Responder Network Design Problem",
+        "authors": [
+          {
+            "name": "Anthony Karahalios",
+            "orgs": [
+              "Tepper School of Business, Carnegie Mellon University, Pittsburgh, Pennsylvania 15213"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9479-4080"
+          },
+          {
+            "name": "Sridhar Tayur",
+            "orgs": [
+              "Tepper School of Business, Carnegie Mellon University, Pittsburgh, Pennsylvania 15213"
+            ],
+            "orcid": "https://orcid.org/0000-0002-8008-400X"
+          },
+          {
+            "name": "Ananth Tenneti",
+            "orgs": [
+              "Tepper School of Business, Carnegie Mellon University, Pittsburgh, Pennsylvania 15213"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3933-4756"
+          },
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [
+              "Department of Industrial Engineering, Koç University, Istanbul 34450, Türkiye"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [
+              "Department of Industrial Engineering, Koç University, Istanbul 34450, Türkiye"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Barış Yıldız",
+            "orgs": [
+              "Department of Industrial Engineering, Koç University, Istanbul 34450, Türkiye"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3839-8371"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Amirreza+Pashapour&query.bibliographic=Dilek+G%C3%BCnne%C3%A7+Dynamic+Relief+Provision+Planning+for+En+Route+Refugees%3A+Modeling+Probabilistic+Movements+Using+Migration+Pull+Drivers+Pull+Drivers+Pull+Drivers&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:55.497780+00:00",
+    "returned": 3,
+    "works": [
+      {
+        "doi": "10.1177/10591478251391630",
+        "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, Özyeğin University, Istanbul, Turkey"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Fatma Sibel Salman",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [
+              "TOBB University of Economics and Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.omega.2024.103138",
+        "title": "Capacitated Mobile Facility Location Problem with Mobile Demand: Efficient Relief Aid Provision to En Route Refugees",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Sibel+Salman&query.affiliation=Koc+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:54.450564+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Sibel+Salman&query.bibliographic=Dilek+G%C3%BCnne%C3%A7+Dynamic+Relief+Provision+Planning+for+En+Route+Refugees%3A+Modeling+Probabilistic+Movements+Using+Migration+Pull+Drivers+Pull+Drivers+Pull+Drivers&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:55.135128+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1177/10591478251391630",
+        "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, Özyeğin University, Istanbul, Turkey"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Fatma Sibel Salman",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [
+              "TOBB University of Economics and Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.seps.2024.102089",
+        "title": "Simulation of migration paths using agent-based modeling: The case of Syrian refugees en route to Turkey",
+        "authors": [
+          {
+            "name": "Özlem Güngör",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-2285-670X"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Sibel Salman",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.omega.2024.103138",
+        "title": "Capacitated Mobile Facility Location Problem with Mobile Demand: Efficient Relief Aid Provision to En Route Refugees",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.ejor.2021.11.011",
+        "title": "Relief Aid Provision to En Route Refugees: Multi-Period Mobile Facility Location with Mobile Demand",
+        "authors": [
+          {
+            "name": "O. Baturhan Bayraktar",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Eda+Yucel&query.affiliation=TOBB+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:55.806405+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1177/10591478251391630",
+        "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, Özyeğin University, Istanbul, Turkey"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Fatma Sibel Salman",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [
+              "TOBB University of Economics and Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Eda+Yucel&query.bibliographic=Dilek+G%C3%BCnne%C3%A7+Dynamic+Relief+Provision+Planning+for+En+Route+Refugees%3A+Modeling+Probabilistic+Movements+Using+Migration+Pull+Drivers+Pull+Drivers+Pull+Drivers&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:03.866353+00:00",
+    "returned": 5,
+    "works": [
+      {
+        "doi": "10.1177/10591478251391630",
+        "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [
+              "Department of Industrial Engineering, Özyeğin University, Istanbul, Turkey"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Fatma Sibel Salman",
+            "orgs": [
+              "Koç University"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [
+              "TOBB University of Economics and Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.seps.2024.102089",
+        "title": "Simulation of migration paths using agent-based modeling: The case of Syrian refugees en route to Turkey",
+        "authors": [
+          {
+            "name": "Özlem Güngör",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-2285-670X"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "Sibel Salman",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.omega.2024.103138",
+        "title": "Capacitated Mobile Facility Location Problem with Mobile Demand: Efficient Relief Aid Provision to En Route Refugees",
+        "authors": [
+          {
+            "name": "Amirreza Pashapour",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6414-4180"
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0749-2584"
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-6833-2552"
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.ejor.2021.11.011",
+        "title": "Relief Aid Provision to En Route Refugees: Multi-Period Mobile Facility Location with Mobile Demand",
+        "authors": [
+          {
+            "name": "O. Baturhan Bayraktar",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Dilek Günneç",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "F. Sibel Salman",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Eda Yücel",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-3448-1522"
+          }
+        ]
+      }
+    ]
+  }
+}

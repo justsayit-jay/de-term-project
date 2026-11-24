@@ -1,0 +1,11 @@
+attempt,run_id,executed_at,parser_version,entity,inserted,updated,skipped
+1,3,2026-11-22 14:56:39.225448+09,html-program-v2,conference,0,0,1
+1,3,2026-11-22 14:56:39.225448+09,html-program-v2,presentation,4950,49,83
+1,3,2026-11-22 14:56:39.225448+09,html-program-v2,presentation_author,12728,5,319
+1,3,2026-11-22 14:56:39.225448+09,html-program-v2,session,1106,8,0
+1,3,2026-11-22 14:56:39.225448+09,html-program-v2,source_snapshot,0,0,1
+2,4,2026-11-22 14:56:39.382791+09,html-program-v2,conference,0,0,1
+2,4,2026-11-22 14:56:39.382791+09,html-program-v2,presentation,0,0,5082
+2,4,2026-11-22 14:56:39.382791+09,html-program-v2,presentation_author,0,0,13052
+2,4,2026-11-22 14:56:39.382791+09,html-program-v2,session,0,0,1114
+2,4,2026-11-22 14:56:39.382791+09,html-program-v2,source_snapshot,0,0,1

@@ -1,0 +1,1115 @@
+﻿entity,source_ordinal,session_ordinal,session_label,title,session_type,source_items,parsed_items,outcome
+session,1,1,,"SAS Optimization, Quantum Computing, Network Analytics, and IoT",Exhibitor Workshop,1,1,parsed
+session,2,2,,Teaching Business Students to Build AI Applications,Exhibitor Workshop,1,1,parsed
+session,3,3,,Analyzing Multidimensional Data in an Interactive No Code Environment,Exhibitor Workshop,1,1,parsed
+session,4,4,,From Optimization to Intelligence: What's New in Gurobi 14 and the Future of AI,Exhibitor Workshop,1,1,parsed
+session,5,5,,"GAMS in Production: Python, Scaling, and Modern Optimization Workflows",Exhibitor Workshop,1,1,parsed
+session,6,6,,Model and Solve Nonlinear Optimization Problems with Artelys Knitro,Exhibitor Workshop,1,1,parsed
+session,7,7,,"Hexaly, Beyond Traditional MIP",Exhibitor Workshop,1,1,parsed
+session,8,8,,Getting Optimization into Production with AMPL: From Prototype Models to Operational Decision Systems,Exhibitor Workshop,1,1,parsed
+session,9,9,,"Building Decision Intelligence of the Future: AI, GPU-accelerated Optimization, and Model Governance with FICO DecisionOps and Xpress 10.0",Exhibitor Workshop,1,1,parsed
+session,10,10,,Open Tools and Standards for the Chance Economy,Exhibitor Workshop,1,1,parsed
+session,11,11,,Littlefield 2.0: A Factory Management Simulation for Teaching Operations Management,Exhibitor Workshop,1,1,parsed
+session,12,12,SA01,Auctions and Market Design in the age of AI,Invited Session,4,4,parsed
+session,13,13,SA02,Incentives and Contract Design for Energy Operations,Invited Session,5,5,parsed
+session,14,14,SA03,Economics of AI and LLMs,Invited Session,4,4,parsed
+session,15,15,SA04,Information Design in Markets and Supply Chains,Invited Session,5,5,parsed
+session,16,16,SA05,"Closing the Loop: Markets, Policy, and Labor in the Circular Economy",Invited Session,4,4,parsed
+session,17,17,SA06,Innovation and Decision Making,Invited Session,5,5,parsed
+session,18,18,SA07,Empirical Research on Technology and Supply Chain Finance,Invited Session,4,4,parsed
+session,19,19,SA08,University Leadership Pathways for the Operations Researcher,Panel Session,5,5,parsed
+session,20,20,SA09,Healthcare Delivery Operations and Clinical Analytics,Contributed Session,4,4,parsed
+session,21,21,SA10,Advances in AI & Analytics in Healthcare,Invited Session,5,5,parsed
+session,22,22,SA11,Modeling to Improve Health Decision Making,Invited Session,5,5,parsed
+session,23,23,SA12,AI and Machine Learning for Decision Support in Healthcare,Invited Session,5,5,parsed
+session,24,24,SA13,Fairness and Welfare in Service Operations,Invited Session,4,4,parsed
+session,25,25,SA14,Mobility in Networks,Invited Session,4,4,parsed
+session,26,26,SA15,"AI for Forecasting, Manufacturing, and Supply Chaings",Contributed Session,6,6,parsed
+session,27,27,SA16,AI-Enabled Process Improvement in Service Operations,Contributed Session,5,5,parsed
+session,28,28,SA17,AI reasoning in Biology and Healthcare,Invited Session,4,4,parsed
+session,29,29,SA18,Transform Method for Stochastic Processing and Matching Networks,TutORial session,1,1,parsed
+session,30,30,SA19,"Data-Driven Diagnostics, Prognostics, and Quality Control for Intelligent Systems",Invited Session,4,4,parsed
+session,31,31,SA20,AI for Reliability and Maintenance in Industry 4.0,Invited Session,4,4,parsed
+session,32,32,SA21,Behavioral Decision Analysis,Invited Session,5,5,parsed
+session,33,33,SA22,Advances in Dynamic Decision Making,Invited Session,2,2,parsed
+session,34,34,SA23,Optimization for Large-Scale Network Design and Operations in Real-World Systems,Job Market Showcase,4,4,parsed
+session,35,35,SA24,Transportation and Delivery Optimization,Job Market Showcase,4,4,parsed
+session,36,36,SA25,Multi-Agent AI and Reinforcement Learning,Job Market Showcase,3,3,parsed
+session,37,37,SA26,"Queues, Learning, and Applied Probability",Job Market Showcase,3,3,parsed
+session,38,38,SA27,Sustainable Supply Networks and Entrepreneurship,Job Market Showcase,4,4,parsed
+session,39,39,SA28,Technology Strategy and Operational Innovation,Job Market Showcase,4,4,parsed
+session,40,40,SA29,"Platform Design, Pricing, and Consumer Behavior",Job Market Showcase,4,4,parsed
+session,41,41,SA30,Optimization Methods for Quantizing and Pruning Large Language Models,Invited Session,4,4,parsed
+session,42,42,SA31,New Advances in Stochastic Optimization: Theories and Methodologies,Invited Session,5,5,parsed
+session,43,43,SA32,Multistage Stochastic Optimization and Reinforcement Learning,Invited Session,5,5,parsed
+session,44,44,SA33,Advances in Learning and Dynamics in Games,Invited Session,6,6,parsed
+session,45,45,SA34,"At the intersection of Optimization, Statistics, Games, and Diffusion",Invited Session,5,5,parsed
+session,46,46,SA35,INFORMS Analytics Society Applications of Analytics II,Invited Session,4,4,parsed
+session,47,47,SA36,"Industrial AI: Monitoring, Prognostics, and Predictive Maintenance",Contributed Session,4,4,parsed
+session,48,48,SA37,First-Order Methods for Semidefinite Programming,Invited Session,5,5,parsed
+session,49,49,SA38,Generative AI and its imapact on platforms,Invited Session,3,3,parsed
+session,50,50,SA39,Operations Management for the AI Ecosystem,Invited Session,3,3,parsed
+session,51,51,SA40,Data-Driven Approaches to Address Social Disparities,Contributed Session,6,6,parsed
+session,52,52,SA41,Surrogate Modeling in Optimization Applications,Invited Session,5,5,parsed
+session,53,53,SA42,AI Applications in Forecasting and Consumer Interaction,Contributed Session,5,5,parsed
+session,54,54,SA43,Advances in multi-purchase choice models,Invited Session,4,4,parsed
+session,55,55,SA44,Competitive Pricing in the Age of AI,Invited Session,4,4,parsed
+session,56,56,SA45,Empirical Retail and Platform Operations,Invited Session,4,4,parsed
+session,57,57,SA46,High-Dimensional Phenomena in Stochastic Networks,Invited Session,5,5,parsed
+session,58,58,SA48,Economics of AI and Technology,Invited Session,5,5,parsed
+session,59,59,SA49,Dynamic Control of Stochastic Systems,Invited Session,4,4,parsed
+session,60,60,SA50,"Reinforcement Learning: Convergence, Stability, and Sample Complexity",Invited Session,5,5,parsed
+session,61,61,SA51,Recent Developments in Machine Learning for Simulation,Invited Session,5,5,parsed
+session,62,62,SA53,Resilience Planning and Public Sector Operations,Contributed Session,6,6,parsed
+session,63,63,SA54,Case Competition,Award Session,3,3,parsed
+session,64,64,SA55,Daniel H. Wagner Prize,Award Session,2,2,parsed
+session,65,65,SA56,Grid-Interactive AI Data Centers: From Disruptive Loads to Coordinated Resources,Invited Session,5,5,parsed
+session,66,66,SA57,Resource Adequacy and Capacity Market Design under High Renewable and Storage Penetration,Invited Session,5,5,parsed
+session,67,67,SA58,Energy-climate Interactions in the Power Sector,Invited Session,5,5,parsed
+session,68,68,SA59,"Power Grid Operations, Storage, and Large Loads",Contributed Session,6,6,parsed
+session,69,69,SA60,Electricity Market Design and Emerging Grid Technologies,Contributed Session,6,6,parsed
+session,70,70,SA61,Emerging Delivery Technologies and Systems,Invited Session,4,4,parsed
+session,71,71,SA62,"Next-Generation Air Transportation Systems: Routing, Coordination, and Market Design",Invited Session,5,5,parsed
+session,72,72,SA63,Data-Driven Electrification of Transportation Systems,Invited Session,5,5,parsed
+session,73,73,SA64,Data-Driven Models for Railway Demand and Scheduling,Invited Session,3,3,parsed
+session,74,74,SA65,"AI, Digital Platforms, and Human Attention",Invited Session,5,5,parsed
+session,75,75,SA70,Analytics and OR in Higher Education: Curriculum and Pedagogy,Contributed Session,6,6,parsed
+session,76,76,SA71,AI and Automated Reasoning in Practice: From Agentic Systems to Large-Scale Verification,Invited Session,4,4,parsed
+session,77,77,Sunday Plenary,Michael Jordan,Plenary Keynote,1,1,parsed
+session,78,78,SB01,Selected Auctions and Market Design Papers from the EC 2026 Conference I,Award Session,5,5,parsed
+session,79,79,SB02,Market design and platforms,Invited Session,5,5,parsed
+session,80,80,SB03,Behavioral Service Operations,Invited Session,5,5,parsed
+session,81,81,SB04,Analytics in Digital Platforms and Supply Chains,Invited Session,4,4,parsed
+session,82,82,SB05,Advances in Inclusive and Sustainable Operations,Invited Session,5,5,parsed
+session,83,83,SB06,Adoption and implications of AI,Invited Session,4,4,parsed
+session,84,84,SB07,Advances in Financial Analytics,Invited Session,5,5,parsed
+session,85,85,SB08,Cardinal Optimizer (COPT)/Prospect Press,Technology Showcase,2,2,parsed
+session,86,86,SB09,Healthcare Logistics and Service Network Design,Contributed Session,4,4,parsed
+session,87,87,SB10,Panel on Collaboration Between Research and Clinical Practice,Panel Session,6,6,parsed
+session,88,88,SB11,Information and Innovation in Healthcare,Invited Session,4,4,parsed
+session,89,89,SB12,Advances in Computational Methods for Medical Decision Making and Healthcare Operations,Invited Session,4,4,parsed
+session,90,90,SB13,Managing Social and Environmental Responsibility in Operations,Invited Session,5,5,parsed
+session,91,91,SB14,AI Applications in Supply Chains,Invited Session,4,4,parsed
+session,92,92,SB15,AI Applications in Supply Chain and Operations Management,Contributed Session,5,5,parsed
+session,93,93,SB16,"Customer Experience, Satisfaction, and Service Quality",Contributed Session,6,6,parsed
+session,94,94,SB17,Freight Network Operations and Intermodal Logistics,Contributed Session,4,4,parsed
+session,95,95,SB18,"Deep Learning for Sequential Decision Making under Uncertainty: Foundations, Frameworks, and Frontiers",TutORial session,1,1,parsed
+session,96,96,SB19,INFORMS QSR Best Student Paper Competition,Award Session,4,4,parsed
+session,97,97,SB20,Domain-informed machine learning in Engineering,Invited Session,4,4,parsed
+session,98,98,SB21,Advancing Modern Supply Chain Resilience,Invited Session,3,3,parsed
+session,99,99,SB22,Theory and Applications in Decision Analysis,Invited Session,3,3,parsed
+session,100,100,SB23,"Responsible Operations, Incentives, and Social Impact",Job Market Showcase,4,4,parsed
+session,101,101,SB24,"Network Design, Interdiction, and Mining",Job Market Showcase,4,4,parsed
+session,102,102,SB25,Sustainable Systems and AI-Enabled Planning,Job Market Showcase,4,4,parsed
+session,103,103,SB26,Generative AI for Data and Healthcare Decisions,Job Market Showcase,3,3,parsed
+session,104,104,SB27,Data-Driven Mobility and Service Operations,Job Market Showcase,4,4,parsed
+session,105,105,SB28,Data-Driven Optimization and Decision Calibration,Job Market Showcase,4,4,parsed
+session,106,106,SB29,"Stochastic Optimization, Online Learning, and Resource Allocation",Job Market Showcase,4,4,parsed
+session,107,107,SB30,Recent Advances in Optimization Under Uncertainty,Invited Session,5,5,parsed
+session,108,108,SB31,Optimization under Complex and Endogenous Uncertainty,Invited Session,5,5,parsed
+session,109,109,SB32,Recent Advances in Algorithmic Decision-Making,Invited Session,4,4,parsed
+session,110,110,SB33,Improving network performance for online reatilers via strategic inventory placement,Invited Session,4,4,parsed
+session,111,111,SB34,Advances in Nonlinear Continuous Optimization I,Invited Session,5,5,parsed
+session,112,112,SB35,INFORMS Analytics Society Applications of Analytics I,Invited Session,4,4,parsed
+session,113,113,SB36,"Machine Learning for Security, Privacy, and Model Auditing",Contributed Session,5,5,parsed
+session,114,114,SB37,Recent Advances in Linear and Semidefinite Programming,Invited Session,4,4,parsed
+session,115,115,SB38,Minds and Machines in Decision Making,Invited Session,4,4,parsed
+session,116,116,SB39,Information and Incentive Design in Human-AI Systems,Invited Session,5,5,parsed
+session,117,117,SB40,AI-Driven Innovation and Entrepreneurship,Invited Session,3,3,parsed
+session,118,118,SB41,Human-AI Collaboration in Operations Management,Invited Session,5,5,parsed
+session,119,119,SB42,"AI Safety, Governance, and Human Oversight",Contributed Session,5,5,parsed
+session,120,120,SB43,"Revenue Management in Airlines, Hotels, and Retail",Contributed Session,5,5,parsed
+session,121,121,SB44,Advances in Experimental Design and Causal Inference,Invited Session,4,4,parsed
+session,122,122,SB45,"Choice, Information, and Dynamic Decision Making",Invited Session,4,4,parsed
+session,123,123,SB46,Emerging Technologies and Service Operations,Invited Session,4,4,parsed
+session,124,124,SB47,Decentralized Finance & Market Microstructure,Invited Session,4,4,parsed
+session,125,125,SB48,What AI Does to Markets (& What Markets Do with AI),Invited Session,4,4,parsed
+session,126,126,SB49,Transport-based Generative AI,Invited Session,4,4,parsed
+session,127,127,SB50,Inference and Learning in Applied Probability,Invited Session,4,4,parsed
+session,128,128,SB51,Simulation and Optimization for Stochastic Systems,Invited Session,5,5,parsed
+session,129,129,SB52,"Platform Competition, Pricing, Trust, and Monetization",Contributed Session,7,7,parsed
+session,130,130,SB53,"Public-Sector Infrastructure, Community Planning, and Policy Analytics",Contributed Session,5,5,parsed
+session,131,131,SB54,Undergraduate OR Prize,Award Session,5,5,parsed
+session,132,132,SB55,Daniel H. Wagner Prize II,Award Session,2,2,parsed
+session,133,133,SB56,Learning-Assisted Optimization for Energy Systems,Invited Session,5,5,parsed
+session,134,134,SB57,Beyond Flat Rates: Electricity Pricing for a High DER and Flexible Load Future,Invited Session,4,4,parsed
+session,135,135,SB58,Sector coupling in energy systems -technological and policy implications,Invited Session,5,5,parsed
+session,136,136,SB59,Sustainable Energy Policy and Green Transition Strategies,Contributed Session,5,5,parsed
+session,137,137,SB60,Energy Transition Planning and Grid Optimization,Contributed Session,6,6,parsed
+session,138,138,SB61,Advances in Facility Logistics,Invited Session,5,5,parsed
+session,139,139,SB62,ATS Best Student Presentation Competition,Award Session,8,8,parsed
+session,140,140,SB63,Urban Delivery and Curbside Operations,Invited Session,4,4,parsed
+session,141,141,SB64,Modeling Rail Network Performance and Resilience Across Mixed Freight–Passenger Systems,Invited Session,4,4,parsed
+session,142,142,SB65,SMA Student Paper Award,Award Session,4,4,parsed
+session,143,143,SB66,wORms Panel 2 - The Art of Failure: What Went Wrong and What We Learned,Panel Session,5,5,parsed
+session,144,144,SB67,"Applied Probability in the Age of AI: Rethinking Research Questions, Methods, and Contributions",Panel Session,5,5,parsed
+session,145,145,SB68,"Equity, Discrimination, and Social Justice in OR",Contributed Session,5,5,parsed
+session,146,146,SB69,MIF Paper Competition,Award Session,4,4,parsed
+session,147,147,SB70,"The Future of the Teaching Stream careers: Growth, Recognition, and Pathways",Panel Session,5,5,parsed
+session,148,148,SB71,Large Scale Network Design at Amazon,Invited Session,3,3,parsed
+session,149,149,SB72,Bridging the Gap between OR and Practice (Operational Research Society Special Session),Panel Session,5,5,parsed
+session,150,150,,Poster Competition,Poster Session,20,20,parsed
+session,151,151,SC01,Selected Auctions and Market Design Papers from the EC 2026 Conference II,Award Session,5,5,parsed
+session,152,152,SC02,Frontiers in Human-AI Decision-Making,Invited Session,5,5,parsed
+session,153,153,SC03,Operational Design of Autonomous Vehicle (AV) and Electric Vehicle (EV) Platforms,Invited Session,5,5,parsed
+session,154,154,SC04,"Supply Chain Strategy, Retail, and Fulfillment Operations",Contributed Session,3,3,parsed
+session,155,155,SC05,Sustainable Development,Invited Session,5,5,parsed
+session,156,156,SC06,Editors' Roundtable: TIME and TIE,Panel Session,5,5,parsed
+session,157,157,SC07,Supply Chain Finance,Invited Session,4,4,parsed
+session,158,158,SC08,Gurobi/FICO,Technology Showcase,2,2,parsed
+session,159,159,SC09,Healthcare Operations and Patient Flow II,Contributed Session,6,6,parsed
+session,160,160,SC10,HAS Panel on Early Career/Junior Faculty Advice,Panel Session,5,5,parsed
+session,161,161,SC11,Trustworthy and Interpretable AI for Decision-Making,Invited Session,5,5,parsed
+session,162,162,SC12,Human-centric decision support tools,Invited Session,5,5,parsed
+session,163,163,SC13,MSOM Student Paper Competition I,Invited Session,5,5,parsed
+session,164,164,SC14,"From Data to Decisions: Modeling, Structure, and Optimization",Invited Session,4,4,parsed
+session,165,165,SC15,Operations and Workforce Management in Manufacturing,Contributed Session,5,5,parsed
+session,166,166,SC16,Service System Design and Capacity Planning,Contributed Session,6,6,parsed
+session,167,167,SC17,Global Supply Chain Disruptions and Recovery Strategies,Contributed Session,5,5,parsed
+session,168,168,SC18,**CANCELED**A Tutorial on Reinforcement Learning for LLMs: RLHF and Beyond,TutORial session,1,1,parsed
+session,169,169,SC19,"Active Learning, Sequential Inference, and Adaptive Decision-Making in Complex Systems",Invited Session,5,5,parsed
+session,170,170,SC20,INFORMS QSR Best Referred Paper Competition,Award Session,4,4,parsed
+session,171,171,SC21,Wisdom of Crowds,Invited Session,5,5,parsed
+session,172,172,SC22,Analytical Advances in Decision Support,Invited Session,6,6,parsed
+session,173,173,SC23,Machine Learning and Applied Probability Job Market Session,Job Market Showcase,4,4,parsed
+session,174,174,SC24,"Emergency, Relief, and Routing Under Uncertainty",Job Market Showcase,3,3,parsed
+session,175,175,SC25,Machine Learning for Dynamic Decision Systems,Job Market Showcase,4,4,parsed
+session,176,176,SC26,"Auctions, Learning, and Infrastructure Risk",Job Market Showcase,4,4,parsed
+session,177,177,SC27,"AI, Search, and Market Dynamics",Job Market Showcase,3,3,parsed
+session,178,178,SC28,"Resource Allocation, Risk, and Infrastructure Maintenance",Job Market Showcase,3,3,parsed
+session,179,179,SC29,Sustainable Mobility and Collaborative Logistics,Job Market Showcase,3,3,parsed
+session,180,180,SC30,Optimization under Complex and Endogenous Uncertainty,Invited Session,5,5,parsed
+session,181,181,SC31,"Approximation, Learning, and Scalability in Stochastic Optimization",Invited Session,5,5,parsed
+session,182,182,SC32,Recent advances at the intersection of AI and computational optimization,Invited Session,4,4,parsed
+session,183,183,SC33,Network Interdiction - Kevin Wood's Memorial,Invited Session,4,4,parsed
+session,184,184,SC34,Advances in Nonlinear Continuous Optimization II,Invited Session,4,4,parsed
+session,185,185,SC35,Predictive Analytics and Machine Learning for Forecasting,Contributed Session,6,6,parsed
+session,186,186,SC36,Stochastic Design of Sustainable Supply Chains and Logistics,Contributed Session,6,6,parsed
+session,187,187,SC37,Quantum Computing and Optimization,Invited Session,5,5,parsed
+session,188,188,SC38,Digital Market and Platform Design,Invited Session,5,5,parsed
+session,189,189,SC39,Theoretical Foundations and Emerging Paradigms in Diffusion Models,Invited Session,4,4,parsed
+session,190,190,SC40,Responsible Generative and Decision-Making AI for Complex Societal Systems,Invited Session,4,4,parsed
+session,191,191,SC41,"Foundation Models for Learning, Optimization, and Decision Systems I",Invited Session,4,4,parsed
+session,192,192,SC42,"AI-Generated Content: Text, Images, and Multimodal Systems",Contributed Session,6,6,parsed
+session,193,193,SC43,INFORMS Computing Society Awards,Award Session,3,3,parsed
+session,194,194,SC44,Frontiers in Supply Chain Management,Invited Session,5,5,parsed
+session,195,195,SC45,"Generative AI in Operations Research: Applications, Systems, and Evaluation",Invited Session,4,4,parsed
+session,196,196,SC46,Topics in Revenue Management,Invited Session,4,4,parsed
+session,197,197,SC47,Network Methods for Financial Markets: from Microstructure to Asset Pricing and Risk,Invited Session,5,5,parsed
+session,198,198,SC48,"Digital Platforms, Artificial Intelligence, and Work",Invited Session,5,5,parsed
+session,199,199,SC49,Modern Probabilistic Methods in Machine Learning,Invited Session,4,4,parsed
+session,200,200,SC50,"Graphs, Causality, and Learning",Invited Session,5,5,parsed
+session,201,201,SC51,Recent Advances in Simulation Optimization,Invited Session,5,5,parsed
+session,202,202,SC52,Service Science Best Cluster Paper Award - Socially Responsible Research Track,Award Session,5,5,parsed
+session,203,203,SC53,Disrupting Illicit Supply Chains,Invited Session,5,5,parsed
+session,204,204,SC54,Undergraduate OR Prize II,Award Session,3,3,parsed
+session,205,205,SC55,Daniel H. Wagner Prize III Hold,Award Session,0,0,parsed
+session,206,206,SC56,Physics-Informed Learning for Optimization and Control of Energy Systems,Invited Session,5,5,parsed
+session,207,207,SC57,Modeling and Market Integration of Energy-Limited Resources,Invited Session,4,4,parsed
+session,208,208,SC58,Carbon Management,Invited Session,5,5,parsed
+session,209,209,SC59,Renewable Energy and Sustainable Fuel Systems,Contributed Session,5,5,parsed
+session,210,210,SC60,"Facility, Fulfillment, Capacity, and Resource Scheduling",Contributed Session,4,4,parsed
+session,211,211,SC61,Supply Chain Strategy and Operational Performance,Invited Session,4,4,parsed
+session,212,212,SC62,ATS Best Paper and Best Dissertation Award,Award Session,4,4,parsed
+session,213,213,SC63,Multimodal Mobility,Invited Session,4,4,parsed
+session,214,214,SC64,RAS Student Paper Award,Award Session,3,3,parsed
+session,215,215,SC65,"AI-Generated Social Worlds: Analytics, Incentives, and Governance in Social Media",Invited Session,4,4,parsed
+session,216,216,SC66,"AI for Decision Making: Human-AI Collaboration, Governance, and the Future Analytics Workforce",Panel Session,4,4,parsed
+session,217,217,SC68,Ethical and Societal Operations,Contributed Session,6,6,parsed
+session,218,218,SC69,Early Career Award,Award Session,3,3,parsed
+session,219,219,SC70,Innovative Analytics and Data Science Courses and Programs for the AI Enabled World,Invited Session,5,5,parsed
+session,220,220,SC71,AI deployment in analytics & operations,Invited Session,4,4,parsed
+session,221,221,SC72,Shaping the Future of Humanitarian Operations and Logistics: A Community Discussion,Panel Session,6,6,parsed
+session,222,222,SD01,Selected Auctions and Market Design Papers from the EC 2026 Conference III,Award Session,5,5,parsed
+session,223,223,SD02,BOM Best Working Paper Finalists,Award Session,4,4,parsed
+session,224,224,SD03,On Analytics in Services,Invited Session,4,4,parsed
+session,225,225,SD04,Shelf-Life Analytics and Perishable Inventory Systems,Contributed Session,5,5,parsed
+session,226,226,SD05,Energy Transition and Sustainability,Invited Session,5,5,parsed
+session,227,227,SD06,"Advances in Technology, Innovation, and Entrepreneurship",Invited Session,5,5,parsed
+session,228,228,SD07,AI and SCM,Invited Session,4,4,parsed
+session,229,229,SD08,GAMS/Artelys,Technology Showcase,2,2,parsed
+session,230,230,SD09,Operations Across the Pharmaceutical Value Chain,Invited Session,4,4,parsed
+session,231,231,SD10,AI-Enabled Care Delivery and Coordination in Healthcare and Social Services,Invited Session,5,5,parsed
+session,232,232,SD11,Advances in AI for Healthcare from Unstructured Data: Methodology and Applications,Invited Session,4,4,parsed
+session,233,233,SD12,AI-assisted Decision-making in Healthcare,Invited Session,3,3,parsed
+session,234,234,SD14,Technology and Innovation in Healthcare Delivery,Invited Session,5,5,parsed
+session,235,235,SD15,"Learning-Based, Agile, and Adaptive Scheduling",Contributed Session,3,3,parsed
+session,236,236,SD16,AI-Enabled Product Innovation and Technology Opportunity Evaluation,Contributed Session,6,6,parsed
+session,237,237,SD17,"Same-Day Delivery, Crowdshipping, and Relief Logistics",Contributed Session,4,4,parsed
+session,238,238,SD19,Physics-Informed Machine Learning for Engineering Systems,Invited Session,5,5,parsed
+session,239,239,SD20,Data Science for Cyber-Physical Security and Resilience,Invited Session,4,4,parsed
+session,240,240,SD21,Decision Models for Social Responsibility,Invited Session,4,4,parsed
+session,241,241,SD22,Chance Informed Thinking,Invited Session,4,4,parsed
+session,242,242,SD23,Human-AI Learning in Networked Systems,Job Market Showcase,4,4,parsed
+session,243,243,SD24,"Supply Chains, E-Commerce, and Intermediaries",Job Market Showcase,3,3,parsed
+session,244,244,SD25,AI and Queueing Analytics in Healthcare,Job Market Showcase,4,4,parsed
+session,245,245,SD26,"Fair Allocation, Consumer Behavior, and Illicit Networks",Job Market Showcase,4,4,parsed
+session,246,246,SD27,Learning for Resilient Operations and Services,Job Market Showcase,3,3,parsed
+session,247,247,SD28,Healthcare Access and Diagnostic Optimization,Job Market Showcase,3,3,parsed
+session,248,248,SD29,"Responsible Operations, Supply Chains, and Social Impact",Job Market Showcase,3,3,parsed
+session,249,249,SD30,Recent Advances in Stochastic Programming,Invited Session,5,5,parsed
+session,250,250,SD31,Recent Work on Tail Risk in Optimization,Invited Session,5,5,parsed
+session,251,251,SD32,Computational Optimization Under Uncertainty,Invited Session,4,4,parsed
+session,252,252,SD33,Novel approaches and novel applications in network optimization,Invited Session,3,3,parsed
+session,253,253,SD34,Advances in Nonlinear Continuous Optimization III,Invited Session,4,4,parsed
+session,254,254,SD35,Statistical Machine Learning and Predictive Modeling,Contributed Session,5,5,parsed
+session,255,255,SD36,"Stochastic Planning for Production, Inventory, and Services",Contributed Session,4,4,parsed
+session,256,256,SD37,Recent Advances in Optimal Transport: Theory and Algorithms,Invited Session,5,5,parsed
+session,257,257,SD38,"Trustworthy AI in Healthcare: Safety, Fairness, and Governance",Invited Session,4,4,parsed
+session,258,258,SD39,Robustness and Stability in AI-Driven Systems,Invited Session,4,4,parsed
+session,259,259,SD40,Recent Advances in Causal Machine Learning,Invited Session,3,3,parsed
+session,260,260,SD41,Surrogate AI/ML/LLM Models in Optimization,Invited Session,5,5,parsed
+session,261,261,SD42,"Agentic AI, Explainability, and Human Decision-Making",Contributed Session,5,5,parsed
+session,262,262,SD43,Modeling and Optimization in Marketplaces,Invited Session,4,4,parsed
+session,263,263,SD44,Network Revenue Management and Booking Policies,Contributed Session,5,5,parsed
+session,264,264,SD45,"AI-mediated marketplaces, pricing, substitution, and consumer response",Invited Session,5,5,parsed
+session,265,265,SD46,Advances in Analytics & Data-Driven Methods,Invited Session,4,4,parsed
+session,266,266,SD48,AI and Platform Dynamics in Digital Markets,Invited Session,6,6,parsed
+session,267,267,SD49,Advances in Data Driven Decision Making,Invited Session,4,4,parsed
+session,268,268,SD50,Queueing and Learning,Invited Session,5,5,parsed
+session,269,269,SD51,Simulation Applications and Variance Reduction Techniques,Invited Session,4,4,parsed
+session,270,270,SD52,Practitioner Panel: Service Science,Panel Session,6,6,parsed
+session,271,271,SD53,Data-Driven Optimization and Analytics for Social Impact,Invited Session,6,6,parsed
+session,272,272,SD54,Doing Good with Good OR,Award Session,4,4,parsed
+session,273,273,SD55,George Nicholson Student Paper Competition I,Award Session,4,4,parsed
+session,274,274,SD56,Innovations in Large-Scale Power System Capacity Expansion Planning,Invited Session,5,5,parsed
+session,275,275,SD57,Models and computational strategies for long-term planning in power systems,Invited Session,5,5,parsed
+session,276,276,SD58,"Electric Vehicles and Charging Infrastructure: Energy, Climate, and Equity Impacts",Invited Session,7,7,parsed
+session,277,277,SD59,Emerging Topics in Sustainable Energy and Transportation,Invited Session,5,5,parsed
+session,278,278,SD60,"Digital, Strategic, and Resilient Supply Chain and Infrastructure Networks",Contributed Session,5,5,parsed
+session,279,279,SD61,Logistic Network Design and Resource Allocation,Invited Session,4,4,parsed
+session,280,280,SD62,"Safety, Performance, and Resilience in Aviation",Invited Session,4,4,parsed
+session,281,281,SD63,Machine Learning for Transportation I,Invited Session,4,4,parsed
+session,282,282,SD64,RAS Roundtable - Railways in the Era of Artificial Intelligence,Panel Session,6,6,parsed
+session,283,283,SD65,From Tools to Autonomous Agents: The Rise of Agentic AI in Enterprise Systems,Invited Session,5,5,parsed
+session,284,284,SD66,GPU-accelerating optimization across domains,Panel Session,5,5,parsed
+session,285,285,SD68,"Fairness, Inclusion, and Equity in Organizational Operations",Contributed Session,5,5,parsed
+session,286,286,SD7,Recent Advances in Financial Engineering and Technology,Invited Session,4,4,parsed
+session,287,287,SD70,K-12 Outreach – Games and Contests,Panel Session,5,5,parsed
+session,288,288,SD71,Under the Roof Process Design and Optimization,Invited Session,5,5,parsed
+session,289,289,SE01,Michael H. Rothkopf Junior Researcher Paper Prize,Award Session,3,3,parsed
+session,290,290,SE02,"Innovations in Finance, Marketing, and Online Platforms",Contributed Session,6,6,parsed
+session,291,291,SE03,Broad Perspectives on AI in Service Management,Invited Session,3,3,parsed
+session,292,292,SE04,Distribution Networks and Omnichannel Fulfillment,Contributed Session,4,4,parsed
+session,293,293,SE05,Food Waste and Food Supply Chains: Operational Issues,Invited Session,5,5,parsed
+session,294,294,SE06,Generative AI and the Future of Innovation,Invited Session,5,5,parsed
+session,295,295,SE07,"Supply Network Formation, Sourcing Dynamics, and Procurement Contracting",Invited Session,3,3,parsed
+session,296,296,SE09,"Evidence, Screening, and Policy in Health Systems",Invited Session,4,4,parsed
+session,297,297,SE10,Advances in Empirical Healthcare Operations,Invited Session,4,4,parsed
+session,298,298,SE11,Seth Bonder Scholarship for Applied Operations Research in Health Services,Award Session,4,4,parsed
+session,299,299,SE12,Sequential Decision Making for Patient Care,Invited Session,5,5,parsed
+session,300,300,SE13,Operations for Good: Job Market Candidates Tackling Global Challenges,Invited Session,4,4,parsed
+session,301,301,SE14,Data-driven methods for Marketplaces,Invited Session,4,4,parsed
+session,302,302,SE18,"Fraud Analytics as a Sequential Decision System: Integrating Machine Learning, Optimization, and Adversarial Learning",TutORial session,1,1,parsed
+session,303,303,SE19,IISE Transactions: Editorial Perspectives and Open Discussion,Panel Session,5,5,parsed
+session,304,304,SE20,Machine Learning and Real-Time Monitoring of Complex Systems,Invited Session,4,4,parsed
+session,305,305,SE21,Decision Analysis Journal: Panel with the EiC and Editors,Panel Session,5,5,parsed
+session,306,306,SE22,"Forecasting, Uncertainty, and Decision-Making",Invited Session,5,5,parsed
+session,307,307,SE23,Learning Under Uncertainty,Job Market Showcase,3,3,parsed
+session,308,308,SE24,Discrete Optimization and Electric Vehicle Scheduling,Job Market Showcase,3,3,parsed
+session,309,309,SE25,"Risk-Aware AI, Supply Chains, and R&D",Job Market Showcase,4,4,parsed
+session,310,310,SE26,"Robust Optimization, Testing, and Control",Job Market Showcase,4,4,parsed
+session,311,311,SE27,"Risk-Aware Networks, Security, and Humanitarian Analytics",Job Market Showcase,4,4,parsed
+session,312,312,SE28,"Statistical Learning, Markets, and Power Grids",Job Market Showcase,4,4,parsed
+session,313,313,SE29,Human-Centered AI and Innovation Policy,Job Market Showcase,3,3,parsed
+session,314,314,SE30,Stochastic and Robust Optimization with Discrete Decisions,Invited Session,5,5,parsed
+session,315,315,SE31,INFORMS Journal on Computing - Meet the Editors,Panel Session,6,6,parsed
+session,316,316,SE32,Theory and Applications in Stochastic and Robust Optimization,Invited Session,6,6,parsed
+session,317,317,SE33,Distributed Optimization in Supply Chain Planning,Invited Session,5,5,parsed
+session,318,318,SE34,Scalable Optimization Under Uncertainty: First- and Second-Order Methods,Invited Session,5,5,parsed
+session,319,319,SE35,"Machine Learning for Engineering, Infrastructure, and Innovation Analytics",Contributed Session,6,6,parsed
+session,320,320,SE36,Stochastic Optimization for Energy and Infrastructure Planning,Contributed Session,5,5,parsed
+session,321,321,SE37,AI and Text Analytics in Information Systems,Invited Session,3,3,parsed
+session,322,322,SE38,Generative AI and the Transformation of Participation in Digital Communities and Markets,Invited Session,5,5,parsed
+session,323,323,SE39,Recent Advances in AI for Data-Driven Decision-Making,Invited Session,4,4,parsed
+session,324,324,SE40,Data-Driven Learning and Optimization in Operations and Healthcare,Invited Session,4,4,parsed
+session,325,325,SE41,INFORMS Data Mining Society Teaching Award,Award Session,4,4,parsed
+session,326,326,SE42,Recent Advances in Generative Models: Theory and Applications,Invited Session,5,5,parsed
+session,327,327,SE43,"Pricing, Market Design, Regulation, and Revenue Management",Contributed Session,7,7,parsed
+session,328,328,SE44,Analytics for Social Good and Public Policy,Invited Session,5,5,parsed
+session,329,329,SE45,Advertising and Information Design in Modern Markets,Invited Session,5,5,parsed
+session,330,330,SE46,Recent Advances in Revenue Management and Pricing,Invited Session,4,4,parsed
+session,331,331,SE47,Financial Risk Management,Invited Session,5,5,parsed
+session,332,332,SE48,Economics of AI and Technology,Invited Session,5,5,parsed
+session,333,333,SE49,APS Student Competition Finalists,Award Session,4,4,parsed
+session,334,334,SE50,Foundations of Reinforcement Learning,Invited Session,5,5,parsed
+session,335,335,SE51,Tail Risk Estimation and Simulation,Invited Session,4,4,parsed
+session,336,336,SE53,Equity and Resilience in Public Sector Operations,Invited Session,5,5,parsed
+session,337,337,SE54,George B. Dantzig Dissertation Award,Award Session,5,5,parsed
+session,338,338,SE55,George Nicholson Student Paper Competition II,Award Session,4,4,parsed
+session,339,339,SE56,"Energy Resources, Electrification, and Market Planning",Contributed Session,6,6,parsed
+session,340,340,SE57,"Distributed Flexibility: Tariff Design, Policy, and Operations",Invited Session,5,5,parsed
+session,341,341,SE58,Understanding Externalities of Data Centers as a Large Load,Invited Session,8,8,parsed
+session,342,342,SE59,Beyond Single Scenarios: Advanced Large-Ensemble Methods for Climate and Energy Policy Analysis,Invited Session,5,5,parsed
+session,343,343,SE60,Transportation Network Resilience and Disruption Recovery,Contributed Session,6,6,parsed
+session,344,344,SE61,[AWARD] Transportation Science Paper of the Year Award,Award Session,2,2,parsed
+session,345,345,SE62,Air Operator Resilience and Market Dynamics,Invited Session,3,3,parsed
+session,346,346,SE63,Network Design and Infrastructure Planning,Invited Session,6,6,parsed
+session,347,347,SE64,AI‑Driven Resilience and Optimization in Rail Operations and Networks,Invited Session,4,4,parsed
+session,348,348,SE65,Redefining Digital Engagement in the Age of AI,Invited Session,5,5,parsed
+session,349,349,SE66,Computing for Societal Applications Panel,Panel Session,5,5,parsed
+session,350,350,SE68,"Social Responsibility, Community Impact, and Operations Strategy",Contributed Session,3,3,parsed
+session,351,351,SE70,Education Outreach I,Invited Session,4,4,parsed
+session,352,352,SE71,"Planning the Amazon Supply Chain at Scale: Warehouses, Labor, and Network Optimization",Invited Session,5,5,parsed
+session,353,353,Sunday Keynote,Omega-Rho Lecture,Plenary Keynote,1,1,parsed
+session,354,354,Sunday Keynote,Cynthia Dwork,Plenary Keynote,1,1,parsed
+session,355,355,Sunday Keynote,Philip McCord Morse Lectureship,Plenary Keynote,1,1,parsed
+session,356,356,,General Poster Session,Poster Session,110,110,parsed
+session,357,357,Stem Poster,2026 STEMSpark Poster Competition,Poster Session,10,10,parsed
+session,358,358,MA01,AI and Markets,Invited Session,5,5,parsed
+session,359,359,MA02,Generative AI and Autonomous Agents: Reshaping Digital Markets and Platform Design,Invited Session,4,4,parsed
+session,360,360,MA03,Service provision in the age of AI,Invited Session,4,4,parsed
+session,361,361,MA04,"Drone and UAV-Enabled Logistics, Routing, and Surveillance",Contributed Session,6,6,parsed
+session,362,362,MA05,Energy and Sustainability,Invited Session,4,4,parsed
+session,363,363,MA06,Economic Intelligence in Returns and Recommerce: Lessons from Amazon,Invited Session,5,5,parsed
+session,364,364,MA07,Empirical and Behavioral Perspectives on LLMs,Invited Session,4,4,parsed
+session,365,365,MA08,Provalis Research,Technology Showcase,1,1,parsed
+session,366,366,MA09,Resource Constraints and Policy Trade-offs in Healthcare Operations,Invited Session,5,5,parsed
+session,367,367,MA10,Junior Faculty Networking,Panel Session,11,11,parsed
+session,368,368,MA11,Optimization and Machine Learning Models in Healthcare,Invited Session,5,5,parsed
+session,369,369,MA12,AI Driven Medical Interventions,Invited Session,4,4,parsed
+session,370,370,MA13,Global challenges in food security and water management,Invited Session,5,5,parsed
+session,371,371,MA14,Empirical Healthcare: Hospital Operations,Invited Session,4,4,parsed
+session,372,372,MA15,AI for Quality Control and Predictive Maintenance,Contributed Session,6,6,parsed
+session,373,373,MA16,"Innovation Ecosystems, Digital Transformation, and Strategic Renewal",Contributed Session,6,6,parsed
+session,374,374,MA17,Decision Impacts of Disinformation,Invited Session,4,4,parsed
+session,375,375,MA18,Multiagent Online Learning in Dynamic and Uncertain Environments,TutORial session,1,1,parsed
+session,376,376,MA19,AI-Driven Online Decision-Making and Digital Twin Technology for Smart Manufacturing,Invited Session,4,4,parsed
+session,377,377,MA20,Generative Models for Physical Intelligence,Invited Session,5,5,parsed
+session,378,378,MA21,Stochastic Modeling and Related Applications,Invited Session,5,5,parsed
+session,379,379,MA22,Data-Driven Decision Support Under Imperfect Data: Healthcare and Beyond,Invited Session,5,5,parsed
+session,380,380,MA23,Energy Systems and Intelligent Transportation,Job Market Showcase,4,4,parsed
+session,381,381,MA24,AI Analytics for Healthcare Safety,Job Market Showcase,3,3,parsed
+session,382,382,MA25,Robust AI and Nonlinear Optimization,Job Market Showcase,2,2,parsed
+session,383,383,MA26,AI-Driven Manufacturing and Data Acquisition,Job Market Showcase,3,3,parsed
+session,384,384,MA27,"Energy Systems, Load Management, and Grid Planning",Job Market Showcase,4,4,parsed
+session,385,385,MA28,"Learning, Reasoning, and High-Dimensional AI",Job Market Showcase,3,3,parsed
+session,386,386,MA29,Learning for Operational Decision-Making,Job Market Showcase,4,4,parsed
+session,387,387,MA30,Advances in Models and Algorithms for Learning and Decision-Making,Invited Session,5,5,parsed
+session,388,388,MA31,Recent Advances in Integer Programming Computation,Invited Session,4,4,parsed
+session,389,389,MA32,Computational methods in health applications,Invited Session,5,5,parsed
+session,390,390,MA33,Machine Learning for Integer Programming,Invited Session,5,5,parsed
+session,391,391,MA34,Recent Progress in Stochastic Optimization for Reinforcement Learning,Invited Session,4,4,parsed
+session,392,392,MA35,"Machine Learning Applications in Healthcare, Energy, and Industry",Contributed Session,6,6,parsed
+session,393,393,MA36,Robust Routing and Network Resilience,Contributed Session,5,5,parsed
+session,394,394,MA37,Embodied Agents in Markets,Invited Session,5,5,parsed
+session,395,395,MA38,"Design, Adoption, and Governance of AI-Mediated Information Ecosystem",Invited Session,5,5,parsed
+session,396,396,MA39,AI and data-driven operations for healthcare and social goods,Invited Session,4,4,parsed
+session,397,397,MA40,AI-powered decision-making in modern energy systems,Invited Session,4,4,parsed
+session,398,398,MA41,Social and Environmental Dimensions of Operations,Contributed Session,5,5,parsed
+session,399,399,MA42,"Evaluation, Auditing, and Transparency of LLMs",Contributed Session,6,6,parsed
+session,400,400,MA43,Customer Choice Models and Demand Estimation,Contributed Session,7,7,parsed
+session,401,401,MA44,Frontiers of Operations for E-Commerce Marketplaces,Invited Session,4,4,parsed
+session,402,402,MA45,Bridging Theory and Practice in Revenue Management,Invited Session,3,3,parsed
+session,403,403,MA46,Strategic Choice and Operational Uncertainty in Revenue Management and Pricing,Invited Session,5,5,parsed
+session,404,404,MA47,Best Student Paper Competition in Finance Cluster,Award Session,4,4,parsed
+session,405,405,MA48,Mindful AI in Business: Innovation and Governance,Invited Session,4,4,parsed
+session,406,406,MA49,APS Distinguished Lecture by Ramesh Johari and Gabriel Weintraub,Award Session,1,1,parsed
+session,407,407,MA50,Recent advances in data-driven decision-making,Invited Session,3,3,parsed
+session,408,408,MA51,Stochastic Digital Twin Methodologies,Invited Session,5,5,parsed
+session,409,409,MA52,Frontiers of AI in Service Science and the Future of Work,Invited Session,4,4,parsed
+session,410,410,MA53,Innovations in Community Infrastructure and Accessibility,Invited Session,6,6,parsed
+session,411,411,MA54,Methodology and Applications in Group Decision and Negotiation,Invited Session,5,5,parsed
+session,412,412,MA56,Data-Driven Optimization Under Uncertainty for Power Systems Resilience Integrating Distributed Energy Resources,Invited Session,4,4,parsed
+session,413,413,MA57,Advances in Optimization Modeling for Power Grid Planning and Operations,Invited Session,5,5,parsed
+session,414,414,MA58,Policy-Enabling Models in the Electricity Sector,Invited Session,4,4,parsed
+session,415,415,MA59,Power System Operations and Learning-Based Dispatch,Contributed Session,5,5,parsed
+session,416,416,MA60,"Emergency Transportation, Humanitarian Logistics, and Service Recovery",Contributed Session,6,6,parsed
+session,417,417,MA61,[AWARD] TSL Dissertation Prize,Award Session,3,3,parsed
+session,418,418,MA62,Advancements in Urban and Traditional Air Mobility,Invited Session,3,3,parsed
+session,419,419,MA63,Demand Estimation and Network Planning,Invited Session,5,5,parsed
+session,420,420,MA64,Tools for Railway Analysis and Planning,Invited Session,4,4,parsed
+session,421,421,MA65,Critical Infrastructure Resilience,Invited Session,4,4,parsed
+session,422,422,MA66,"Experiential Learning, Competitions, and Case Studies in OR Education",Contributed Session,4,4,parsed
+session,423,423,MA67,"Learning in Stochastic Systems: Privacy, Coupled MDPs and Experimental Design",Invited Session,4,4,parsed
+session,424,424,MA68,Manufacturing Analytics,Invited Session,4,4,parsed
+session,425,425,MA69,Last Mile Planning and Optimization,Invited Session,6,6,parsed
+session,426,426,MA70,Navigating the AI Era: From Surviving to Thriving,Panel Session,7,7,parsed
+session,427,427,Monday Plenary,Karen Smilowitz Plenary,Plenary Keynote,1,1,parsed
+session,428,428,MB01,"AI, Operations, and Society",Invited Session,4,4,parsed
+session,429,429,MB02,AI Agents in Markets and Human-AI Learning,Contributed Session,6,6,parsed
+session,430,430,MB03,Strategic queueing,Invited Session,5,5,parsed
+session,431,431,MB04,Supply Chain and Project Configuration Under Risk and Uncertainty,Contributed Session,7,7,parsed
+session,432,432,MB05,Corporate Decarbonization and Climate Change,Invited Session,4,4,parsed
+session,433,433,MB06,Innovations in Human-AI Collaboration and Interaction,Invited Session,6,6,parsed
+session,434,434,MB07,HAS Distinguished Speaker Session 1,Invited Session,2,2,parsed
+session,435,435,MB08,Hexaly/ AMPL,Technology Showcase,2,2,parsed
+session,436,436,MB09,Recent Advancements in Transplant Operations,Invited Session,4,4,parsed
+session,437,437,MB10,Panel on Health Equity,Panel Session,5,5,parsed
+session,438,438,MB11,"Innovations in Healthcare: AI, Analytics, and Human Factors",Invited Session,5,5,parsed
+session,439,439,MB12,Optimization tools for Healthcare and Beyond,Invited Session,4,4,parsed
+session,440,440,MB13,"Platforms, Matching Markets and Related Topics",Invited Session,5,5,parsed
+session,441,441,MB14,Revenue Management in Services,Invited Session,4,4,parsed
+session,442,442,MB15,"Fairness, Equity, and Resource Allocation in Public-Service Operations",Contributed Session,5,5,parsed
+session,443,443,MB16,"Climate Resilience, Disaster Preparedness, and Agricultural Adaptation",Contributed Session,4,4,parsed
+session,444,444,MB17,Learning-augmented Mechanism and Objective Design,Invited Session,3,3,parsed
+session,445,445,MB18,"Multi-objective Combinatorial Optimization: Foundations, Theory, and Methods",TutORial session,1,1,parsed
+session,446,446,MB19,Technometrics Featured Session,Invited Session,4,4,parsed
+session,447,447,MB20,"Integration of Human, Knowledge and Systems for Quality",Invited Session,5,5,parsed
+session,448,448,MB21,Advances and Applications in Decision Analytics,Invited Session,5,5,parsed
+session,449,449,MB22,Ralph Keeney's Contributions to Decision Analysis,Panel Session,5,5,parsed
+session,450,450,MB23,"Markets, Energy Contracts, and Technology Adoption",Job Market Showcase,3,3,parsed
+session,451,451,MB24,Risk Analytics and Resilient Systems,Job Market Showcase,3,3,parsed
+session,452,452,MB25,Discrete and Learning-Augmented Optimization,Job Market Showcase,4,4,parsed
+session,453,453,MB26,"AI Agents, Pricing, and Firm Strategy",Job Market Showcase,4,4,parsed
+session,454,454,MB27,Platform Design and Marketplace Competition,Job Market Showcase,4,4,parsed
+session,455,455,MB28,"***CANCELLED***Market Estimation, Revenue, and Competition",Job Market Showcase,1,1,parsed
+session,456,456,MB29,"Energy Transition, Traffic, and Fleet Planning",Job Market Showcase,4,4,parsed
+session,457,457,MB30,Optimization Society Award Session I,Award Session,3,3,parsed
+session,458,458,MB31,Solution methods for MI(N)LP and combinatorial optimization,Invited Session,5,5,parsed
+session,459,459,MB32,Generative AI and Optimization,Invited Session,5,5,parsed
+session,460,460,MB33,Advances in Sequential Decision-making under Uncertainty,Invited Session,5,5,parsed
+session,461,461,MB34,First-Order and Oracle-Based Methods,Invited Session,5,5,parsed
+session,462,462,MB35,"Machine Learning for People, Platforms, and Service Operations",Contributed Session,6,6,parsed
+session,463,463,MB36,Stochastic Optimization for Health and Humanitarian Operations,Contributed Session,5,5,parsed
+session,464,464,MB37,Personalizing Generative AI: From Individual Adaptation to Organizational Governance.,Invited Session,5,5,parsed
+session,465,465,MB38,AI & Ethics,Invited Session,4,4,parsed
+session,466,466,MB39,Generative AI for Structured Data: Foudations and Challenges,Invited Session,5,5,parsed
+session,467,467,MB40,Bridging Uncertainty Quantification and Decision Making,Invited Session,4,4,parsed
+session,468,468,MB41,"OR/MS Research and Publishing in the Age of AI: Ethics, Integrity, and Human Judgment",Panel Session,5,5,parsed
+session,469,469,MB42,"Generative AI, Organizations, and Market Design",Contributed Session,5,5,parsed
+session,470,470,MB43,Text Analytics and Interpretable Machine Learning I,Contributed Session,6,6,parsed
+session,471,471,MB44,"Online Platforms, Recommendation Systems and AI (Agents)",Invited Session,4,4,parsed
+session,472,472,MB45,Learning and Decision-Making in Dynamic Environments,Invited Session,4,4,parsed
+session,473,473,MB46,Causal Methods in Revenue Management and Pricing,Invited Session,5,5,parsed
+session,474,474,MB47,Agentic AI and Financial Technology,Invited Session,4,4,parsed
+session,475,475,MB48,"Platforms, Policy, and Societal Impacts",Invited Session,5,5,parsed
+session,476,476,MB49,APS Distinguished Lecture by Hamsa Bastani,Award Session,1,1,parsed
+session,477,477,MB50,"Stochastic Networks: Reflections, Limits, and Learning",Invited Session,4,4,parsed
+session,478,478,MB51,Bayesian optimization and Scientific Discovery,Invited Session,3,3,parsed
+session,479,479,MB52,Better Decisions in Queueing Service Systems,Invited Session,4,4,parsed
+session,480,480,MB53,AI and Analytics for Real-Time Public Health Surveillance and Emergency Response,Invited Session,3,3,parsed
+session,481,481,MB54,"Preference Elicitation, Multi-Criteria Ranking, and Collaborative Decision Support",Contributed Session,5,5,parsed
+session,482,482,MB55,Panel: Frontiers in Responsible Operations Management,Panel Session,5,5,parsed
+session,483,483,MB56,Hotelling Medal for Lifetime Achievement in ENRE,Award Session,1,1,parsed
+session,484,484,MB57,Investment Equilibria and Hedging in an era of Load Growth,Invited Session,4,4,parsed
+session,485,485,MB58,Advances in Resilience and Flexibility in Power Systems,Invited Session,5,5,parsed
+session,486,486,MB59,"Wildfire Management, Grid Resilience, and Sustainable Operations",Invited Session,3,3,parsed
+session,487,487,MB60,"Freight Decarbonization, Fleet Technology, and Intermodal Transition",Contributed Session,6,6,parsed
+session,488,488,MB61,[AWARD] TSL Best Paper Award,Award Session,4,4,parsed
+session,489,489,MB62,Scaling Sustainable and Intelligent Air Transportation,Invited Session,2,2,parsed
+session,490,490,MB63,Machine Learning and Optimization in Transportation Systems,Invited Session,5,5,parsed
+session,491,491,MB64,RAS Problem Solving Competition,Award Session,5,5,parsed
+session,492,492,MB65,Security and Risk-Aware Decision Making in Cyber Physical Systems,Invited Session,4,4,parsed
+session,493,493,MB66,Academic Job Market Panel,Panel Session,4,4,parsed
+session,494,494,MB67,wORms Panel 1 - Women Shaping the Future of OR/MS,Panel Session,6,6,parsed
+session,495,495,MB68,2027 Ambassadors Program Call for Proposals and Highlights from Past Successes,Panel Session,8,8,parsed
+session,496,496,MB69,Energy in Practice,Invited Session,4,4,parsed
+session,497,497,MB70,AI Disruption and College Learning: Clarity After Hype,Invited Session,4,4,parsed
+session,498,498,MIF Poster,MIF Poster,Poster Session,19,19,parsed
+session,499,499,Artificial Intelligence Poster,Trustworthy Generative AI for Business Analytics and Decision Support,Poster Session,9,9,parsed
+session,500,500,MC01,Mechanism Design in the Age of Modern AI,Invited Session,5,5,parsed
+session,501,501,MC02,Worker and Customer Responses to Operational Design,Invited Session,5,5,parsed
+session,502,502,MC03,Frontier Research on Innovative Service Operations,Invited Session,6,6,parsed
+session,503,503,MC04,Algorithm-Assisted Decision Making in Modern Supply Chains,Invited Session,4,4,parsed
+session,504,504,MC05,Topics in Food Waste and Carbon Policy,Invited Session,5,5,parsed
+session,505,505,MC06,Innovation in Supply Chains: Design and Incentives,Invited Session,4,4,parsed
+session,506,506,MC07,HAS Distinguished Speaker Session 2,Invited Session,2,2,parsed
+session,507,507,MC08,Responsive.net/Probability Management,Technology Showcase,2,2,parsed
+session,508,508,MC09,Advances in Empirical and Field Research on Healthcare Operations,Invited Session,4,4,parsed
+session,509,509,MC10,Empirical Healthcare Studies,Invited Session,4,4,parsed
+session,510,510,MC11,"Technology-Enabled Healthcare Delivery: Drones, Automation, and Remote Access Innovations",Invited Session,4,4,parsed
+session,511,511,MC13,The Future of Urban Mobility,Invited Session,6,6,parsed
+session,512,512,MC14,Modern Data-Driven Logistics and Supply Chain Management,Invited Session,5,5,parsed
+session,513,513,MC15,Resource and Workforce Allocation,Contributed Session,5,5,parsed
+session,514,514,MC16,"Circular Economy Operations: Repair, Recycling, and Remanufacturing",Contributed Session,4,4,parsed
+session,515,515,MC17,Capacity Planning and Decision Making in Large-Scale Service Operations,Invited Session,3,3,parsed
+session,516,516,MC18,Self-Adapting Approximations of Markov Decision Processes: A Guided Tour,TutORial session,1,1,parsed
+session,517,517,MC19,Adaptive and Robust Machine Learning for Engineering Applications,Invited Session,4,4,parsed
+session,518,518,MC20,Navigating Federal Funding,Panel Session,4,4,parsed
+session,519,519,MC21,Data-Driven Decision Making in Humanitarian and Social Impact Operations,Invited Session,5,5,parsed
+session,520,520,MC22,Pragmatic Causal Inference for Decision Science: Robust Methods Under Imperfect Assumptions,Invited Session,6,6,parsed
+session,521,521,MC23,Optimization for Complex Operational Systems,Job Market Showcase,3,3,parsed
+session,522,522,MC24,Uncertainty Quantification and Robust Planning,Job Market Showcase,3,3,parsed
+session,523,523,MC25,"Reinforcement Learning, Routing, and Nonconvex Models",Job Market Showcase,4,4,parsed
+session,524,524,MC26,Supply Chain Replenishment and Last-Mile Delivery,Job Market Showcase,4,4,parsed
+session,525,525,MC27,"Service Operations, Supply Chains, and Experimentation",Job Market Showcase,4,4,parsed
+session,526,526,MC28,Stochastic Optimization and Uncertainty Quantification,Job Market Showcase,3,3,parsed
+session,527,527,MC29,Quantum Computational Optimization,Invited Session,4,4,parsed
+session,528,528,MC30,Optimization Society Award Session II,Award Session,3,3,parsed
+session,529,529,MC31,"Recent Advances in Mixed-Integer, Linear, and Bilevel Optimization",Invited Session,6,6,parsed
+session,530,530,MC32,"Learning to Optimize, Optimizing to Learn: Advances in ML x OR",Invited Session,5,5,parsed
+session,531,531,MC33,Beyond von Neumann: Next-Generation Hardware for AI and Optimization Applications,Invited Session,2,2,parsed
+session,532,532,MC34,Optimization of complex systems under uncertainty,Invited Session,4,4,parsed
+session,533,533,MC35,Learning to Optimize: Neural Solvers and Learned Heuristics,Contributed Session,6,6,parsed
+session,534,534,MC36,Online Learning and Sequential Decision-Making Under Uncertainty,Contributed Session,7,7,parsed
+session,535,535,MC38,Mobility-as-a-Service: Digital Integration Across People and Freight,Invited Session,5,5,parsed
+session,536,536,MC39,AI for Multi-sided Online Marketplaces,Invited Session,2,2,parsed
+session,537,537,MC40,Integrating Machine Learning with Optimization for Decision-Making,Invited Session,5,5,parsed
+session,538,538,MC41,2026 Data Mining Society (DMS) Best Student Paper Award - Student Track,Award Session,6,6,parsed
+session,539,539,MC42,"AI Platforms, Information Governance, and Human Decision-Making",Contributed Session,7,7,parsed
+session,540,540,MC43,SpORts I,Invited Session,4,4,parsed
+session,541,541,MC44,Operations in Algorithmic Markets,Invited Session,5,5,parsed
+session,542,542,MC45,Decision Analytics in Stochastic Systems,Invited Session,4,4,parsed
+session,543,543,MC46,Topics in Online Learning and Experimental Design,Invited Session,5,5,parsed
+session,544,544,MC47,Machine Learning and Robust Portfolios,Invited Session,6,6,parsed
+session,545,545,MC48,"Machine Learning, Volatility, and Financial Risk",Contributed Session,7,7,parsed
+session,546,546,MC49,Large-scale MDPs and Reinforcement Learning,Invited Session,5,5,parsed
+session,547,547,MC50,Stochastic Networks and Queueing Systems,Invited Session,4,4,parsed
+session,548,548,MC51,Advances in Stochastic Simulation,Invited Session,4,4,parsed
+session,549,549,MC52,Service Science Best Student Paper Award I,Award Session,5,5,parsed
+session,550,550,MC53,Innovations in Election Administration,Invited Session,5,5,parsed
+session,551,551,MC54,Multiobjective Optimization: Award Subsession and Regular invited subsession,Invited Session,4,4,parsed
+session,552,552,MC55,Life as a Ph.D. Student,Panel Session,5,5,parsed
+session,553,553,MC56,ENRE Award Session,Award Session,5,5,parsed
+session,554,554,MC57,"Power Grids with Unprecedented Demand Growth: Capacity Expansion, Data Centers, Electrification, and Storage",Invited Session,5,5,parsed
+session,555,555,MC58,Flexibility and Equity in Modern Power Systems,Invited Session,4,4,parsed
+session,556,556,MC59,Energy for AI and Computing,Invited Session,4,4,parsed
+session,557,557,MC60,"Routing, Scheduling, and Learning-Enabled Transportation Optimization",Contributed Session,7,7,parsed
+session,558,558,MC61,[AWARD] TSL Best Student Paper Award,Award Session,4,4,parsed
+session,559,559,MC62,Air Transportation Distinguished Speaker Session,Invited Session,1,1,parsed
+session,560,560,MC63,Traffic Assignment and Network Equilibrium,Invited Session,5,5,parsed
+session,561,561,MC64,SOLA Dissertation Award,Award Session,4,4,parsed
+session,562,562,MC65,Operational Decisions in Adversarial Contexts,Invited Session,5,5,parsed
+session,563,563,MC66,Advocacy and Media Engagement: Amplifying the Voice of OR and Analytics,Panel Session,1,1,parsed
+session,564,564,MC68,INFORMS JFIG Paper Competition I,Award Session,4,4,parsed
+session,565,565,MC69,Practical Applications of Scalable Transportation Optimization,Invited Session,5,5,parsed
+session,566,566,MC70,"AI in Business Education: Perspectives from Statistics, Analytics, Operations, and Supply Chain",Invited Session,4,4,parsed
+session,567,567,MD Poster,INFORMS QSR Best Student Poster Competition,Poster Session,26,26,parsed
+session,568,568,MD01,Economics application of advances in AI,Invited Session,6,6,parsed
+session,569,569,MD02,"Emerging Topics in Behavioral Operations Management: LLM Negotiation, Algorithmic Pay Cliffs, and Platforms",Invited Session,5,5,parsed
+session,570,570,MD03,Incentive Mechanism Design in Operations,Invited Session,5,5,parsed
+session,571,571,MD04,Supply Chain Contracting,Invited Session,4,4,parsed
+session,572,572,MD05,"Sustainable Operations Under Uncertainty: Energy, Resources, and Circular Systems",Invited Session,4,4,parsed
+session,573,573,MD06,"Technology, Innovation, and Entrepreneurship",Invited Session,5,5,parsed
+session,574,574,MD07,Pierskalla Best Paper Award,Award Session,4,4,parsed
+session,575,575,MD08,JMP/SAS,Technology Showcase,2,2,parsed
+session,576,576,MD09,Healthcare Operations and Policy,Invited Session,3,3,parsed
+session,577,577,MD10,Mathematical Modeling for Health Decisions,Invited Session,5,5,parsed
+session,578,578,MD11,Panel on Student Career Advise,Panel Session,4,4,parsed
+session,579,579,MD12,"Healthcare Policy, Strategy, and Clinical Trial Design",Contributed Session,6,6,parsed
+session,580,580,MD13,AI/ML and Digital Platforms for Social Impact,Invited Session,4,4,parsed
+session,581,581,MD14,Deploying AI in Operations,Invited Session,4,4,parsed
+session,582,582,MD15,"Domain-Specific AI, LLMs, and Intelligent Operations",Contributed Session,7,7,parsed
+session,583,583,MD16,"Food Waste Reduction, Surplus Redistribution, and Zero-Waste Systems",Contributed Session,5,5,parsed
+session,584,584,MD17,From Prediction to Decision: Integrating AI/ML into Healthcare Decision Analysis,Invited Session,5,5,parsed
+session,585,585,MD18,Decision-Focused Learning: When and Why Traditional Prediction Models Fail,TutORial session,1,1,parsed
+session,586,586,MD19,"Prediction, Prognostics, and Modeling for AI Systems Under Uncertainty",Invited Session,5,5,parsed
+session,587,587,MD20,High-Dimensional Statistics and Hypothesis Testing,Contributed Session,7,7,parsed
+session,588,588,MD21,Analytics-Driven Decision Making,Invited Session,5,5,parsed
+session,589,589,MD22,Decadal Decision Analysis Research Priorities,Panel Session,3,3,parsed
+session,590,590,MD23,Experimentation and Data-Driven Learning,Job Market Showcase,4,4,parsed
+session,591,591,MD24,Reinforcement Learning for Dynamic Operational Decisions,Job Market Showcase,4,4,parsed
+session,592,592,MD25,Simulation and Operational Planning,Job Market Showcase,4,4,parsed
+session,593,593,MD26,Climate Resilience and Sustainable Service Access,Job Market Showcase,3,3,parsed
+session,594,594,MD27,"Retail Networks, Data Pricing, and Matching",Job Market Showcase,4,4,parsed
+session,595,595,MD28,"Health, Workforce Equity, and Sustainable Systems",Job Market Showcase,4,4,parsed
+session,596,596,MD29,Recent Progress in Optimization Software-I,Invited Session,6,6,parsed
+session,597,597,MD30,Contextual and Data-Driven Stochastic Optimization,Invited Session,5,5,parsed
+session,598,598,MD31,Massively Parallel Solvers for Operations Research at Amazon Scale,Invited Session,3,3,parsed
+session,599,599,MD32,AI and Computing for Energy,Invited Session,3,3,parsed
+session,600,600,MD33,Quantum Computing and Operations Research II,Invited Session,5,5,parsed
+session,601,601,MD34,Algorithmic Advances in Minimax Optimization,Invited Session,5,5,parsed
+session,602,602,MD35,Reinforcement Learning for Combinatorial and Routing Problems,Contributed Session,7,7,parsed
+session,603,603,MD36,Bilevel and Game-Theoretic Optimization Under Uncertainty,Contributed Session,7,7,parsed
+session,604,604,MD37,"Digital Platforms, Online Markets, and Information Design",Contributed Session,5,5,parsed
+session,605,605,MD38,"Intelligent Systems, Digital Platforms, and Societal Risk",Invited Session,5,5,parsed
+session,606,606,MD39,"Redefining Power, Policy, and Platforms in the Age of Autonomous AI",Invited Session,6,6,parsed
+session,607,607,MD40,Starting an Academic Career for New and Prospective Faculty in Data Science,Panel Session,5,5,parsed
+session,608,608,MD41,Uncertainty-Aware Energy-System Resilience Planning,Invited Session,5,5,parsed
+session,609,609,MD42,Inverse Optimization I,Invited Session,5,5,parsed
+session,610,610,MD43,SpORts II,Invited Session,5,5,parsed
+session,611,611,MD44,Optimization for Electricity and Ride-Sharing Market Design,Invited Session,4,4,parsed
+session,612,612,MD45,Frontiers of Data Analytics and AI in Operations Management,Invited Session,5,5,parsed
+session,613,613,MD46,RM and Pricing in the Age of AI,Invited Session,4,4,parsed
+session,614,614,MD47,Dynamic Investment Decisions and Incentives,Invited Session,4,4,parsed
+session,615,615,MD48,AI & Finance,Invited Session,5,5,parsed
+session,616,616,MD49,Frontiers in Learning for Operations,Invited Session,4,4,parsed
+session,617,617,MD50,Online Learning & Reinforcement Learning,Invited Session,5,5,parsed
+session,618,618,MD51,Recent Advances in Simulation and Robust Decision-making,Invited Session,4,4,parsed
+session,619,619,MD52,Service Science Best Student Paper Award II,Award Session,5,5,parsed
+session,620,620,MD53,PSOR Award Session,Award Session,5,5,parsed
+session,621,621,MD54,"Multi-objective Optimization: Theory, Algorithms and Applications",Invited Session,5,5,parsed
+session,622,622,MD55,Life in Academia,Panel Session,5,5,parsed
+session,623,623,MD56,ENRE Career Panel: Career Paths in Energy and Analytics in the Age of AI,Panel Session,4,4,parsed
+session,624,624,MD57,Market design for renewable generation and storage,Invited Session,6,6,parsed
+session,625,625,MD58,AI and Optimization for Resilient Energy Systems,Invited Session,6,6,parsed
+session,626,626,MD59,Supply chain for advanced energy technologies,Invited Session,4,4,parsed
+session,627,627,MD60,"Maritime, Port, and Inland Waterway Operations",Contributed Session,5,5,parsed
+session,628,628,MD61,TSL Best Paper Award II,Award Session,0,0,parsed
+session,629,629,MD62,Optimization and Design of Air Hub Operations,Invited Session,5,5,parsed
+session,630,630,MD63,Optimization and Learning in Transportation Logistics and Service Systems,Invited Session,5,5,parsed
+session,631,631,MD64,Network Planning and Control for Social Good,Invited Session,5,5,parsed
+session,632,632,MD65,MAS Annual Awards,Award Session,1,1,parsed
+session,633,633,MD66,Industry Job Search Panel,Panel Session,5,5,parsed
+session,634,634,MD67,"Washington at an Inflection Point: Policy, Politics, and the 2026 Midterm Elections",Invited Session,1,1,parsed
+session,635,635,MD68,INFORMS JFIG Paper Competition II,Award Session,3,3,parsed
+session,636,636,MD70,"From Theory to Practice: Teaching Complex Analytics Through Simulation, Gamification, and Real-World Cases",Panel Session,6,6,parsed
+session,637,637,MD769,Middle Mile Transportation,Invited Session,5,5,parsed
+session,638,638,ME01,"Game Theory, Mechanism Design, and Matching Markets",Contributed Session,5,5,parsed
+session,639,639,ME02,Behavioral Operations in Healthcare,Invited Session,4,4,parsed
+session,640,640,ME03,Mostly Queueing 2026,Invited Session,5,5,parsed
+session,641,641,ME04,Managing Externalities and Frictions in Operational Ecosystems,Invited Session,4,4,parsed
+session,642,642,ME05,Sustainable Operations in Food and Agricultural Supply Chains,Invited Session,4,4,parsed
+session,643,643,ME06,"Empirical Research on Engineering Entrepreneurship, Policy, and Capital Allocation",Invited Session,5,5,parsed
+session,644,644,ME07,Sanjay and Panna Mehrotra Research Excellence Award,Award Session,3,3,parsed
+session,645,645,ME08,"Human–AI Collaboration in Teams, Platforms, and Operations",Invited Session,4,4,parsed
+session,646,646,ME09,Empirical Healthcare Operations,Invited Session,5,5,parsed
+session,647,647,ME10,Analytics and Operations in Healthcare and Public Health Systems,Invited Session,5,5,parsed
+session,648,648,ME11,Thriving in Industry: Leveraging AI and Analytics for Career Success,Panel Session,5,5,parsed
+session,649,649,ME12,AI with Electronic Health Records,Contributed Session,5,5,parsed
+session,650,650,ME13,Responsible and Sustainable Operations,Invited Session,4,4,parsed
+session,651,651,ME14,Operational Design & Equity: Evidence from Healthcare and Retail,Invited Session,4,4,parsed
+session,652,652,ME18,Generative Models for Decision-Making under Distributional Shift,TutORial session,1,1,parsed
+session,653,653,ME19,Learning to Decide: Reinforcement Learning and Large Language Models for Smart Systems Decision-Making,Invited Session,5,5,parsed
+session,654,654,ME20,INFORMS 2026 Student Introduction and Interaction Session,Panel Session,6,6,parsed
+session,655,655,ME21,"Human Decision Analysis for AI-Enabled Health Systems: Models, Uncertainty, and Impact",Invited Session,4,4,parsed
+session,656,656,ME22,Decision Analysis Society Awards Session,Panel Session,5,5,parsed
+session,657,657,ME23,"Network Optimization, Interdiction, and Learning",Job Market Showcase,4,4,parsed
+session,658,658,ME24,"Communities, Networks, and Information Design",Job Market Showcase,4,4,parsed
+session,659,659,ME25,Transportation Network Design and Disaster Logistics,Job Market Showcase,4,4,parsed
+session,660,660,ME26,Causal Evidence and Precision Healthcare,Job Market Showcase,4,4,parsed
+session,661,661,ME27,Reliability and Machine Learning in Manufacturing,Job Market Showcase,4,4,parsed
+session,662,662,ME28,"AI, Healthcare Innovation, and Workforce Impact",Job Market Showcase,4,4,parsed
+session,663,663,ME29,Recent Progress in Optimization Software-II,Invited Session,5,5,parsed
+session,664,664,ME30,Data-Driven Methods in Stochastic Optimization,Invited Session,4,4,parsed
+session,665,665,ME31,Discrete Optimization Methods for Learning Problems,Invited Session,5,5,parsed
+session,666,666,ME32,Bilevel Optimization,Invited Session,4,4,parsed
+session,667,667,ME33,Quantum Computing and Operations Research,Invited Session,5,5,parsed
+session,668,668,ME34,Advances in Nonsmooth Optimization (TBD),Invited Session,4,4,parsed
+session,669,669,ME35,Reinforcement Learning for Transportation and Logistics Operations,Contributed Session,5,5,parsed
+session,670,670,ME36,Distributionally Robust Optimization: Theory and Ambiguity Sets,Contributed Session,5,5,parsed
+session,671,671,ME37,Digital Transformation and Operations I,Contributed Session,5,5,parsed
+session,672,672,ME38,Applications of AI in Digital Economy,Invited Session,4,4,parsed
+session,673,673,ME39,General reinforcement learning for operations research,Invited Session,4,4,parsed
+session,674,674,ME40,"Large Language Models for Adaptive Detection, Personalization, and Optimization",Invited Session,4,4,parsed
+session,675,675,ME41,2026 Data Mining Society (DMS) Best Paper Award - General Track,Award Session,4,4,parsed
+session,676,676,ME42,LLM-Powered Tools for Knowledge Management and Search,Contributed Session,3,3,parsed
+session,677,677,ME43,SpORts III,Invited Session,5,5,parsed
+session,678,678,ME44,AI in Markets and Public Systems,Invited Session,4,4,parsed
+session,679,679,ME45,Frontier Research on Revenue Managment and Pricing,Invited Session,5,5,parsed
+session,680,680,ME46,Machine Learning and AI in Operations,Invited Session,5,5,parsed
+session,681,681,ME47,Learning for Stochastic Controls and Games in Finance,Invited Session,4,4,parsed
+session,682,682,ME48,Stock Return Prediction and Factor Models,Contributed Session,6,6,parsed
+session,683,683,ME49,Recent Advances in Simulation,Invited Session,6,6,parsed
+session,684,684,ME50,Stochastic Control,Invited Session,4,4,parsed
+session,685,685,ME51,Markov Lecture,Award Session,2,2,parsed
+session,686,686,ME52,Decision-Making in Modern Service Operations,Invited Session,4,4,parsed
+session,687,687,ME53,"When Markets Fall Short: OR for Essential Goods, Humanitarian Systems, and Responsible Supply Chains",Panel Session,5,5,parsed
+session,688,688,ME54,Multi-Criteria Decision Aiding: Methods and Applications,Invited Session,5,5,parsed
+session,689,689,ME55,Best Paper Award - Telecommunications and Network Analytics Section,Award Session,2,2,parsed
+session,690,690,ME56,Service Science Best Cluster Paper Award – General Track,Award Session,5,5,parsed
+session,691,691,ME57,Robustifying and Pricing Heavy Loads,Invited Session,5,5,parsed
+session,692,692,ME58,National Energy System Modeling and Decarbonization Planning,Contributed Session,5,5,parsed
+session,693,693,ME59,Decarbonization and Optimization Analytics,Contributed Session,4,4,parsed
+session,694,694,ME60,"Freight Demand, Capacity, and Urban Carrier Operations",Contributed Session,6,6,parsed
+session,695,695,ME61,Resilient Logistics Systems and Disruption Management,Invited Session,4,4,parsed
+session,696,696,ME62,Topics in Autonomous Aerial Vehicles,Invited Session,5,5,parsed
+session,697,697,ME63,AI and LLMs in Transportation,Invited Session,4,4,parsed
+session,698,698,ME64,Location Science for Social Good: Humanitarian and Societal Applications,Invited Session,4,4,parsed
+session,699,699,ME65,"Military Logistics, Resource Deployment, and Operations Planning",Contributed Session,5,5,parsed
+session,700,700,ME69,"AI in the ORMS Workforce: Threat, Tool, or Career Accelerator?",Panel Session,5,5,parsed
+session,701,701,ME70,Teaching and Learning with Generative AI: From Literacy to Classroom Practice,Contributed Session,3,3,parsed
+session,702,702,Monday Keynote,2026 Edelman Reprise,Plenary Keynote,1,1,parsed
+session,703,703,Monday Keynote,Dolores Romero Morales,Plenary Keynote,1,1,parsed
+session,704,704,Monday Keynote,Yinyu Ye,Plenary Keynote,1,1,parsed
+session,705,705,TA01,Recent Advances in Dynamic Matching,Invited Session,5,5,parsed
+session,706,706,TA02,Empirical behavioral studies on digital platforms and retail,Invited Session,3,3,parsed
+session,707,707,TA03,Technology and Future of Work,Invited Session,5,5,parsed
+session,708,708,TA04,Data-Driven Supply Chain,Invited Session,5,5,parsed
+session,709,709,TA05,"AI, Energy, and Societal Impact",Invited Session,5,5,parsed
+session,710,710,TA06,Applications of AI/LLMs in Operations Management,Invited Session,4,4,parsed
+session,711,711,TA07,Personalized medicine and education via LLMs,Invited Session,4,4,parsed
+session,712,712,TA09,Optimal Resource Allocation in Healthcare,Invited Session,3,3,parsed
+session,713,713,TA11,Applications of Operations Research in Oncology,Invited Session,3,3,parsed
+session,714,714,TA12,AI Applications in Healthcare Analytics and Decision Support,Contributed Session,7,7,parsed
+session,715,715,TA13,LLMs for Better Decision-Making,Invited Session,4,4,parsed
+session,716,716,TA14,Operations for Impact: Field-Based Research in Socially Responsible Operations,Invited Session,4,4,parsed
+session,717,717,TA15,Advanced Manufacturing Processes and Scheduling,Contributed Session,5,5,parsed
+session,718,718,TA16,"Sustainability Governance, Disclosure, Ethics, and Social Responsibility",Contributed Session,7,7,parsed
+session,719,719,TA17,Green Logistics and Autonomous Delivery Operations,Contributed Session,4,4,parsed
+session,720,720,TA19,Generative Modeling for Manufacturing and Robotic Systems,Invited Session,3,3,parsed
+session,721,721,TA21,Decision Analytics in FinTech,Invited Session,4,4,parsed
+session,722,722,TA22,Advances in Decision Analysis,Invited Session,5,5,parsed
+session,723,723,TA23,"Food Waste, Sustainability, and Distribution",Job Market Showcase,4,4,parsed
+session,724,724,TA24,Reliable Learning for Cyber-Physical Systems,Job Market Showcase,3,3,parsed
+session,725,725,TA25,Public-Sector Allocation and Market Design,Job Market Showcase,4,4,parsed
+session,726,726,TA26,Reliable AI for Decision Systems and Healthcare,Job Market Showcase,2,2,parsed
+session,727,727,TA27,"Supply Chains, Games, and Product Quality",Job Market Showcase,4,4,parsed
+session,728,728,TA28,"Bayesian Inference, Generative Models, and Creativity",Job Market Showcase,3,3,parsed
+session,729,729,TA29,Recent Progress of GPU-accelerated Solvers,Invited Session,5,5,parsed
+session,730,730,TA30,Advances in Adaptive Stochastic Optimization,Invited Session,5,5,parsed
+session,731,731,TA31,Data-Driven Methods in Sequential Decision-Making,Invited Session,5,5,parsed
+session,732,732,TA32,Advances in Optimization for Districting,Invited Session,6,6,parsed
+session,733,733,TA33,Optimization and Feature Learning in AI/ML,Invited Session,4,4,parsed
+session,734,734,TA34,Recent Advances in Learning and Optimization,Invited Session,5,5,parsed
+session,735,735,TA35,"Online Learning, Games, and Sequential Decisions",Contributed Session,5,5,parsed
+session,736,736,TA36,"Decomposition Methods: Benders, Column Generation, and Cutting Planes",Contributed Session,5,5,parsed
+session,737,737,TA37,Digital Transformation and Operations II,Contributed Session,5,5,parsed
+session,738,738,TA38,Economics of AI,Invited Session,5,5,parsed
+session,739,739,TA39,Quantitative Frameworks for AI Risk Management,Invited Session,5,5,parsed
+session,740,740,TA40,Artificial Intelligence and Robust Optimization,Invited Session,5,5,parsed
+session,741,741,TA41,Reliable Data Mining for AI Evaluation and Strategic Decision-Making,Invited Session,3,3,parsed
+session,742,742,TA42,"LLMs for Forecasting, Optimization, and Decision Support",Contributed Session,7,7,parsed
+session,743,743,TA44,Advances in Learning and Data-Driven Decision-Making,Invited Session,5,5,parsed
+session,744,744,TA45,GenAI and Operations,Invited Session,5,5,parsed
+session,745,745,TA46,"Frontiers in Operations: Algorithms, AI, and Their Societal Impact",Invited Session,5,5,parsed
+session,746,746,TA47,"Generative and Predictive Learning: Theory, Algorithms, and Finance Applications",Invited Session,4,4,parsed
+session,747,747,TA48,Reshaping User Engagement in Digital Platforms,Invited Session,4,4,parsed
+session,748,748,TA49,"Innovating for Social Good: Technology, Equity, and Human-Centric Operations",Invited Session,4,4,parsed
+session,749,749,TA50,Model Free Learning for Markovian and non-Markovian Sequential Data,Invited Session,5,5,parsed
+session,750,750,TA51,Simulation for Transportation and Logistics Planning,Contributed Session,5,5,parsed
+session,751,751,TA52,"Platform Strategy, Technology Adoption, and On-Demand Services",Contributed Session,4,4,parsed
+session,752,752,TA53,PSOR Video Award Session,Award Session,4,4,parsed
+session,753,753,TA54,Advances in Multi-criteria Decision Making and Optimization,Invited Session,5,5,parsed
+session,754,754,TA55,Computational Optimization and Reliability in Networked Systems,Contributed Session,4,4,parsed
+session,755,755,TA56,Forecasting and Operations for Power & Energy Systems,Invited Session,5,5,parsed
+session,756,756,TA57,Advances in Electricity Market Design and Operations,Invited Session,5,5,parsed
+session,757,757,TA60,"AI Agents on Social Platforms: Behavioral Responses, Social Dynamics, and Platform Outcomes",Invited Session,2,2,parsed
+session,758,758,TA61,[AWARD] Stella Dafermos Mid-Career Award and Robert Herman Lifetime Achievement Award,Award Session,2,2,parsed
+session,759,759,TA62,Urban Airspace Management,Invited Session,4,4,parsed
+session,760,760,TA63,"Traffic Flow, Network Dynamics, and Learning",Invited Session,5,5,parsed
+session,761,761,TA64,Location Analytics & Optimization for Public Services,Invited Session,5,5,parsed
+session,762,762,TA65,Blue and Red Models for Contested Logistics,Invited Session,5,5,parsed
+session,763,763,Tuesday Plenary,Russsell Allgor,Plenary Keynote,1,1,parsed
+session,764,764,TB01,Matching and congestion,Invited Session,5,5,parsed
+session,765,765,TB02,Behavior in a Retail Context,Invited Session,5,5,parsed
+session,766,766,TB03,In Honor of the Retirement of Prof. Vidyadhar G. Kulkarni: Stochastic Models and Their Impact on Service Operations,Invited Session,4,4,parsed
+session,767,767,TB04,Platforms and AI,Invited Session,6,6,parsed
+session,768,768,TB05,Sustainable and Resilient Supply Chains,Invited Session,4,4,parsed
+session,769,769,TB06,"Designing Innovation Systems: When Practices, Decisions, and Incentives Go Too Far",Invited Session,5,5,parsed
+session,770,770,TB07,Diverse Healthcare Solutions Driven by EHR Data,Invited Session,5,5,parsed
+session,771,771,TB08,Mathworks/Pensive,Technology Showcase,2,2,parsed
+session,772,772,TB09,Pharmaceutical Supply Chains and Care Delivery Operations,Contributed Session,6,6,parsed
+session,773,773,TB10,Generative AI & Large Language Models for Healthcare Applications,Invited Session,5,5,parsed
+session,774,774,TB11,"Data Equity, Modeling and other Elements in Designing Models to Promote Health Justice",Invited Session,5,5,parsed
+session,775,775,TB12,"AI, Multimodal Analytics, and Digital Interaction in Clinical Care",Contributed Session,7,7,parsed
+session,776,776,TB13,Empirical Research in Healthcare,Invited Session,4,4,parsed
+session,777,777,TB14,Stochastic Models of Service,Invited Session,4,4,parsed
+session,778,778,TB15,"AI, Optimization, and Manufacturing",Contributed Session,5,5,parsed
+session,779,779,TB16,"Sustainable Products, Green Markets, and Decarbonization Strategy",Contributed Session,7,7,parsed
+session,780,780,TB17,Last-Mile Delivery and Urban Fulfillment Networks,Contributed Session,5,5,parsed
+session,781,781,TB18,GPU-Accelerated Decision Optimization,TutORial session,1,1,parsed
+session,782,782,TB19,INFORMS Journal on Data Science (IJDS) Featured Session,Panel Session,4,4,parsed
+session,783,783,TB20,"Data-driven Methods for Complex Data Modeling, Monitoring and Analysis in Advanced Manufacturing Systems",Invited Session,4,4,parsed
+session,784,784,TB21,Data-driven Decision-Making in Complex Systems,Invited Session,5,5,parsed
+session,785,785,TB22,Sequential Inference and Adaptive Decision Making with E-Values,Invited Session,5,5,parsed
+session,786,786,TB23,Sequential Decisions and Spatial Optimization,Job Market Showcase,4,4,parsed
+session,787,787,TB24,"Pricing, Service, and Risk Analytics",Job Market Showcase,3,3,parsed
+session,788,788,TB25,"Revenue Management, Matching, and Assortments",Job Market Showcase,4,4,parsed
+session,789,789,TB26,"AI Optimization, Fairness, and Developer Platforms",Job Market Showcase,3,3,parsed
+session,790,790,TB27,"Scheduling, Project Teams, and AI Markets",Job Market Showcase,3,3,parsed
+session,791,791,TB28,Reliable and Robust AI Systems,Job Market Showcase,3,3,parsed
+session,792,792,TB29,Advances in Mixed-Integer and Global Optimization Under Uncertainty I,Invited Session,5,5,parsed
+session,793,793,TB30,Optimization Under Uncertainty and Data-Driven Decision-Making,Invited Session,5,5,parsed
+session,794,794,TB31,Recent Advances in Online Algorithms,Invited Session,5,5,parsed
+session,795,795,TB32,Constraint Learning: When Neural Networks Walk into Optimization Models,Invited Session,6,6,parsed
+session,796,796,TB33,Optimization For Data Science,Invited Session,5,5,parsed
+session,797,797,TB34,Recent Advances in Bilevel Optimization and Variational Inequalities,Invited Session,5,5,parsed
+session,798,798,TB35,Decision-Focused Learning: From Predictions to Decisions,Contributed Session,4,4,parsed
+session,799,799,TB36,Integer Programming for Production and Project Scheduling,Contributed Session,6,6,parsed
+session,800,800,TB37,IS for Decision Support and Organizational Learning,Contributed Session,7,7,parsed
+session,801,801,TB38,Emerging Technologies and Online Platforms,Invited Session,5,5,parsed
+session,802,802,TB39,Modern Reinforcement Learning for Post-Training,Invited Session,5,5,parsed
+session,803,803,TB40,Frontiers of Machine Learning for Autonomous and Intelligent Manufacturing Systems,Invited Session,5,5,parsed
+session,804,804,TB41,Business Intelligence through Statistical Analytics and Big Data,Invited Session,3,3,parsed
+session,805,805,TB42,Large Language Models and Generative AI Applications,Contributed Session,6,6,parsed
+session,806,806,TB43,"Sports Competition, Scheduling, and Performance Analytics",Contributed Session,7,7,parsed
+session,807,807,TB44,Data-Driven Assortment and Spatial Planning,Invited Session,4,4,parsed
+session,808,808,TB45,Advancement in Revenue Management,Invited Session,5,5,parsed
+session,809,809,TB46,OR for LLM Post-Training,Invited Session,5,5,parsed
+session,810,810,TB47,Behavioral Finance and Market Anomalies,Contributed Session,4,4,parsed
+session,811,811,TB48,"Decision-Making, AI, and Consumer Behavior in Digital Markets",Contributed Session,7,7,parsed
+session,812,812,TB49,Networks and Modern AI,Invited Session,4,4,parsed
+session,813,813,TB50,Analysis and Control of Queues,Invited Session,5,5,parsed
+session,814,814,TB51,Discrete-Event Simulation for Service and Manufacturing Systems,Contributed Session,4,4,parsed
+session,815,815,TB52,Human-AI Interaction in Service Science,Invited Session,5,5,parsed
+session,816,816,TB53,Community-focused OR,Invited Session,5,5,parsed
+session,817,817,TB54,Multi-Criteria Decision Making with Partial Preference Information,Invited Session,4,4,parsed
+session,818,818,TB55,Design and Optimization of Networked Systems,Invited Session,5,5,parsed
+session,819,819,TB56,Next-generation energy challenges and solutions,Invited Session,4,4,parsed
+session,820,820,TB57,Electricity Reliability and Resilience,Invited Session,4,4,parsed
+session,821,821,TB58,Modeling and Decision-Making in Forestry Systems,Invited Session,4,4,parsed
+session,822,822,TB60,Large language models (LLMs) and their interaction with social systems,Invited Session,4,4,parsed
+session,823,823,TB62,Aviation Operations and Air Traffic Management,Contributed Session,5,5,parsed
+session,824,824,TB63,"Mixed Autonomy, CAVs, and System Control",Invited Session,4,4,parsed
+session,825,825,TB64,Continuous Location Models,Invited Session,4,4,parsed
+session,826,826,TB65,Computational Dynamic Games,Invited Session,4,4,parsed
+session,827,827,TC01,Mechanism Design and Operations in Platforms,Invited Session,5,5,parsed
+session,828,828,TC02,Future of Work and Human-AI Collaboration,Invited Session,4,4,parsed
+session,829,829,TC03,Dynamic Decision-Making in Markets and Service Systems,Invited Session,5,5,parsed
+session,830,830,TC04,Operational Implications of Public Policy,Invited Session,5,5,parsed
+session,831,831,TC05,Networks and Sustainable Operations: Models and Applications,Invited Session,5,5,parsed
+session,832,832,TC06,Impact of Technology on Operations Problems,Invited Session,4,4,parsed
+session,833,833,TC07,Data-driven decision-making models with applications in healthcare,Invited Session,5,5,parsed
+session,834,834,TC09,Healthcare Operations and Patient Flow I,Contributed Session,4,4,parsed
+session,835,835,TC10,Analytics and Machine Learning for Healthcare Decisions,Invited Session,4,4,parsed
+session,836,836,TC11,Data-Driven Innovations in Public Health,Invited Session,5,5,parsed
+session,837,837,TC12,Machine Learning and Privacy in Healthcare AI,Contributed Session,4,4,parsed
+session,838,838,TC13,Emerging Topics in Retail Operations,Invited Session,4,4,parsed
+session,839,839,TC14,"Generative AI, Economic Decision-Making, and the Design of Markets",Invited Session,5,5,parsed
+session,840,840,TC15,Workforce Assignment and Scheduling,Contributed Session,6,6,parsed
+session,841,841,TC16,"Low-Carbon Mobility, Infrastructure, and Emissions Analytics",Contributed Session,7,7,parsed
+session,842,842,TC17,Logistics Network Design Under Global Disruptions,Contributed Session,7,7,parsed
+session,843,843,TC18,A Modern Treatment of the Primal–Dual Framework for Online Resource Allocation,TutORial session,1,1,parsed
+session,844,844,TC19,Operational Analytics and Decision-Making for Complex Systems,Invited Session,5,5,parsed
+session,845,845,TC20,Invited Session of Feature Articles - IISE Trans on Healthcare Systems Engineering,Invited Session,4,4,parsed
+session,846,846,TC21,Advances in Data-Driven Decisions,Invited Session,4,4,parsed
+session,847,847,TC22,Online and Robust Decision Making under Uncertainty: Methodologies and Applications,Invited Session,6,6,parsed
+session,848,848,TC23,2026 INFORMS Prize,Invited Session,1,1,parsed
+session,849,849,TC24,Data-Driven Decision Making and Policy Evaluation,Invited Session,5,5,parsed
+session,850,850,TC25,Text Analytics and Interpretable Machine Learning II,Contributed Session,7,7,parsed
+session,851,851,TC26,Statistical Process Control and Quality Monitoring,Contributed Session,5,5,parsed
+session,852,852,TC27,Stochastic Models and Algorithms for Operations Planning,Contributed Session,5,5,parsed
+session,853,853,TC29,Advances in Mixed-Integer and Global Optimization Under Uncertainty II,Invited Session,5,5,parsed
+session,854,854,TC30,Multi-stage Stochastic Programming,Invited Session,5,5,parsed
+session,855,855,TC31,Applications of Discrete optimization in Operations and Logistics,Invited Session,6,6,parsed
+session,856,856,TC32,ML and AI Applications in Operations,Invited Session,5,5,parsed
+session,857,857,TC33,New Frontiers in First-Order Optimization,Invited Session,4,4,parsed
+session,858,858,TC34,Nonlinear Optimization Methods and Applications,Invited Session,4,4,parsed
+session,859,859,TC35,"Robust, Federated, and Out-of-Distribution Learning",Contributed Session,6,6,parsed
+session,860,860,TC37,"Information Asymmetry, Disclosure, and Platform Strategy",Contributed Session,6,6,parsed
+session,861,861,TC38,Nascent Technology Management and Governance,Invited Session,5,5,parsed
+session,862,862,TC39,Data-Centric Inference and Decision Making in Modern AI Systems,Invited Session,5,5,parsed
+session,863,863,TC40,Advanced Machine Learning in Scientific Applications,Invited Session,4,4,parsed
+session,864,864,TC41,Statistical and Optimization Foundations for High-Stakes Decision Making,Invited Session,4,4,parsed
+session,865,865,TC42,Large Language Models and Generative AI Applications (2),Contributed Session,5,5,parsed
+session,866,866,TC43,Queueing Models and Service Operations Analytics,Contributed Session,4,4,parsed
+session,867,867,TC44,Learning and Information Design in Pricing,Invited Session,5,5,parsed
+session,868,868,TC45,Dynamic Allocation and Mechanism Design under Uncertainty,Invited Session,4,4,parsed
+session,869,869,TC46,Frontiers in Revenue Management and Data-Driven Decision Making,Invited Session,5,5,parsed
+session,870,870,TC47,Behavioral Finance and Market Anomalies (2),Contributed Session,4,4,parsed
+session,871,871,TC48,Recent Developments in Statistics and Learning,Invited Session,3,3,parsed
+session,872,872,TC49,AI-Enabled Operations Research,Invited Session,4,4,parsed
+session,873,873,TC50,"Queueing, Abandonment, and Resource Requirements",Invited Session,4,4,parsed
+session,874,874,TC51,Computational Modeling and Simulation Experiments,Contributed Session,4,4,parsed
+session,875,875,TC52,Frontiers in Service Operations Management,Invited Session,5,5,parsed
+session,876,876,TC53,Operational Innovations in Nonprofit Organizations,Invited Session,4,4,parsed
+session,877,877,TC54,Advances in theory and methodology of multiobjective optimization,Invited Session,4,4,parsed
+session,878,878,TC55,Rethinking Network Optimization: New Models and Methods,Invited Session,5,5,parsed
+session,879,879,TC56,Agentic AI and Large Language Models for Critical Infrastructure Resilience and Decision Support,Invited Session,6,6,parsed
+session,880,880,TC57,"Market Design, Forecasting and Demand-side Investment in Electricity Markets",Invited Session,5,5,parsed
+session,881,881,TC58,Optimization along the Supply Chain for Extractive Resources,Invited Session,5,5,parsed
+session,882,882,TC59,Social Media Analytics and User-Generated Content,Contributed Session,7,7,parsed
+session,883,883,TC60,When Algorithms Meet People: Behavioral and Market Consequences,Invited Session,4,4,parsed
+session,884,884,TC61,Labor Planning at Amazon: Innovation in the AI era,Invited Session,5,5,parsed
+session,885,885,TC62,"Drone Routing, Delivery, and Urban Air Mobility",Contributed Session,4,4,parsed
+session,886,886,TC63,"Sensing, Data, and Digital Twins in Transportation",Invited Session,5,5,parsed
+session,887,887,TC64,Emerging topics in logistics and network design,Invited Session,3,3,parsed
+session,888,888,TC65,Modeling and Methodology for Logistics in Contested Environments,Invited Session,5,5,parsed
+session,889,889,TD01,Recent Advances in Dynamic Allocation and Matching,Invited Session,5,5,parsed
+session,890,890,TD02,"The Human-Algorithm Frontier: Eliciting Judgment, Managing Agency, and Designing for Engagement",Invited Session,5,5,parsed
+session,891,891,TD03,"Service Operations in the AI Era: Human Roles, Transparency, and Smart Infrastructure",Invited Session,5,5,parsed
+session,892,892,TD04,"AI, Analytics, and Digital Transformation in Supply Chain and Operations",Invited Session,4,4,parsed
+session,893,893,TD05,Decision Making in Sustainable Supply Chains,Invited Session,5,5,parsed
+session,894,894,TD06,"Innovation in the Modern Economy: Platforms, AI, and Legal Protection",Invited Session,3,3,parsed
+session,895,895,TD07,Advances in Data-driven Healthcare Operations,Invited Session,5,5,parsed
+session,896,896,TD09,Data-Driven Medical Decision Making,Invited Session,4,4,parsed
+session,897,897,TD10,Operational Analytics for Data-Driven Decision Making in Healthcare Systems,Invited Session,5,5,parsed
+session,898,898,TD11,AI and Data-Driven Healthcare Operations,Invited Session,4,4,parsed
+session,899,899,TD12,Feature Selection and High-Dimensional Health Data Analytics,Contributed Session,6,6,parsed
+session,900,900,TD13,Advances in Data-Driven Decision Making,Invited Session,4,4,parsed
+session,901,901,TD14,"Supply Chain Resilience, Agility, and Strategic Network Design",Contributed Session,6,6,parsed
+session,902,902,TD15,Flexible Manufacturing Scheduling Under Uncertainty,Contributed Session,6,6,parsed
+session,903,903,TD18,Foundations of Reinforcement Learning and Control: Connections and New Perspectives,TutORial session,1,1,parsed
+session,904,904,TD19,Reinforcement Learning for Sequential Decision Making in Complex Systems,Invited Session,5,5,parsed
+session,905,905,TD20,Advanced Machine Learning for Complex Physical Systems,Invited Session,5,5,parsed
+session,906,906,TD21,"Information Design, Trust, and Incentives in Strategic Decision-Making",Invited Session,6,6,parsed
+session,907,907,TD22,Decision-Aware Learning with Large Language Models and Reinforcement Learning,Invited Session,4,4,parsed
+session,908,908,TD23,"Innovation Ecosystems, Technology Policy, and Strategic Renewal",Contributed Session,4,4,parsed
+session,909,909,TD24,Bayesian Decision Theory and Uncertainty Analysis,Contributed Session,6,6,parsed
+session,910,910,TD25,Additive Manufacturing and Process Optimization,Contributed Session,5,5,parsed
+session,911,911,TD26,Reliability Engineering and Maintenance Optimization,Contributed Session,5,5,parsed
+session,912,912,TD27,Inverse Optimization II,Invited Session,5,5,parsed
+session,913,913,TD29,Advances in Global Optimization: Structure-Exploiting Methods,Invited Session,5,5,parsed
+session,914,914,TD30,Data-driven Optimization with Context Information,Invited Session,5,5,parsed
+session,915,915,TD31,Advances in MINLP & Discrete Optimization 2,Invited Session,5,5,parsed
+session,916,916,TD32,"Advances in Dantzig-Wolfe and Arc-Flow Reformulations: Theory, Computation, and Applications",Invited Session,4,4,parsed
+session,917,917,TD33,Adaptive first-order methods for machine learning,Invited Session,5,5,parsed
+session,918,918,TD34,Network and Graph-Based Optimization: Methods and Applications,Contributed Session,4,4,parsed
+session,919,919,TD35,Demand Forecasting in Retail and Supply Chains,Contributed Session,7,7,parsed
+session,920,920,TD36,Integer Programming for Healthcare and Service Operations,Contributed Session,7,7,parsed
+session,921,921,TD37,"Computational Optimization: Algorithms, Solvers, and Applications",Contributed Session,7,7,parsed
+session,922,922,TD38,Platform governance and livestreaming ecosystem,Invited Session,4,4,parsed
+session,923,923,TD39,Learning-Enhanced Combinatorial Optimization.,Invited Session,4,4,parsed
+session,924,924,TD40,Privacy Preserving Analytics and Learning for Distributed Systems,Invited Session,4,4,parsed
+session,925,925,TD41,"Foundation Models for Learning, Optimization, and Decision Systems II",Invited Session,3,3,parsed
+session,926,926,TD42,Multimodal and Applied Generative AI,Contributed Session,4,4,parsed
+session,927,927,TD43,ORSTW,Invited Session,4,4,parsed
+session,928,928,TD44,Fairness and Equity in Operations Management,Invited Session,5,5,parsed
+session,929,929,TD45,Market and Mechanism Design with Learning and AI,Invited Session,5,5,parsed
+session,930,930,TD46,Dynamic Decision Making and Learning,Invited Session,3,3,parsed
+session,931,931,TD47,Computational Portfolio Optimization and Asset Allocation,Contributed Session,7,7,parsed
+session,932,932,TD48,Machine Learning for Policy Decisions,Invited Session,5,5,parsed
+session,933,933,TD49,Self-Exciting and Stochastic-Intensity Point Processes,Invited Session,5,5,parsed
+session,934,934,TD50,LLM-assisted Theoretical Research,Invited Session,4,4,parsed
+session,935,935,TD51,Agent-Based Simulation and Complex System Modeling,Contributed Session,4,4,parsed
+session,936,936,TD52,Experimental and Behavioral Operations,Invited Session,5,5,parsed
+session,937,937,TD53,Data-Driven Decision-Making for Societal Impact,Invited Session,5,5,parsed
+session,938,938,TD54,Anomaly Detection and Pattern Recognition Using AI,Contributed Session,7,7,parsed
+session,939,939,TD55,Combinatorial Optimization in Network Design,Invited Session,5,5,parsed
+session,940,940,TD56,"AI-driven Load Growth and the Future Power Grid: Planning, Operations, and Uncertainty",Invited Session,4,4,parsed
+session,941,941,TD57,Integrating system operation and new technologies into the long-term expansion planning of power systems,Invited Session,4,4,parsed
+session,942,942,TD58,Production cost modeling at continental US scale with operational detail,Invited Session,4,4,parsed
+session,943,943,TD59,Social Media Analytics and User-Generated Content (2),Contributed Session,4,4,parsed
+session,944,944,TD60,Data Analysis and Optimization in Communication and Social Networks,Invited Session,4,4,parsed
+session,945,945,TD61,Advanced Optimization Methods for Routing and Logistics,Invited Session,5,5,parsed
+session,946,946,TD62,"Transportation Analytics, Route Choice, and Stochastic Methods",Contributed Session,7,7,parsed
+session,947,947,TD63,"Electrification, Transportation, and Energy Systems",Invited Session,5,5,parsed
+session,948,948,TD64,Facility Location and Network Design Optimization,Contributed Session,6,6,parsed
+session,949,949,TD65,Search and patrolling models,Invited Session,4,4,parsed
+session,950,950,TE02,Humans in the Loop: Behavioral Experiments on Algorithmic Advice and Delegation,Invited Session,5,5,parsed
+session,951,951,TE03,Artificial Intelligence in Service Systems,Invited Session,5,5,parsed
+session,952,952,TE04,Emerging Challenges in Supply Chain and Sustainable Operations,Invited Session,5,5,parsed
+session,953,953,TE05,Operations Management for Sustainable Development,Invited Session,5,5,parsed
+session,954,954,TE06,GenAI and Innovations in Education Technology,Invited Session,5,5,parsed
+session,955,955,TE07,"Behavioral Biases, Operational Decisions, and Regulatory Incentives in Healthcare",Invited Session,5,5,parsed
+session,956,956,TE09,Analytics Application in Healthcare Delivery,Invited Session,4,4,parsed
+session,957,957,TE10,"Rethinking Healthcare Delivery: AI, Incentives, and Oversight",Invited Session,4,4,parsed
+session,958,958,TE11,Personalizing Healthcare Delivery,Invited Session,4,4,parsed
+session,959,959,TE12,Clinical Decision Support Tools in Hospitals,Invited Session,5,5,parsed
+session,960,960,TE14,Reverse Logistics and Circular Supply Chains,Contributed Session,6,6,parsed
+session,961,961,TE18,Parallel Computing for Two-Stage Stochastic Infrastructure Planning,TutORial session,1,1,parsed
+session,962,962,TE19,"Generative Models for Time Series: Diffusion Processes, Inference, and Applications",Invited Session,4,4,parsed
+session,963,963,TE20,Data Analytics with manifold-valued random objects,Invited Session,4,4,parsed
+session,964,964,TE21,Decision Analysis for City and Supply Chain Resilience,Invited Session,3,3,parsed
+session,965,965,TE22,Data-Driven Decision Making with Machine Learning and Optimization,Invited Session,5,5,parsed
+session,966,966,TE23,"Digital Technologies for Operations, Quality, and Supply Chain Analytics",Contributed Session,6,6,parsed
+session,967,967,TE24,Decision Frameworks for Responsible Analytics and AI,Contributed Session,5,5,parsed
+session,968,968,TE25,"Causal Inference, Experimental Design, and Bayesian Optimization",Contributed Session,7,7,parsed
+session,969,969,TE26,Bayesian Methods and Uncertainty Quantification,Contributed Session,5,5,parsed
+session,970,970,TE28,Software for Optimization Modeling and Deployment I,Invited Session,5,5,parsed
+session,971,971,TE29,Structural Insights and Algorithmic Frontiers in Integer and Combinatorial Optimization,Invited Session,5,5,parsed
+session,972,972,TE30,Learning and Sequential Decision Making under Uncertainty,Invited Session,5,5,parsed
+session,973,973,TE31,Recent Advances in Mixed-Integer Programming,Invited Session,5,5,parsed
+session,974,974,TE32,Quantum and Quantum-Inspired Algorithms for Network Optimization,Invited Session,5,5,parsed
+session,975,975,TE33,Data-driven Decision Making under Complex and Messy Data,Invited Session,4,4,parsed
+session,976,976,TE34,"First-Order, Proximal, and Interior-Point Algorithms",Contributed Session,4,4,parsed
+session,977,977,TE35,Integrated Routing and Logistics Planning,Contributed Session,5,5,parsed
+session,978,978,TE36,"Facility Location, Network Design, and Assignment Models",Contributed Session,5,5,parsed
+session,979,979,TE37,"Computational Optimization: Software, Scale, and Approximation",Contributed Session,6,6,parsed
+session,980,980,TE38,Design of Digital Platforms,Invited Session,4,4,parsed
+session,981,981,TE39,Recent Advances in Optimization and Interpretability Methods for Language Models,Invited Session,5,5,parsed
+session,982,982,TE40,Advances in Data-Driven Decision-Making in Operations Management,Invited Session,4,4,parsed
+session,983,983,TE41,Personalized Data Analytics: Methods and Applications,Invited Session,4,4,parsed
+session,984,984,TE42,"Prompt Engineering, Fine-Tuning, and AI Customization",Contributed Session,5,5,parsed
+session,985,985,TE44,Data-Driven Decision Making in Retail and Revenue Management,Invited Session,5,5,parsed
+session,986,986,TE45,"Efficient Optimization Methods for Economics, Markets, and Business",Invited Session,4,4,parsed
+session,987,987,TE46,Decision-Focused Learning,Invited Session,4,4,parsed
+session,988,988,TE47,"FinTech, Market Design, and Investor Behavior",Contributed Session,5,5,parsed
+session,989,989,TE48,Applied Probability and Resource Allocation,Invited Session,4,4,parsed
+session,990,990,TE49,Human-AI Collaboration,Invited Session,4,4,parsed
+session,991,991,TE50,"Modern Methods for Taming Stochastic Systems at Scale: The Tale of Scheduling, Matching, and Restless Bandits",Invited Session,5,5,parsed
+session,992,992,TE51,"E-Commerce Platforms, Marketplace Design, and Personalization",Contributed Session,6,6,parsed
+session,993,993,TE52,Analytics and Operations in Hiring and Recruitment,Invited Session,4,4,parsed
+session,994,994,TE53,Resilient Infrastructure and Communities,Invited Session,6,6,parsed
+session,995,995,TE55,Process-Aware Network Analytics: Methods and Applications,Invited Session,5,5,parsed
+session,996,996,TE56,Advances in control of grid for resilience,Invited Session,5,5,parsed
+session,997,997,TE57,"Demand-side Growth in Power Systems: Effects on Carbon Emissions, System Costs, and Markets",Invited Session,5,5,parsed
+session,998,998,TE58,"Energy Resources, National Modeling, and Policy",Contributed Session,4,4,parsed
+session,999,999,TE59,"Digital Content, User Behavior, and Online Engagement",Contributed Session,3,3,parsed
+session,1000,1000,TE60,"AI-Enhanced Open Educational Resources and Social Media Analytics: Innovations in Teaching, Engagement, and Access",Invited Session,5,5,parsed
+session,1001,1001,TE61,Last-Mile and Curbside Operations,Invited Session,4,4,parsed
+session,1002,1002,TE62,"Smart Mobility, Public Transit, and Transportation Infrastructure Analytics",Contributed Session,7,7,parsed
+session,1003,1003,TE63,UAV Routing under Uncertainty,Invited Session,3,3,parsed
+session,1004,1004,TE64,Location-Allocation Models for Public Services,Contributed Session,6,6,parsed
+session,1005,1005,TE65,Optimizing Underwater Search Operations,Invited Session,5,5,parsed
+session,1006,1006,Tuesday Keynote,2026 INFORMS UPS George D. Smith Prize Reprise Presentation,Plenary Keynote,1,1,parsed
+session,1007,1007,Tuesday Keynote,IFORS Distinguished Lecture,Plenary Keynote,1,1,parsed
+session,1008,1008,Tuesday Keynote,Tueng Shen,Plenary Keynote,1,1,parsed
+session,1009,1009,WA04,Freight Logistics Planning and Transportation Coordination,Contributed Session,4,4,parsed
+session,1010,1010,WA05,Decision-Making and Behavioral Analysis in Health Care and Social Systems,Invited Session,5,5,parsed
+session,1011,1011,WA06,Energy and Applied Probability,Invited Session,4,4,parsed
+session,1012,1012,WA07,AI-Enabled Precision Health,Invited Session,3,3,parsed
+session,1013,1013,WA08,Retrieval-Augmented and Agentic LLM Applications,Contributed Session,6,6,parsed
+session,1014,1014,WA09,AI in Healthcare,Invited Session,4,4,parsed
+session,1015,1015,WA10,Analytical Advances in Healthcare Operations,Invited Session,4,4,parsed
+session,1016,1016,WA11,Healthcare Analytics or AI,Invited Session,4,4,parsed
+session,1017,1017,WA12,Health Analytics and Epidemiological Modeling,Contributed Session,6,6,parsed
+session,1018,1018,WA13,Socially Responsible Supply Chains,Invited Session,4,4,parsed
+session,1019,1019,WA14,"Supply Chain Disruptions, Sustainability, and Capital Market Responses",Invited Session,4,4,parsed
+session,1020,1020,WA15,Inventory and Manufacturing Analytics,Contributed Session,5,5,parsed
+session,1021,1021,WA16,Green Innovation and Circular Business Models,Contributed Session,6,6,parsed
+session,1022,1022,WA17,Routing and Delivery for Local and Rural Supply Networks,Contributed Session,4,4,parsed
+session,1023,1023,WA18,Healthcare Forecasting and Optimization,Contributed Session,5,5,parsed
+session,1024,1024,WA19,"Statistical Learning, AI, and Optimization for Decision-Making in Aging Systems",Invited Session,4,4,parsed
+session,1025,1025,WA20,Sample-Efficient Learning and Analytics for Smart Manufacturing Systems,Invited Session,5,5,parsed
+session,1026,1026,WA21,From Practical Business Challenges to Better Decisions: Applications in Decision Science,Invited Session,5,5,parsed
+session,1027,1027,WA22,Decision-Making Under AI-Embedded Risk,Invited Session,5,5,parsed
+session,1028,1028,WA23,"Governance, Information Sharing, and Market Design in Digital Platforms",Contributed Session,5,5,parsed
+session,1029,1029,WA24,Risk Assessment and Decision-Making Under Uncertainty,Contributed Session,6,6,parsed
+session,1030,1030,WA25,Robustness and Uncertainty in Modern AI: From Optimization to Generative Models,Invited Session,4,4,parsed
+session,1031,1031,WA26,"AI Adoption, Workforce Transformation, and Organizational Capabilities",Contributed Session,5,5,parsed
+session,1032,1032,WA27,Session in honor of Prof. Kulkarni's retirement: Research Talk on Applied Probability and Stochastic Models,Invited Session,4,4,parsed
+session,1033,1033,WA28,Interplay Between Bilevel Optimization and Uncertainty,Invited Session,5,5,parsed
+session,1034,1034,WA29,Machine Learning and Global Optimization,Invited Session,5,5,parsed
+session,1035,1035,WA30,"Contemporary Topics in Optimization Under Uncertainty: Causal Inference, Agentic Evaluation, and Reinforcement Learning in High Frequency",Invited Session,5,5,parsed
+session,1036,1036,WA31,Advances in MINLP & Discrete Optimization I,Invited Session,5,5,parsed
+session,1037,1037,WA32,Decision-Focused Learning and Contextual Optimization,Invited Session,5,5,parsed
+session,1038,1038,WA33,Modern optimization tools for machine learning and data science,Invited Session,5,5,parsed
+session,1039,1039,WA34,Physics-Informed and Operator Learning for Optimization,Contributed Session,5,5,parsed
+session,1040,1040,WA35,"Optimization for Robotics, Drones, and Automated Operations",Contributed Session,4,4,parsed
+session,1041,1041,WA36,Forecasting and Estimation Methods Across Domains,Contributed Session,7,7,parsed
+session,1042,1042,WA37,"Networks and Spatial Models: Structure, Learning, and Design",Invited Session,5,5,parsed
+session,1043,1043,WA38,"AI and Responsible Information Systems: Fairness, Health, and Truth",Invited Session,4,4,parsed
+session,1044,1044,WA39,Data-Driven Modeling and Scientific Discovery in Complex Systems,Invited Session,3,3,parsed
+session,1045,1045,WA40,High-dimensional and Multimodal Data Analytics for Data-Intensive Interconnected Systems,Invited Session,4,4,parsed
+session,1046,1046,WA41,Topics in online and onchain marketplaces,Invited Session,4,4,parsed
+session,1047,1047,WA42,Smarter Decisions for Education Delivery,Invited Session,4,4,parsed
+session,1048,1048,WA43,AI and Data Analytics in Operations,Invited Session,4,4,parsed
+session,1049,1049,WA52,Data-Driven Operations,Invited Session,4,4,parsed
+session,1050,1050,WA53,"Optimization for Risk, Resilience, and Public Safety",Invited Session,5,5,parsed
+session,1051,1051,WA54,"Learning, Evaluation, and Decision-Making with AI",Invited Session,5,5,parsed
+session,1052,1052,WA55,Calibration and Information in AI-Assisted Decision-Making,Invited Session,4,4,parsed
+session,1053,1053,WA56,"Energy Systems Optimization Under Uncertainty in the Age of AI, Electrification, and Market Risks",Invited Session,3,3,parsed
+session,1054,1054,WA57,Models for Resilient Low-Carbon Power Systems,Invited Session,4,4,parsed
+session,1055,1055,WA58,Electricity Markets and EV Charging Economics,Contributed Session,5,5,parsed
+session,1056,1056,WA59,Recent Progress in Optimization Software-III,Invited Session,5,5,parsed
+session,1057,1057,WA60,"Traffic Operations, Safety Prediction, and Intelligent Control",Contributed Session,5,5,parsed
+session,1058,1058,WA61,"Inventory Management in Logistics Systems: Policies, Learning, and Asymptotic Insights",Invited Session,5,5,parsed
+session,1059,1059,WA62,Transportation Infrastructure Planning and Network Design,Contributed Session,5,5,parsed
+session,1060,1060,WA63,Autonomous and Shared Mobility with Human Interaction,Contributed Session,3,3,parsed
+session,1061,1061,WA64,AI Advances for Revenue Management and Inventory Control,Invited Session,5,5,parsed
+session,1062,1062,WA65,"Platform Ecosystems, Competition, and AI-Enabled Services",Contributed Session,5,5,parsed
+session,1063,1063,WB04,Last-Mile Delivery Analytics and Fleet Electrification,Contributed Session,4,4,parsed
+session,1064,1064,WB05,Advanced Analytics for Smart Health: Navigating Multi-modal and High-Dimensional Data,Invited Session,4,4,parsed
+session,1065,1065,WB06,"Product and process innovation food, pharmaceutical, and healthcare",Invited Session,4,4,parsed
+session,1066,1066,WB07,Uncertainty-Aware Analytics for Quality Healthcare Delivery,Invited Session,4,4,parsed
+session,1067,1067,WB08,"Statistical Learning, Clustering, and Feature Engineering",Contributed Session,7,7,parsed
+session,1068,1068,WB09,Predictive Analytics and Optimization in Healthcare Operations Management,Invited Session,5,5,parsed
+session,1069,1069,WB10,Algorithms and Incentives: Redesigning Healthcare Operations,Invited Session,4,4,parsed
+session,1070,1070,WB11,Operations Research for Hospital Logistics,Invited Session,3,3,parsed
+session,1071,1071,WB12,Epidemic Modeling and Public Health Response,Contributed Session,4,4,parsed
+session,1072,1072,WB13,Decision-Making and Optimization under Partial Information and Strategic Interaction,Invited Session,4,4,parsed
+session,1073,1073,WB14,AI and Digital Technologies in Operations and Markets,Invited Session,5,5,parsed
+session,1074,1074,WB15,Project Scheduling Under Resource Constraints,Contributed Session,5,5,parsed
+session,1075,1075,WB16,"Sustainable Supply Chain Design, Resilience, and Environmental Risk",Contributed Session,3,3,parsed
+session,1076,1076,WB17,Perishable Goods and Food Supply Chain Logistics,Contributed Session,4,4,parsed
+session,1077,1077,WB18,Design of Experiments and Response Surface Methodology,Contributed Session,4,4,parsed
+session,1078,1078,WB19,"Statistical learning, decision making and risk management in finance",Invited Session,5,5,parsed
+session,1079,1079,WB20,Continual Learning and Monitoring for Sequential Data,Invited Session,6,6,parsed
+session,1080,1080,WB21,"Incentives, Information, and Decision-Making in OM",Invited Session,5,5,parsed
+session,1081,1081,WB22,From Data to Decisions: Model-Driven Decision Making,Invited Session,4,4,parsed
+session,1082,1082,WB23,"Trust, Transparency, and User Behavior in AI-Enabled Markets",Contributed Session,7,7,parsed
+session,1083,1083,WB24,"Decision Analysis, Networks, and Interdisciplinary OR",Contributed Session,3,3,parsed
+session,1084,1084,WB25,Machine Learning and AI in Financial Markets,Contributed Session,6,6,parsed
+session,1085,1085,WB26,Spatial Queueing System,Invited Session,4,4,parsed
+session,1086,1086,WB27,Experimentation,Invited Session,5,5,parsed
+session,1087,1087,WB28,Software for Optimization Modeling and Deployment II,Invited Session,5,5,parsed
+session,1088,1088,WB29,Recent Advances in Optimization for Discrete Decisions and Games,Invited Session,4,4,parsed
+session,1089,1089,WB30,Optimization Perspectives on LLM Training and Optimizers,Invited Session,5,5,parsed
+session,1090,1090,WB31,Relaxation Techniques in Integer Programming and Combinatorial Optimization,Invited Session,5,5,parsed
+session,1091,1091,WB32,"Crowdsourcing, Gig Economy, and Labor Markets",Contributed Session,5,5,parsed
+session,1092,1092,WB33,"Discrete Optimization for Machine Learning: LLMs, GPU-acceleration, and beyond",Invited Session,5,5,parsed
+session,1093,1093,WB34,First-Order Methods and Complexity of Non-Linear Optimization,Contributed Session,5,5,parsed
+session,1094,1094,WB35,Interpretable and Robust Statistical Learning,Contributed Session,5,5,parsed
+session,1095,1095,WB36,"Discrete Optimization: Packing, Networks, and Sequential Planning",Contributed Session,7,7,parsed
+session,1096,1096,WB37,Predictive Analytics and Machine Learning for Forecasting,Contributed Session,6,6,parsed
+session,1097,1097,WB38,AI in Healthcare,Invited Session,4,4,parsed
+session,1098,1098,WB41,Designing Allocation Mechanisms Under Informational Frictions,Invited Session,5,5,parsed
+session,1099,1099,WB42,Behavioral Operations for Societal Impact,Invited Session,4,4,parsed
+session,1100,1100,WB43,Stochastic Modeling for Energy and Sustainability,Invited Session,4,4,parsed
+session,1101,1101,WB52,Decision-Making in Complex Systems: AI and Operations,Invited Session,3,3,parsed
+session,1102,1102,WB53,"Urban Planning, Public Services, and Infrastructure Management",Contributed Session,3,3,parsed
+session,1103,1103,WB54,Pricing and Allocation in Online Platforms,Invited Session,4,4,parsed
+session,1104,1104,WB55,"Information, Incentives, and Resource Allocation",Invited Session,3,3,parsed
+session,1105,1105,WB56,"Energy Markets, Storage, and System Transition Planning",Contributed Session,5,5,parsed
+session,1106,1106,WB57,Power Grid Optimization and Energy Storage Management,Contributed Session,5,5,parsed
+session,1107,1107,WB58,Long-Term Grid Expansion and Resource Adequacy Planning,Contributed Session,5,5,parsed
+session,1108,1108,WB59,"Conic, Nonconvex, and Derivative-Free Optimization",Contributed Session,6,6,parsed
+session,1109,1109,WB60,Energy Technology Supply Risks in the Age of AI,Invited Session,3,3,parsed
+session,1110,1110,WB61,Learning and Sequential Decision-Making in Transportation and Logistics,Invited Session,5,5,parsed
+session,1111,1111,WB62,"Data-Driven Urban Mobility Policy, Accessibility, and Service Design",Contributed Session,3,3,parsed
+session,1112,1112,WB63,Connected and Automated Vehicle Control and Platooning,Contributed Session,7,7,parsed
+session,1113,1113,WB64,Algorithmic collusion,Invited Session,4,4,parsed
+session,1114,1114,Wednesday Plenary,Andrea Lodi Plenary,Plenary Keynote,1,1,parsed

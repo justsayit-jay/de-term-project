@@ -1,0 +1,2953 @@
+{
+  "https://api.crossref.org/works?query.title=Matching+with+Deteriorating+Quality%3A+The+Value+of+Simultaneous+Offers&query.author=Angela+Kohlenberg&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:12.909456+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/mnsc.2023.01513",
+        "title": "The Cost of Impatience in Dynamic Matching: Scaling Laws and Operating Regimes",
+        "authors": [
+          {
+            "name": "Angela Kohlenberg",
+            "orgs": [
+              "Kellogg School of Management, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0009-0006-0966-6492"
+          },
+          {
+            "name": "Itai Gurvich",
+            "orgs": [
+              "Kellogg School of Management, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9746-7755"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Angela+Kohlenberg&query.affiliation=University+of+Michigan&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:10.342955+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/mnsc.2023.01513",
+        "title": "The Cost of Impatience in Dynamic Matching: Scaling Laws and Operating Regimes",
+        "authors": [
+          {
+            "name": "Angela Kohlenberg",
+            "orgs": [
+              "Kellogg School of Management, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0009-0006-0966-6492"
+          },
+          {
+            "name": "Itai Gurvich",
+            "orgs": [
+              "Kellogg School of Management, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9746-7755"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Angela+Kohlenberg&query.bibliographic=Xin+Jennifer+Chen+Matching+with+Deteriorating+Quality%3A+The+Value+of+Simultaneous+Offers&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:10.974265+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/mnsc.2023.01513",
+        "title": "The Cost of Impatience in Dynamic Matching: Scaling Laws and Operating Regimes",
+        "authors": [
+          {
+            "name": "Angela Kohlenberg",
+            "orgs": [
+              "Kellogg School of Management, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0009-0006-0966-6492"
+          },
+          {
+            "name": "Itai Gurvich",
+            "orgs": [
+              "Kellogg School of Management, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9746-7755"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Xin+Jennifer+Chen&query.affiliation=Stanford+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:11.723396+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Xin+Jennifer+Chen&query.bibliographic=Angela+Kohlenberg+Matching+with+Deteriorating+Quality%3A+The+Value+of+Simultaneous+Offers&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:12.408601+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Itai+Ashlagi&query.affiliation=Stanford+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:13.066209+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3580507.3597727",
+        "title": "Interviewing Matching in Random Markets",
+        "authors": [
+          {
+            "name": "Maxwell Allman",
+            "orgs": [
+              "Management Science and Engineering, Stanford University, Stanford, CA, United States of America"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5772-1867"
+          },
+          {
+            "name": "Itai Ashlagi",
+            "orgs": [
+              "Management Science and Engineering, Stanford University, Stanford, CA, United States of America"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2124-738X"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mnsc.2020.3954",
+        "title": "Kidney Exchange: An Operations Perspective",
+        "authors": [
+          {
+            "name": "Itai Ashlagi",
+            "orgs": [
+              "Stanford University, Stanford, California 94305"
+            ],
+            "orcid": "https://orcid.org/0000-0003-1890-3673"
+          },
+          {
+            "name": "Alvin E. Roth",
+            "orgs": [
+              "Stanford University, Stanford, California 94305"
+            ],
+            "orcid": "https://orcid.org/0000-0002-8834-6481"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mnsc.2021.01215",
+        "title": "Dynamic Matching: Characterizing and Achieving Constant Regret",
+        "authors": [
+          {
+            "name": "Süleyman Kerimov",
+            "orgs": [
+              "Jones Graduate School of Business, Rice University, Houston, Texas 77005;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3127-7523"
+          },
+          {
+            "name": "Itai Ashlagi",
+            "orgs": [
+              "Department of Management Science and Engineering, Stanford University, Stanford, California 94305;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2124-738X"
+          },
+          {
+            "name": "Itai Gurvich",
+            "orgs": [
+              "Kellogg School of Management, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9746-7755"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/opre.2021.0596",
+        "title": "On the Optimality of Greedy Policies in Dynamic Matching",
+        "authors": [
+          {
+            "name": "Süleyman Kerimov",
+            "orgs": [
+              "Jones Graduate School of Business, Rice University, Houston, Texas 77005"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3127-7523"
+          },
+          {
+            "name": "Itai Ashlagi",
+            "orgs": [
+              "Department of Management Science and Engineering, Stanford University, Stanford, California 94305"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2124-738X"
+          },
+          {
+            "name": "Itai Gurvich",
+            "orgs": [
+              "Kellogg School of Management, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9746-7755"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Itai+Ashlagi&query.bibliographic=Angela+Kohlenberg+Matching+with+Deteriorating+Quality%3A+The+Value+of+Simultaneous+Offers&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:13.576603+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3580507.3597727",
+        "title": "Interviewing Matching in Random Markets",
+        "authors": [
+          {
+            "name": "Maxwell Allman",
+            "orgs": [
+              "Management Science and Engineering, Stanford University, Stanford, CA, United States of America"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5772-1867"
+          },
+          {
+            "name": "Itai Ashlagi",
+            "orgs": [
+              "Management Science and Engineering, Stanford University, Stanford, CA, United States of America"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2124-738X"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mnsc.2021.01215",
+        "title": "Dynamic Matching: Characterizing and Achieving Constant Regret",
+        "authors": [
+          {
+            "name": "Süleyman Kerimov",
+            "orgs": [
+              "Jones Graduate School of Business, Rice University, Houston, Texas 77005;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3127-7523"
+          },
+          {
+            "name": "Itai Ashlagi",
+            "orgs": [
+              "Department of Management Science and Engineering, Stanford University, Stanford, California 94305;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2124-738X"
+          },
+          {
+            "name": "Itai Gurvich",
+            "orgs": [
+              "Kellogg School of Management, Northwestern University, Evanston, Illinois 60208"
+            ],
+            "orcid": "https://orcid.org/0000-0001-9746-7755"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Competition+in+Pricing+Algorithms%3A+Stability%2C+Exploration%2C+and+Supracompetitive+Outcomes&query.author=%C3%96mer+Saritac&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:13.767924+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3580507.3597788",
+        "title": "Centralized Versus Decentralized Pricing Controls for Dynamic Matching Platforms",
+        "authors": [
+          {
+            "name": "Ali Aouad",
+            "orgs": [
+              "London Business School, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9812-6140"
+          },
+          {
+            "name": "Omer Saritac",
+            "orgs": [
+              "London Business School, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0009-0005-7487-635X"
+          },
+          {
+            "name": "Chiwei Yan",
+            "orgs": [
+              "University of Washington, Seattle, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0001-5770-2079"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=%C3%96mer+Saritac&query.affiliation=Singapore+Management+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:16.820010+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3580507.3597788",
+        "title": "Centralized Versus Decentralized Pricing Controls for Dynamic Matching Platforms",
+        "authors": [
+          {
+            "name": "Ali Aouad",
+            "orgs": [
+              "London Business School, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9812-6140"
+          },
+          {
+            "name": "Omer Saritac",
+            "orgs": [
+              "London Business School, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0009-0005-7487-635X"
+          },
+          {
+            "name": "Chiwei Yan",
+            "orgs": [
+              "University of Washington, Seattle, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0001-5770-2079"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=%C3%96mer+Saritac&query.bibliographic=Meichun+Lin+Competition+in+Pricing+Algorithms%3A+Stability%2C+Exploration%2C+and+Supracompetitive+Outcomes&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:14.450239+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3580507.3597788",
+        "title": "Centralized Versus Decentralized Pricing Controls for Dynamic Matching Platforms",
+        "authors": [
+          {
+            "name": "Ali Aouad",
+            "orgs": [
+              "London Business School, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9812-6140"
+          },
+          {
+            "name": "Omer Saritac",
+            "orgs": [
+              "London Business School, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0009-0005-7487-635X"
+          },
+          {
+            "name": "Chiwei Yan",
+            "orgs": [
+              "University of Washington, Seattle, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0001-5770-2079"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Meichun+Lin&query.affiliation=Singapore+Management+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:15.208775+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/opre.2025.1786",
+        "title": "Two-Sided Pricing and Learning with Buyer Choice: A Generalized SGD Method",
+        "authors": [
+          {
+            "name": "Meichun Lin",
+            "orgs": [
+              "Lee Kong Chian School of Business, Singapore Management University, Singapore 178899"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2027-0166"
+          },
+          {
+            "name": "Woonghee Tim Huh",
+            "orgs": [
+              "Sauder School of Business, The University of British Columbia, Vancouver, British Columbia V6T 1Z4, Canada"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7429-8477"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mnsc.2023.00309",
+        "title": "Uncertain Search with Knowledge Transfer",
+        "authors": [
+          {
+            "name": "Woonghee Tim Huh",
+            "orgs": [
+              "Sauder School of Business, University of British Columbia, Vancouver, British Columbia V6T 1Z4, Canada"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7429-8477"
+          },
+          {
+            "name": "Michael Jong Kim",
+            "orgs": [
+              "Sauder School of Business, University of British Columbia, Vancouver, British Columbia V6T 1Z4, Canada"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1858-4142"
+          },
+          {
+            "name": "Meichun Lin",
+            "orgs": [
+              "Lee Kong Chian School of Business, Singapore Management University, Singapore 178899, Singapore"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2027-0166"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/emr.2023.3345262",
+        "title": "Challenges of Value Cocreation in the Digital Era: A Study of Supply Chain Partners",
+        "authors": [
+          {
+            "name": "Meichun Lin",
+            "orgs": [
+              "Department of Finance and International Business, Fu Jen Catholic University, New Taipei City, Taiwan"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5827-5758"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/emr.2019.2953027",
+        "title": "Application of Big Data in a Multicategory Product-Service System for Global Logistics Support",
+        "authors": [
+          {
+            "name": "Chinho Lin",
+            "orgs": [
+              "National Cheng Kung University"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Meichun Lin",
+            "orgs": [
+              "National Cheng Kung University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5827-5758"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Meichun+Lin&query.bibliographic=%C3%96mer+Saritac+Competition+in+Pricing+Algorithms%3A+Stability%2C+Exploration%2C+and+Supracompetitive+Outcomes&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:15.893436+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/opre.2025.1786",
+        "title": "Two-Sided Pricing and Learning with Buyer Choice: A Generalized SGD Method",
+        "authors": [
+          {
+            "name": "Meichun Lin",
+            "orgs": [
+              "Lee Kong Chian School of Business, Singapore Management University, Singapore 178899"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2027-0166"
+          },
+          {
+            "name": "Woonghee Tim Huh",
+            "orgs": [
+              "Sauder School of Business, The University of British Columbia, Vancouver, British Columbia V6T 1Z4, Canada"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7429-8477"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.orl.2021.05.013",
+        "title": "Multi-period lot-sizing with supplier selection: Structural results, complexity and algorithms",
+        "authors": [
+          {
+            "name": "Meichun Lin",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-2027-0166"
+          },
+          {
+            "name": "Woonghee Tim Huh",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Guohua Wan",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-9298-1023"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Beyond+One+Shot%3A+Contracting+for+Sequential+Trials&query.author=Jiahua+Wu&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:19.225375+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2139/ssrn.6899760",
+        "title": "Beyond One Shot: Contracting for Sequential Trials",
+        "authors": [
+          {
+            "name": "Yanwei Sun",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-3682-1137"
+          },
+          {
+            "name": "Jiahua Wu",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Jibang Wu",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Jiahua+Wu&query.affiliation=Imperial+College+London&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:26.196219+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3670865.3673447",
+        "title": "Information Design and Pricing of Supply Competition in Lead-Selling Platforms",
+        "authors": [
+          {
+            "name": "Yanwei Sun",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3682-1137"
+          },
+          {
+            "name": "Niloofar Zamani Foroushani",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0009-0006-3077-1895"
+          },
+          {
+            "name": "Zhe Liu",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7335-3024"
+          },
+          {
+            "name": "Jiahua Wu",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2254-1858"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/msom.2023.1194",
+        "title": "Intertemporal Price Discrimination via Randomized Promotions",
+        "authors": [
+          {
+            "name": "Hongqiao Chen",
+            "orgs": [
+              "School of Management & Engineering, Nanjing University, Nanjing, Jiangsu 210093, China;"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6776-6954"
+          },
+          {
+            "name": "Ming Hu",
+            "orgs": [
+              "Rotman School of Management, University of Toronto, Toronto, Ontario M5S 3E6, Canada;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0900-7631"
+          },
+          {
+            "name": "Jiahua Wu",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London SW7 2AZ,  United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2254-1858"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/mnsc.2021.4142",
+        "title": "Sales Effort Management Under All-or-Nothing Constraint",
+        "authors": [
+          {
+            "name": "Longyuan Du",
+            "orgs": [
+              "School of Management, University of San Francisco, San Francisco, California 94117;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-1628-7539"
+          },
+          {
+            "name": "Ming Hu",
+            "orgs": [
+              "Rotman School of Management, University of Toronto, Toronto, Ontario M5S 3E6, Canada;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0900-7631"
+          },
+          {
+            "name": "Jiahua Wu",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London SW7 2AZ, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2254-1858"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Jiahua+Wu&query.bibliographic=Yanwei+Sun+Beyond+One+Shot%3A+Contracting+for+Sequential+Trials&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:19.962141+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2139/ssrn.6899760",
+        "title": "Beyond One Shot: Contracting for Sequential Trials",
+        "authors": [
+          {
+            "name": "Yanwei Sun",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-3682-1137"
+          },
+          {
+            "name": "Jiahua Wu",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Jibang Wu",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Yanwei+Sun&query.affiliation=Imperial+College+London&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:52:04.868490+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3670865.3673447",
+        "title": "Information Design and Pricing of Supply Competition in Lead-Selling Platforms",
+        "authors": [
+          {
+            "name": "Yanwei Sun",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3682-1137"
+          },
+          {
+            "name": "Niloofar Zamani Foroushani",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0009-0006-3077-1895"
+          },
+          {
+            "name": "Zhe Liu",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7335-3024"
+          },
+          {
+            "name": "Jiahua Wu",
+            "orgs": [
+              "Imperial College Business School, Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2254-1858"
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3670865.3673518",
+        "title": "Restricting Entries to All-Pay Contests",
+        "authors": [
+          {
+            "name": "Fupeng Sun",
+            "orgs": [
+              "Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4574-1817"
+          },
+          {
+            "name": "Yanwei Sun",
+            "orgs": [
+              "Imperial College London, London, United Kingdom"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3682-1137"
+          },
+          {
+            "name": "Chiwei Yan",
+            "orgs": [
+              "University of California, Berkeley, BERKELEY, CALIFORNIA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0001-5770-2079"
+          },
+          {
+            "name": "Li Jin",
+            "orgs": [
+              "Shanghai Jiao Tong University, Shanghai, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5282-2327"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Yanwei+Sun&query.bibliographic=Jiahua+Wu+Beyond+One+Shot%3A+Contracting+for+Sequential+Trials&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:29.503644+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2139/ssrn.6899760",
+        "title": "Beyond One Shot: Contracting for Sequential Trials",
+        "authors": [
+          {
+            "name": "Yanwei Sun",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-3682-1137"
+          },
+          {
+            "name": "Jiahua Wu",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Jibang Wu",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Jibang+Wu&query.affiliation=New+York+University+Shanghai&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:32.858702+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Jibang+Wu&query.bibliographic=Jiahua+Wu+Beyond+One+Shot%3A+Contracting+for+Sequential+Trials&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:36.198867+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2139/ssrn.6899760",
+        "title": "Beyond One Shot: Contracting for Sequential Trials",
+        "authors": [
+          {
+            "name": "Yanwei Sun",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-3682-1137"
+          },
+          {
+            "name": "Jiahua Wu",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Jibang Wu",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Sponsored+Auctions+to+Steer+Conversations&query.author=Giacomo+Mantegazza&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:36.977599+00:00",
+    "returned": 8,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Giacomo+Mantegazza&query.affiliation=University+of+Southern+California&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:39.694955+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/opre.2022.2402",
+        "title": "Strategic Release of Information in Platforms: Entry, Competition, and Welfare",
+        "authors": [
+          {
+            "name": "Kostas Bimpikis",
+            "orgs": [
+              "Graduate School of Business, Stanford University, Stanford, California 94305"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5289-0397"
+          },
+          {
+            "name": "Giacomo Mantegazza",
+            "orgs": [
+              "Graduate School of Business, Stanford University, Stanford, California 94305"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2525-4376"
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3670865.3673494",
+        "title": "Market Fragmentation and Inefficiencies in Maritime Shipping",
+        "authors": [
+          {
+            "name": "Kostas Bimpikis",
+            "orgs": [
+              "Stanford University, Stanford, California, United States of America"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5289-0397"
+          },
+          {
+            "name": "Giacomo Mantegazza",
+            "orgs": [
+              "Stanford University, Stanford, California, United States of America"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2525-4376"
+          },
+          {
+            "name": "Salomón Wollenstein-Betech",
+            "orgs": [
+              "Stanford University, Stanford, California, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0149-4041"
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3580507.3597726",
+        "title": "Adaptive Algorithms and Collusion via Coupling",
+        "authors": [
+          {
+            "name": "Martino Banchio",
+            "orgs": [
+              "Stanford University, Stanford, CA, United States of America"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0862-0880"
+          },
+          {
+            "name": "Giacomo Mantegazza",
+            "orgs": [
+              "Stanford University, Stanford, CA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2525-4376"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Giacomo+Mantegazza&query.bibliographic=Yeganeh+Alimohammadi+Sponsored+Auctions+to+Steer+Conversations&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:44.849069+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Yeganeh+Alimohammadi&query.affiliation=University+of+Southern+California&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:43.145757+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1287/opre.2023.0524",
+        "title": "Epidemic Forecasting on Networks: Bridging Local Samples with Global Outcomes",
+        "authors": [
+          {
+            "name": "Yeganeh Alimohammadi",
+            "orgs": [
+              "Marshall School of Business, University of Southern California, Los Angeles, California 90089"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2760-2207"
+          },
+          {
+            "name": "Christian Borgs",
+            "orgs": [
+              "Department of Electrical Engineering and Computer Sciences, University of California Berkeley, Berkeley, California 94720"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Remco van der Hofstad",
+            "orgs": [
+              "Department of Mathematics and Computer Science, Eindhoven University of Technology, 5612 AZ Eindhoven, Netherlands"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Amin Saberi",
+            "orgs": [
+              "Department of Management Science and Engineering, Stanford University, Stanford, California 94305"
+            ],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3580507.3597725",
+        "title": "Incentive Compatibility in the Auto-bidding World",
+        "authors": [
+          {
+            "name": "Yeganeh Alimohammadi",
+            "orgs": [
+              "Stanford University, Stanford, CA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2760-2207"
+          },
+          {
+            "name": "Aranyak Mehta",
+            "orgs": [
+              "Google Research, Mountain view, CA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6132-4901"
+          },
+          {
+            "name": "Andres Perlroth",
+            "orgs": [
+              "Google Research, Mountain view, CA, United States"
+            ],
+            "orcid": "https://orcid.org/0000-0002-1892-9825"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Yeganeh+Alimohammadi&query.bibliographic=Giacomo+Mantegazza+Sponsored+Auctions+to+Steer+Conversations&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:43.825256+00:00",
+    "returned": 0,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.title=Climate+Risk+Exposure+and+Supply+Chain+Restructuring%3A+A+Large+Language+Model+Approach&query.author=Jiong+Sun&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:45.970141+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2139/ssrn.6507162",
+        "title": "&lt;p&gt;Measuring Corporate Risk Using Large Language Model Embeddings:&lt;/p&gt;\n&lt;p&gt;Evidence on Corporate Climate Risk and Supply Chain Restructuring&lt;/p&gt;",
+        "authors": [
+          {
+            "name": "Leyao Tan",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-4763-1967"
+          },
+          {
+            "name": "Cyndia Wang",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-5795-8680"
+          },
+          {
+            "name": "Jiong Sun",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Yi Qian",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Jiong+Sun&query.affiliation=Purdue+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:52.727316+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1111/poms.13335",
+        "title": "Policy Uncertainty and Customer Concentration",
+        "authors": [
+          {
+            "name": "Woon Sau Leung",
+            "orgs": [
+              "University of Edinburgh Business School,  29 Buccleuch Pl,  Edinburgh,  EH8 9JS,  UK"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0389-2126"
+          },
+          {
+            "name": "Jiong Sun",
+            "orgs": [
+              "Division of Consumer Science,  Purdue University,  812 West State Street,  West Lafayette,  IN,  47907,  USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9835-9075"
+          }
+        ]
+      },
+      {
+        "doi": "10.1177/10591478261470666",
+        "title": "Beyond profits: Does mimicry lead to greater social good?",
+        "authors": [
+          {
+            "name": "Guowei Liu",
+            "orgs": [
+              "Hainan University"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Jiong Sun",
+            "orgs": [
+              "College of Health and Human Sciences, Purdue University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9835-9075"
+          },
+          {
+            "name": "Jianxiong Zhang",
+            "orgs": [
+              "Tianjin University",
+              "Laboratory of Computation and Analytics of Complex Management Systems, Tianjin University, Tianjin, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-3814-7257"
+          }
+        ]
+      },
+      {
+        "doi": "10.1111/poms.13933",
+        "title": "Partial vertical ownership in the presence of downstream competition",
+        "authors": [
+          {
+            "name": "Fang Fang",
+            "orgs": [
+              "Department of Management, College of Business and Economics, California State University, Los Angeles, California, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9064-8569"
+          },
+          {
+            "name": "Baojun Jiang",
+            "orgs": [
+              "Olin Business School, Washington University in St. Louis, St. Louis, Missouri, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6159-2869"
+          },
+          {
+            "name": "Jiong Sun",
+            "orgs": [
+              "Division of Consumer Science, Purdue University, West Lafayette, Indiana, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9835-9075"
+          }
+        ]
+      },
+      {
+        "doi": "10.1287/serv.2021.0275",
+        "title": "The Effects of Sister-Store Presence and Market Competition on Product Assortment: Evidence from Book Retailing",
+        "authors": [
+          {
+            "name": "Tao Chen",
+            "orgs": [
+              "Carey Business School, Johns Hopkins University, Baltimore, Maryland 21202;"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Yu Jeffrey Hu",
+            "orgs": [
+              "Scheller College of Business, Georgia Institute of Technology, Atlanta, Georgia 30308;"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8482-4899"
+          },
+          {
+            "name": "Mohammad Rahman",
+            "orgs": [
+              "Krannert School of Management, Purdue University, West Lafayette, Indiana 47907;"
+            ],
+            "orcid": "https://orcid.org/0000-0003-2115-5776"
+          },
+          {
+            "name": "Jiong Sun",
+            "orgs": [
+              "Division of Consumer Science, Purdue University, West Lafayette, Indiana 47907"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9835-9075"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Jiong+Sun&query.bibliographic=Leyao+Tan+Climate+Risk+Exposure+and+Supply+Chain+Restructuring%3A+A+Large+Language+Model+Approach&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:46.654429+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2139/ssrn.6507162",
+        "title": "&lt;p&gt;Measuring Corporate Risk Using Large Language Model Embeddings:&lt;/p&gt;\n&lt;p&gt;Evidence on Corporate Climate Risk and Supply Chain Restructuring&lt;/p&gt;",
+        "authors": [
+          {
+            "name": "Leyao Tan",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-4763-1967"
+          },
+          {
+            "name": "Cyndia Wang",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-5795-8680"
+          },
+          {
+            "name": "Jiong Sun",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Yi Qian",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Leyao+Tan&query.affiliation=University+of+British+Columbia&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:47.351706+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Leyao+Tan&query.bibliographic=Jiong+Sun+Climate+Risk+Exposure+and+Supply+Chain+Restructuring%3A+A+Large+Language+Model+Approach&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:50.694912+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2139/ssrn.6507162",
+        "title": "&lt;p&gt;Measuring Corporate Risk Using Large Language Model Embeddings:&lt;/p&gt;\n&lt;p&gt;Evidence on Corporate Climate Risk and Supply Chain Restructuring&lt;/p&gt;",
+        "authors": [
+          {
+            "name": "Leyao Tan",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-4763-1967"
+          },
+          {
+            "name": "Cyndia Wang",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-5795-8680"
+          },
+          {
+            "name": "Jiong Sun",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Yi Qian",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Cyndia+Wang&query.affiliation=University+of+Utah&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:53.997258+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2308/tar-2022-0610",
+        "title": "Does Convergence with International Standards on Auditing Improve Audit Quality?",
+        "authors": [
+          {
+            "name": "Ole-Kristian Hope",
+            "orgs": [
+              "University of Toronto",
+              "BI Norwegian Business School"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9086-056X"
+          },
+          {
+            "name": "Cyndia Wang",
+            "orgs": [
+              "The University of British Columbia"
+            ],
+            "orcid": "https://orcid.org/0000-0001-5795-8680"
+          },
+          {
+            "name": "Yaqian Wu",
+            "orgs": [
+              "Nanjing Agricultural University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0938-0789"
+          },
+          {
+            "name": "Min Zhang",
+            "orgs": [
+              "Renmin University of China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8397-385X"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Cyndia+Wang&query.bibliographic=Jiong+Sun+Climate+Risk+Exposure+and+Supply+Chain+Restructuring%3A+A+Large+Language+Model+Approach&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:56.072847+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2139/ssrn.6507162",
+        "title": "&lt;p&gt;Measuring Corporate Risk Using Large Language Model Embeddings:&lt;/p&gt;\n&lt;p&gt;Evidence on Corporate Climate Risk and Supply Chain Restructuring&lt;/p&gt;",
+        "authors": [
+          {
+            "name": "Leyao Tan",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-4763-1967"
+          },
+          {
+            "name": "Cyndia Wang",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-5795-8680"
+          },
+          {
+            "name": "Jiong Sun",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Yi Qian",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Yi+Qian&query.affiliation=UBC&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:58.361114+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Yi+Qian&query.bibliographic=Jiong+Sun+Climate+Risk+Exposure+and+Supply+Chain+Restructuring%3A+A+Large+Language+Model+Approach&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:56.751455+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.2139/ssrn.6507162",
+        "title": "&lt;p&gt;Measuring Corporate Risk Using Large Language Model Embeddings:&lt;/p&gt;\n&lt;p&gt;Evidence on Corporate Climate Risk and Supply Chain Restructuring&lt;/p&gt;",
+        "authors": [
+          {
+            "name": "Leyao Tan",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-4763-1967"
+          },
+          {
+            "name": "Cyndia Wang",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-5795-8680"
+          },
+          {
+            "name": "Jiong Sun",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Yi Qian",
+            "orgs": [],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=How+Generative+AI+Adoption+Shapes+Green+IS+Sustainability&query.author=Maryam+Noorymotlagh&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:00.024054+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Maryam+Noorymotlagh&query.affiliation=The+University+of+Texas+at+Arlington&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:48:59.049315+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.title=Few-Shot+Prompt+Learning+for+Steel+Defect+Localization+under+Multi-Illumination+Imaging&query.author=Minjoo+Park&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:02.563984+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/978-3-032-03550-9_24",
+        "title": "Exploring Zero-Shot Data Drift Detection with Large Language Models",
+        "authors": [
+          {
+            "name": "Minjoo Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0008-9195-8068"
+          },
+          {
+            "name": "Jihoon Nam",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-7278-2983"
+          },
+          {
+            "name": "Hyunbo Cho",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6073-6015"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Minjoo+Park&query.affiliation=Pohang+University+of+Science+and+Technology&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:00.887980+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Minjoo+Park&query.bibliographic=Hyunbo+Cho+Few-Shot+Prompt+Learning+for+Steel+Defect+Localization+under+Multi-Illumination+Imaging&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:01.720617+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/978-3-032-03550-9_24",
+        "title": "Exploring Zero-Shot Data Drift Detection with Large Language Models",
+        "authors": [
+          {
+            "name": "Minjoo Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0008-9195-8068"
+          },
+          {
+            "name": "Jihoon Nam",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-7278-2983"
+          },
+          {
+            "name": "Hyunbo Cho",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6073-6015"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Hyunbo+Cho&query.affiliation=Pohang+University+of+Science+and+Technology&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:04.992319+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.3390/ma19153290",
+        "title": "Fitting-Free Diagnosis of Conduction-Model Breakdown in Laser Powder Bed Fusion",
+        "authors": [
+          {
+            "name": "Gisuk Hong",
+            "orgs": [
+              "Department of Industrial and Management Engineering, Pohang University of Science and Technology, 77 Cheongam-ro, Nam-gu, Pohang 37673, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0009-0002-8914-642X"
+          },
+          {
+            "name": "Jaebong Cho",
+            "orgs": [
+              "Department of Industrial and Management Engineering, Pohang University of Science and Technology, 77 Cheongam-ro, Nam-gu, Pohang 37673, Republic of Korea"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Hyunbo Cho",
+            "orgs": [
+              "Department of Industrial and Management Engineering, Pohang University of Science and Technology, 77 Cheongam-ro, Nam-gu, Pohang 37673, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6073-6015"
+          }
+        ]
+      },
+      {
+        "doi": "10.14809/faim.2014.0161",
+        "title": "Supplier discovery and assessment based on ontology models for mold manufacturers in Korea",
+        "authors": [
+          {
+            "name": "Sangil Lee",
+            "orgs": [
+              "Pusan National University"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Kwangyeol Ryu",
+            "orgs": [
+              "Pusan National University"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0892-5684"
+          },
+          {
+            "name": "Moonsoo Shin",
+            "orgs": [
+              "Hanbat National University"
+            ],
+            "orcid": "https://orcid.org/0000-0001-6318-9662"
+          },
+          {
+            "name": "Hyunbo Cho",
+            "orgs": [
+              "Pohang University of Science and Technology"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6073-6015"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Hyunbo+Cho&query.bibliographic=Minjoo+Park+Few-Shot+Prompt+Learning+for+Steel+Defect+Localization+under+Multi-Illumination+Imaging&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:10.450202+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/s00170-025-17047-9",
+        "title": "Equipment-centric workpiece localization in near real-time using deep learning-based vision and event-driven finite state machines",
+        "authors": [
+          {
+            "name": "Dohyeon Kong",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Jaebong Cho",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Hyunbo Cho",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6073-6015"
+          }
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-03550-9_24",
+        "title": "Exploring Zero-Shot Data Drift Detection with Large Language Models",
+        "authors": [
+          {
+            "name": "Minjoo Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0008-9195-8068"
+          },
+          {
+            "name": "Jihoon Nam",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-7278-2983"
+          },
+          {
+            "name": "Hyunbo Cho",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6073-6015"
+          }
+        ]
+      },
+      {
+        "doi": "10.1145/3649329.3655925",
+        "title": "Accelerating DTCO with a Sample-Efficient Active Learning Framework for TCAD Device Modeling",
+        "authors": [
+          {
+            "name": "Chanwoo Park",
+            "orgs": [
+              "Alsemy Inc., Seoul, Seoul, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7321-0269"
+          },
+          {
+            "name": "Junghwan Park",
+            "orgs": [
+              "Alsemy Inc., Seoul, Kyunggi-do, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0009-0004-4602-9877"
+          },
+          {
+            "name": "Premkumar Vincent",
+            "orgs": [
+              "Alsemy Inc., Seoul, Seoul, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5002-3978"
+          },
+          {
+            "name": "Hyunbo Cho",
+            "orgs": [
+              "Alsemy Inc., Seoul, Seoul, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0009-0006-0425-5301"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=EMAR%3A+A+Dual-Efficient+Multimodal+Action+Recognition+Framework+for+Human-Robot+Collaboration+in+Smart+Manufacturing&query.author=Taehwan+Kim&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:08.425677+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/s00170-026-19388-5",
+        "title": "A computationally and data-efficient multimodal action recognition framework for scalable mobile robot-based human-robot collaboration in manufacturing systems",
+        "authors": [
+          {
+            "name": "Taehwan Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Minkyu Seong",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Jung-Ho Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0006-8696-2770"
+          },
+          {
+            "name": "Jeongsik Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-9991-8625"
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Taehwan+Kim&query.affiliation=UNIST&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:09.109491+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3583780.3615193",
+        "title": "Effective Slogan Generation with Noise Perturbation",
+        "authors": [
+          {
+            "name": "Jongeun Kim",
+            "orgs": [
+              "UNIST, Ulsan, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0009-0005-8984-991X"
+          },
+          {
+            "name": "MinChung Kim",
+            "orgs": [
+              "UNIST, Ulsan, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0952-5914"
+          },
+          {
+            "name": "Taehwan Kim",
+            "orgs": [
+              "UNIST, Ulsan, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6571-4632"
+          }
+        ]
+      },
+      {
+        "doi": "10.7736/jkspe.026.00041",
+        "title": "Experimental Study on the Effect of Human-in-the-loop Integration on Large Language Model-based Process Control in Additive Manufacturing",
+        "authors": [
+          {
+            "name": "Seongyoon Jeon",
+            "orgs": [
+              "Graduate School of Artificial Intelligence, UNIST"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Taehwan Kim",
+            "orgs": [
+              "Department of Mechanical Engineering, UNIST"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [
+              "Graduate School of Artificial Intelligence, UNIST",
+              "Department of Mechanical Engineering, UNIST"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      },
+      {
+        "doi": "10.1080/17452759.2026.2670879",
+        "title": "Influence of SLS process parameters on cushion properties and sustainability of TPU lattice structures for automotive seating",
+        "authors": [
+          {
+            "name": "Minkyu Seong",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Yonghyun Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)",
+              "HD Korea Shipbuilding & Offshore Engineering Co., Ltd."
+            ],
+            "orcid": "https://orcid.org/0009-0003-4070-2963"
+          },
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Taehwan Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Hongil Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0004-6634-3214"
+          },
+          {
+            "name": "Hogyeong Kang",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0005-2878-6126"
+          },
+          {
+            "name": "Im Doo Jung",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Taehwan+Kim&query.bibliographic=Adrian+Chung+Baek+EMAR%3A+A+Dual-Efficient+Multimodal+Action+Recognition+Framework+for+Human-Robot+Collaboration+in+Smart+Manufacturing&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:12.394473+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/s00170-026-19388-5",
+        "title": "A computationally and data-efficient multimodal action recognition framework for scalable mobile robot-based human-robot collaboration in manufacturing systems",
+        "authors": [
+          {
+            "name": "Taehwan Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Minkyu Seong",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Jung-Ho Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0006-8696-2770"
+          },
+          {
+            "name": "Jeongsik Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-9991-8625"
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Adrian+Chung+Baek&query.affiliation=Georgia+Institute+of+Technology&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:11.154030+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Adrian+Chung+Baek&query.bibliographic=Taehwan+Kim+EMAR%3A+A+Dual-Efficient+Multimodal+Action+Recognition+Framework+for+Human-Robot+Collaboration+in+Smart+Manufacturing&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:11.873090+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/s00170-026-19388-5",
+        "title": "A computationally and data-efficient multimodal action recognition framework for scalable mobile robot-based human-robot collaboration in manufacturing systems",
+        "authors": [
+          {
+            "name": "Taehwan Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Minkyu Seong",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Jung-Ho Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0006-8696-2770"
+          },
+          {
+            "name": "Jeongsik Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-9991-8625"
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Minkyu+Seong&query.affiliation=UNIST&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:28.454017+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1080/17452759.2025.2474532",
+        "title": "Multimodal deep learning for enhanced temperature prediction with uncertainty quantification in directed energy deposition (DED) process",
+        "authors": [
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Taehwan Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Minkyu Seong",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Seungjae Lee",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0008-4234-8546"
+          },
+          {
+            "name": "Hogyeong Kang",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0005-2878-6126"
+          },
+          {
+            "name": "Eunju Park",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0002-6339-3844"
+          },
+          {
+            "name": "Im Doo Jung",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0883-1848"
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      },
+      {
+        "doi": "10.1080/17452759.2026.2670879",
+        "title": "Influence of SLS process parameters on cushion properties and sustainability of TPU lattice structures for automotive seating",
+        "authors": [
+          {
+            "name": "Minkyu Seong",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Yonghyun Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)",
+              "HD Korea Shipbuilding & Offshore Engineering Co., Ltd."
+            ],
+            "orcid": "https://orcid.org/0009-0003-4070-2963"
+          },
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Taehwan Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Hongil Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0004-6634-3214"
+          },
+          {
+            "name": "Hogyeong Kang",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0005-2878-6126"
+          },
+          {
+            "name": "Im Doo Jung",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Minkyu+Seong&query.bibliographic=Taehwan+Kim+EMAR%3A+A+Dual-Efficient+Multimodal+Action+Recognition+Framework+for+Human-Robot+Collaboration+in+Smart+Manufacturing&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:28.833820+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/s00170-026-19388-5",
+        "title": "A computationally and data-efficient multimodal action recognition framework for scalable mobile robot-based human-robot collaboration in manufacturing systems",
+        "authors": [
+          {
+            "name": "Taehwan Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Minkyu Seong",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Jung-Ho Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0006-8696-2770"
+          },
+          {
+            "name": "Jeongsik Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-9991-8625"
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Namhun+Kim&query.affiliation=UNIST&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:52:02.452196+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.7736/jkspe.026.00041",
+        "title": "Experimental Study on the Effect of Human-in-the-loop Integration on Large Language Model-based Process Control in Additive Manufacturing",
+        "authors": [
+          {
+            "name": "Seongyoon Jeon",
+            "orgs": [
+              "Graduate School of Artificial Intelligence, UNIST"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Taehwan Kim",
+            "orgs": [
+              "Department of Mechanical Engineering, UNIST"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [
+              "Graduate School of Artificial Intelligence, UNIST",
+              "Department of Mechanical Engineering, UNIST"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      },
+      {
+        "doi": "10.1080/17452759.2026.2670879",
+        "title": "Influence of SLS process parameters on cushion properties and sustainability of TPU lattice structures for automotive seating",
+        "authors": [
+          {
+            "name": "Minkyu Seong",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Yonghyun Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)",
+              "HD Korea Shipbuilding & Offshore Engineering Co., Ltd."
+            ],
+            "orcid": "https://orcid.org/0009-0003-4070-2963"
+          },
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Taehwan Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Hongil Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0004-6634-3214"
+          },
+          {
+            "name": "Hogyeong Kang",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0005-2878-6126"
+          },
+          {
+            "name": "Im Doo Jung",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      },
+      {
+        "doi": "10.1080/17452759.2025.2474532",
+        "title": "Multimodal deep learning for enhanced temperature prediction with uncertainty quantification in directed energy deposition (DED) process",
+        "authors": [
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Taehwan Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Minkyu Seong",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Seungjae Lee",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0008-4234-8546"
+          },
+          {
+            "name": "Hogyeong Kang",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0005-2878-6126"
+          },
+          {
+            "name": "Eunju Park",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0009-0002-6339-3844"
+          },
+          {
+            "name": "Im Doo Jung",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0883-1848"
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [
+              "Ulsan National Institute of Science and Technology (UNIST)"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      },
+      {
+        "doi": "10.3390/app10207254",
+        "title": "3D and 4D Printing of Multistable Structures",
+        "authors": [
+          {
+            "name": "Hoon Yeub Jeong",
+            "orgs": [
+              "School of Materials Science and Engineering, Ulsan National Institute of Science and Technology (UNIST), Ulsan 44919, Korea"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Soo-Chan An",
+            "orgs": [
+              "School of Materials Science and Engineering, Ulsan National Institute of Science and Technology (UNIST), Ulsan 44919, Korea"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Yeonsoo Lim",
+            "orgs": [
+              "School of Materials Science and Engineering, Ulsan National Institute of Science and Technology (UNIST), Ulsan 44919, Korea"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Min Ji Jeong",
+            "orgs": [
+              "School of Materials Science and Engineering, Ulsan National Institute of Science and Technology (UNIST), Ulsan 44919, Korea"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [
+              "School of Mechanical, Aerospace and Nuclear Engineering, UNIST, Ulsan 44919, Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          },
+          {
+            "name": "Young Chul Jun",
+            "orgs": [
+              "School of Materials Science and Engineering, Ulsan National Institute of Science and Technology (UNIST), Ulsan 44919, Korea"
+            ],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Namhun+Kim&query.bibliographic=Taehwan+Kim+EMAR%3A+A+Dual-Efficient+Multimodal+Action+Recognition+Framework+for+Human-Robot+Collaboration+in+Smart+Manufacturing&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:29.535589+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/s00170-026-19388-5",
+        "title": "A computationally and data-efficient multimodal action recognition framework for scalable mobile robot-based human-robot collaboration in manufacturing systems",
+        "authors": [
+          {
+            "name": "Taehwan Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0000-9670-4667"
+          },
+          {
+            "name": "Adrian Matias Chung Baek",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-4372-1866"
+          },
+          {
+            "name": "Minkyu Seong",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0001-5389-4939"
+          },
+          {
+            "name": "Jung-Ho Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0006-8696-2770"
+          },
+          {
+            "name": "Jeongsik Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-9991-8625"
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      },
+      {
+        "doi": "10.1016/j.jmsy.2023.08.012",
+        "title": "Deep active-learning based model-synchronization of digital manufacturing stations using human-in-the-loop simulation",
+        "authors": [
+          {
+            "name": "Clint Alex Steed",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Namhun Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-4429-2191"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Flooded+with+Information%3A+A+Laboratory+Experiment+on+Information+Sharing+and+Choice+Overload+in+Supply+Chain+Decision-Making&query.author=Grace+Zhang&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:37.385797+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Grace+Zhang&query.affiliation=The+State+University+of+New+York&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:38.136706+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Grace+Zhang&query.bibliographic=Charles+Wang+Flooded+with+Information%3A+A+Laboratory+Experiment+on+Information+Sharing+and+Choice+Overload+in+Supply+Chain+Decision-Making&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:38.776598+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Charles+Wang&query.affiliation=The+State+University+of+New+York&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:42.192939+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Charles+Wang&query.bibliographic=Grace+Zhang+Flooded+with+Information%3A+A+Laboratory+Experiment+on+Information+Sharing+and+Choice+Overload+in+Supply+Chain+Decision-Making&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:50.139161+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Inki+Sul&query.affiliation=The+State+University+of+New+York&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:45.651171+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Inki+Sul&query.bibliographic=Grace+Zhang+Flooded+with+Information%3A+A+Laboratory+Experiment+on+Information+Sharing+and+Choice+Overload+in+Supply+Chain+Decision-Making&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:48.884147+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.title=Securing+the+Chain+with+Trade+Credit%3A+How+Disruption+Risks+Shift+Financing+from+Suppliers%3F&query.author=zhaohui+wang&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:49.676300+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=zhaohui+wang&query.affiliation=Renmin+University+of+China&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:57.591895+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1080/21697213.2026.2751798",
+        "title": "Judicial protection of creditors and investors and corporate investment efficiency: a perspective of judicial professionalism",
+        "authors": [
+          {
+            "name": "Jinyang Liu",
+            "orgs": [
+              "South China University of Technology"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Kangtao Ye",
+            "orgs": [
+              "Beijing National Accounting Institute"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Zhaohui Wang",
+            "orgs": [
+              "Renmin University of China"
+            ],
+            "orcid": "https://orcid.org/0009-0002-2619-3413"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=zhaohui+wang&query.bibliographic=Yuhe+Dong+Securing+the+Chain+with+Trade+Credit%3A+How+Disruption+Risks+Shift+Financing+from+Suppliers%3F&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:50.791999+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Yuhe+Dong&query.affiliation=Renmin+University+of+China&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:51.503558+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Yuhe+Dong&query.bibliographic=zhaohui+wang+Securing+the+Chain+with+Trade+Credit%3A+How+Disruption+Risks+Shift+Financing+from+Suppliers%3F&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:52.193567+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.title=Fault+type-specific+symbolic+regression+for+interpretable+bearing+fault+classificaiton&query.author=Hyo+Beom+Heo&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:55.448151+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Hyo+Beom+Heo&query.affiliation=School+of+Mechanical+Engineering&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:59.438139+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.3390/s26020455",
+        "title": "Artificial Neural Network-Based Conveying Object Measurement Automation System Using Distance Sensor",
+        "authors": [
+          {
+            "name": "Hyo Beom Heo",
+            "orgs": [
+              "Department of Mechanical Engineering, Chungnam National University, 99 Daehak-ro, Yuseong-gu, Daejeon 34134, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8272-0930"
+          },
+          {
+            "name": "Seung Hwan Park",
+            "orgs": [
+              "Department of Mechanical Engineering, Chungnam National University, 99 Daehak-ro, Yuseong-gu, Daejeon 34134, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3864-0639"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Hyo+Beom+Heo&query.bibliographic=Seungeon+Lee+Fault+type-specific+symbolic+regression+for+interpretable+bearing+fault+classificaiton&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:49:58.274706+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Seungeon+Lee&query.affiliation=School+of+Mechanical+Engineering&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:02.137515+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Seungeon+Lee&query.bibliographic=Hyo+Beom+Heo+Fault+type-specific+symbolic+regression+for+interpretable+bearing+fault+classificaiton&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:00.076902+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Hyunsoo+Yoon&query.affiliation=Yonsei+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:01.222670+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1109/tcsvt.2025.3574144",
+        "title": "TANet: Tri-Aspects Network for Camouflaged Object Detection",
+        "authors": [
+          {
+            "name": "Jahoon Jeong",
+            "orgs": [
+              "Department of Industrial Engineering, Yonsei University, Seodaemun-gu, Seoul, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0009-0005-7767-4139"
+          },
+          {
+            "name": "Joonkyo Shim",
+            "orgs": [
+              "Department of Industrial Engineering, Yonsei University, Seodaemun-gu, Seoul, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0009-0001-9002-2881"
+          },
+          {
+            "name": "Hyunsoo Yoon",
+            "orgs": [
+              "Department of Industrial Engineering, Yonsei University, Seodaemun-gu, Seoul, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6371-7055"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/ojies.2026.3663382",
+        "title": "Improving Semiconductor Defect Classification in SEM Images via Domain Adaptation",
+        "authors": [
+          {
+            "name": "Dongyoon Yang",
+            "orgs": [
+              "SK Hynix Inc., Icheon, Korea"
+            ],
+            "orcid": "https://orcid.org/0009-0007-9657-8251"
+          },
+          {
+            "name": "Jimoon Jeong",
+            "orgs": [
+              "SK Hynix Inc., Icheon, Korea"
+            ],
+            "orcid": "https://orcid.org/0009-0000-5648-3281"
+          },
+          {
+            "name": "Hyunsoo Yoon",
+            "orgs": [
+              "Department of Industrial Engineering, Yonsei University, Seoul, Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6371-7055"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/tase.2022.3218132",
+        "title": "A Novel Semi-Supervised Learning Model for Smartphone-Based Health Telemonitoring",
+        "authors": [
+          {
+            "name": "Nathan Gaw",
+            "orgs": [
+              "Department of Operational Sciences, Air Force Institute of Technology, Wright-Patterson AFB, OH, USA"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Jing Li",
+            "orgs": [
+              "H. Milton Stewart School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, GA, USA"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7028-3681"
+          },
+          {
+            "name": "Hyunsoo Yoon",
+            "orgs": [
+              "Department of Industrial Engineering, Yonsei University, Seodaemun-gu, South Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0002-6371-7055"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Hyunsoo+Yoon&query.bibliographic=Hyo+Beom+Heo+Fault+type-specific+symbolic+regression+for+interpretable+bearing+fault+classificaiton&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:04.480314+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1016/j.knosys.2025.115166",
+        "title": "Weighted adversarial learning with wavelet kernels and large margin networks for the cross-domain fault diagnosis of rolling bearings under a class imbalance",
+        "authors": [
+          {
+            "name": "Yongmin Kim",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-0652-4177"
+          },
+          {
+            "name": "Yujun Yang",
+            "orgs": [],
+            "orcid": "https://orcid.org/0009-0008-8662-7192"
+          },
+          {
+            "name": "Hyunsoo Yoon",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-6371-7055"
+          }
+        ]
+      },
+      {
+        "doi": "10.1007/s12541-026-01620-7",
+        "title": "Identification of Discriminative Signal Components for Robust Fault Detection under Dynamic Operating Conditions of a Centrifugal Pump",
+        "authors": [
+          {
+            "name": "Jun Ho Lee",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Hyunsoo Yoon",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Seung Hwan Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-3864-0639"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Seung+Hwan+Park&query.affiliation=School+of+Mechanical+Engineering&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:03.682096+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1109/access.2025.3561118",
+        "title": "Reinforcement Learning-Based Real-Time Contrasts Control Chart Using an Adaptive Window Size",
+        "authors": [
+          {
+            "name": "Kyuchang Chang",
+            "orgs": [
+              "Department of Artificial Intelligence, College of Software, Jeju National University, Jeju, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-1928-9417"
+          },
+          {
+            "name": "Seung Hwan Park",
+            "orgs": [
+              "School of Mechanical Engineering, Chungnam National University, Daejeon, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3864-0639"
+          }
+        ]
+      },
+      {
+        "doi": "10.3390/s26020455",
+        "title": "Artificial Neural Network-Based Conveying Object Measurement Automation System Using Distance Sensor",
+        "authors": [
+          {
+            "name": "Hyo Beom Heo",
+            "orgs": [
+              "Department of Mechanical Engineering, Chungnam National University, 99 Daehak-ro, Yuseong-gu, Daejeon 34134, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8272-0930"
+          },
+          {
+            "name": "Seung Hwan Park",
+            "orgs": [
+              "Department of Mechanical Engineering, Chungnam National University, 99 Daehak-ro, Yuseong-gu, Daejeon 34134, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3864-0639"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Seung+Hwan+Park&query.bibliographic=Hyo+Beom+Heo+Fault+type-specific+symbolic+regression+for+interpretable+bearing+fault+classificaiton&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:11.572873+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1007/s12541-026-01620-7",
+        "title": "Identification of Discriminative Signal Components for Robust Fault Detection under Dynamic Operating Conditions of a Centrifugal Pump",
+        "authors": [
+          {
+            "name": "Jun Ho Lee",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Hyunsoo Yoon",
+            "orgs": [],
+            "orcid": null
+          },
+          {
+            "name": "Seung Hwan Park",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-3864-0639"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.title=Feasibility+Study+on+Video-Based+Virtual+Metrology+for+Local+Ice+Load+Estimation+of+Icebreaker&query.author=Yeongeol+Kim&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:05.263335+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Yeongeol+Kim&query.affiliation=Chungnam+National+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:06.093923+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Yeongeol+Kim&query.bibliographic=Eun-Jin+Oh+Feasibility+Study+on+Video-Based+Virtual+Metrology+for+Local+Ice+Load+Estimation+of+Icebreaker&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:06.746709+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Eun-Jin+Oh&query.affiliation=Korea+Research+Institute+of+Ships+%26+Ocean+Engineering&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:07.530686+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Eun-Jin+Oh&query.bibliographic=Yeongeol+Kim+Feasibility+Study+on+Video-Based+Virtual+Metrology+for+Local+Ice+Load+Estimation+of+Icebreaker&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:08.306156+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Seung+Hwan+Park&query.affiliation=Chungnam+National+University&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:11.591241+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.3390/s26020455",
+        "title": "Artificial Neural Network-Based Conveying Object Measurement Automation System Using Distance Sensor",
+        "authors": [
+          {
+            "name": "Hyo Beom Heo",
+            "orgs": [
+              "Department of Mechanical Engineering, Chungnam National University, 99 Daehak-ro, Yuseong-gu, Daejeon 34134, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8272-0930"
+          },
+          {
+            "name": "Seung Hwan Park",
+            "orgs": [
+              "Department of Mechanical Engineering, Chungnam National University, 99 Daehak-ro, Yuseong-gu, Daejeon 34134, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3864-0639"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/access.2025.3561118",
+        "title": "Reinforcement Learning-Based Real-Time Contrasts Control Chart Using an Adaptive Window Size",
+        "authors": [
+          {
+            "name": "Kyuchang Chang",
+            "orgs": [
+              "Department of Artificial Intelligence, College of Software, Jeju National University, Jeju, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-1928-9417"
+          },
+          {
+            "name": "Seung Hwan Park",
+            "orgs": [
+              "School of Mechanical Engineering, Chungnam National University, Daejeon, Republic of Korea"
+            ],
+            "orcid": "https://orcid.org/0000-0003-3864-0639"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Seung+Hwan+Park&query.bibliographic=Yeongeol+Kim+Feasibility+Study+on+Video-Based+Virtual+Metrology+for+Local+Ice+Load+Estimation+of+Icebreaker&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:19.424462+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.title=A+Quantum-Inspired+Multi-Modal+Acoustic+Framework+for+Industrial+Stirring+Process+Status+Monitoring&query.author=yimeng+min&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:14.799000+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=yimeng+min&query.affiliation=National+Frontiers+Science+Center+for+Industrial+Intelligence+and+Systems+Optimization&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:18.330483+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1109/jsen.2024.3496515",
+        "title": "Real-Time Monitoring Ozone by an Intelligent Sensor Terminal With Low Cost",
+        "authors": [
+          {
+            "name": "Qingpeng Zhang",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization and the Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0009-0002-1771-9786"
+          },
+          {
+            "name": "Xiangman Song",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Liaoning Engineering Laboratory of Operations Analytics and Optimization for Smart Industry and Liaoning Key Laboratory of Manufacturing System and Logistics Optimization, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7279-731X"
+          },
+          {
+            "name": "Min Bai",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization and the Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9533-5158"
+          },
+          {
+            "name": "Xianpeng Wang",
+            "orgs": [
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, and Liaoning Engineering Laboratory of Operations Analytics and Optimization for Smart Industry, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8132-9446"
+          },
+          {
+            "name": "Lixin Tang",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization and the Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, Northeastern University, Shenyang, China"
+            ],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=yimeng+min&query.bibliographic=Hanrui+Zhang+A+Quantum-Inspired+Multi-Modal+Acoustic+Framework+for+Industrial+Stirring+Process+Status+Monitoring&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:18.977602+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Hanrui+Zhang&query.affiliation=National+Frontiers+Science+Center+for+Industrial+Intelligence+and+Systems+Optimization&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:22.379061+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Hanrui+Zhang&query.bibliographic=yimeng+min+A+Quantum-Inspired+Multi-Modal+Acoustic+Framework+for+Industrial+Stirring+Process+Status+Monitoring&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:20.055645+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Shuangshuang+Chang&query.affiliation=National+Frontiers+Science+Center+for+Industrial+Intelligence+and+Systems+Optimization&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:20.872140+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Shuangshuang+Chang&query.bibliographic=yimeng+min+A+Quantum-Inspired+Multi-Modal+Acoustic+Framework+for+Industrial+Stirring+Process+Status+Monitoring&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:21.570232+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Xiaolin+Guo&query.affiliation=National+Frontiers+Science+Center+for+Industrial+Intelligence+and+Systems+Optimization&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:22.398491+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1021/acssuschemeng.6c01998",
+        "title": "Sustainable Preparation of SiOC-SiC-C Hybrid Filler-Reinforced Epoxy Composites from Organosilicon Waste with Balanced Thermal Conductivity and Electrical Insulation",
+        "authors": [
+          {
+            "name": "Xiaolin Guo",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization",
+              "Northeastern University",
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry",
+              "Northeastern University"
+            ],
+            "orcid": "https://orcid.org/0009-0001-3397-1888"
+          },
+          {
+            "name": "Pengfei Xing",
+            "orgs": [
+              "School of Metallurgy",
+              "Northeastern University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0803-9490"
+          },
+          {
+            "name": "Xiangman Song",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization",
+              "Northeastern University",
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry",
+              "Northeastern University"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Shengnan Jiang",
+            "orgs": [
+              "School of Chemical Engineering and Machinery",
+              "Eastern Liaoning University"
+            ],
+            "orcid": null
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Xiaolin+Guo&query.bibliographic=yimeng+min+A+Quantum-Inspired+Multi-Modal+Acoustic+Framework+for+Industrial+Stirring+Process+Status+Monitoring&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:25.633518+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.author=Xiangman+Song&query.affiliation=National+Frontiers+Science+Center+for+Industrial+Intelligence+and+Systems+Optimization&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:25.836803+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1145/3712255.3726749",
+        "title": "Empowering Quantum Chemistry through Evolutionary Neural Architecture Search",
+        "authors": [
+          {
+            "name": "Junfeng Zhao",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China",
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry (Northeastern University), Ministry of Education, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5271-1715"
+          },
+          {
+            "name": "Lixin Tang",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9950-5169"
+          },
+          {
+            "name": "Xiangman Song",
+            "orgs": [
+              "Liaoning Key Laboratory of Manufacturing System and Logistics Optimization, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7279-731X"
+          }
+        ]
+      },
+      {
+        "doi": "10.1080/0305215x.2023.2225036",
+        "title": "Adaptive lightweight convolutional neural architecture search for segmentation problem",
+        "authors": [
+          {
+            "name": "Wei Wang",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Shenyang, P.R. China",
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry (Northeastern University), Ministry of Education, Shenyang, P.R. China"
+            ],
+            "orcid": "https://orcid.org/0009-0001-6765-0097"
+          },
+          {
+            "name": "Xianpeng Wang",
+            "orgs": [
+              "Liaoning Engineering Laboratory of Data Analytics and Optimization for Smart Industry, Liaoning Key Laboratory of Manufacturing System and Logistics Optimization, Shenyang, P.R. China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8132-9446"
+          },
+          {
+            "name": "Xiangman Song",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Shenyang, P.R. China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7279-731X"
+          }
+        ]
+      },
+      {
+        "doi": "10.1021/acssuschemeng.6c01998",
+        "title": "Sustainable Preparation of SiOC-SiC-C Hybrid Filler-Reinforced Epoxy Composites from Organosilicon Waste with Balanced Thermal Conductivity and Electrical Insulation",
+        "authors": [
+          {
+            "name": "Xiaolin Guo",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization",
+              "Northeastern University",
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry",
+              "Northeastern University"
+            ],
+            "orcid": "https://orcid.org/0009-0001-3397-1888"
+          },
+          {
+            "name": "Pengfei Xing",
+            "orgs": [
+              "School of Metallurgy",
+              "Northeastern University"
+            ],
+            "orcid": "https://orcid.org/0000-0002-0803-9490"
+          },
+          {
+            "name": "Xiangman Song",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization",
+              "Northeastern University",
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry",
+              "Northeastern University"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Shengnan Jiang",
+            "orgs": [
+              "School of Chemical Engineering and Machinery",
+              "Eastern Liaoning University"
+            ],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/tase.2025.3582140",
+        "title": "Building Accurate Exchange-Correlation Functional for Density Functional Theory Through Data Analytics and Optimization",
+        "authors": [
+          {
+            "name": "Junfeng Zhao",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-5271-1715"
+          },
+          {
+            "name": "Lixin Tang",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9950-5169"
+          },
+          {
+            "name": "Jiyin Liu",
+            "orgs": [
+              "Loughborough Business School, Loughborough University, Loughborough, U.K."
+            ],
+            "orcid": "https://orcid.org/0000-0002-2752-5398"
+          },
+          {
+            "name": "Jian Wu",
+            "orgs": [
+              "Liaoning Engineering Laboratory of Data Analytics and Optimization for Smart Industry, Shenyang, China"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Xiangman Song",
+            "orgs": [
+              "Liaoning Key Laboratory of Manufacturing System and Logistics Optimization, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7279-731X"
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/jsen.2024.3496515",
+        "title": "Real-Time Monitoring Ozone by an Intelligent Sensor Terminal With Low Cost",
+        "authors": [
+          {
+            "name": "Qingpeng Zhang",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization and the Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0009-0002-1771-9786"
+          },
+          {
+            "name": "Xiangman Song",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Liaoning Engineering Laboratory of Operations Analytics and Optimization for Smart Industry and Liaoning Key Laboratory of Manufacturing System and Logistics Optimization, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7279-731X"
+          },
+          {
+            "name": "Min Bai",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization and the Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9533-5158"
+          },
+          {
+            "name": "Xianpeng Wang",
+            "orgs": [
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, and Liaoning Engineering Laboratory of Operations Analytics and Optimization for Smart Industry, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-8132-9446"
+          },
+          {
+            "name": "Lixin Tang",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization and the Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, Northeastern University, Shenyang, China"
+            ],
+            "orcid": null
+          }
+        ]
+      },
+      {
+        "doi": "10.1109/tase.2026.3689353",
+        "title": "Symmetry-Aware Balanced Multimodal Learning for Crystal Tensor Property Prediction",
+        "authors": [
+          {
+            "name": "Weiwei Zhang",
+            "orgs": [
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-2905-4753"
+          },
+          {
+            "name": "Lixin Tang",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0002-9950-5169"
+          },
+          {
+            "name": "Tianyang Li",
+            "orgs": [
+              "Key Laboratory of Data Analytics and Optimization for Smart Industry, Ministry of Education, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0003-0219-7321"
+          },
+          {
+            "name": "Xiangman Song",
+            "orgs": [
+              "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Liaoning Engineering Laboratory of Data Analytics and Optimization for Smart Industry, and Liaoning Key Laboratory of Manufacturing System and Logistics Optimization, Northeastern University, Shenyang, China"
+            ],
+            "orcid": "https://orcid.org/0000-0001-7279-731X"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Xiangman+Song&query.bibliographic=yimeng+min+A+Quantum-Inspired+Multi-Modal+Acoustic+Framework+for+Industrial+Stirring+Process+Status+Monitoring&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:26.295365+00:00",
+    "returned": 10,
+    "works": []
+  },
+  "https://api.crossref.org/works?query.title=Optimizing+maintenance+of+heavy+equipment%3A+A+data-driven+approach&query.author=Sandjai+Bhulai&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:29.146638+00:00",
+    "returned": 10,
+    "works": [
+      {
+        "doi": "10.1016/j.cie.2025.111645",
+        "title": "Optimizing maintenance of heavy equipment: A data-driven approach",
+        "authors": [
+          {
+            "name": "Lais Wehbi",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0001-8148-5916"
+          },
+          {
+            "name": "Sandjai Bhulai",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0003-1124-8821"
+          },
+          {
+            "name": "Jesper Slik",
+            "orgs": [],
+            "orcid": "https://orcid.org/0000-0002-8687-6614"
+          }
+        ]
+      }
+    ]
+  },
+  "https://api.crossref.org/works?query.author=Sandjai+Bhulai&query.affiliation=Vrije+Universiteit+Amsterdam&rows=10&select=DOI%2Ctitle%2Cauthor": {
+    "observed_at": "2026-11-23T20:50:29.517689+00:00",
+    "returned": 10,
+    "works": []
+  }
+}

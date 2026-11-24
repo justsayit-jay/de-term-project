@@ -1,0 +1,633 @@
+{
+  "program_sha256": "d0835f444974b4f5b6d86f4bda173cd356956f84311b584e0c3523ae65792a25",
+  "pilot": [
+    {
+      "source_ordinal": 12,
+      "session_code": "SA01",
+      "presentation_order": 1,
+      "title": "Matching with Deteriorating Quality: The Value of Simultaneous Offers",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=316",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Angela Kohlenberg",
+          "raw_affiliation": "University of Michigan, Ann Arbor, MI, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Xin Jennifer Chen",
+          "raw_affiliation": "Stanford University"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Itai Ashlagi",
+          "raw_affiliation": "Stanford University"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 12,
+      "session_code": "SA01",
+      "presentation_order": 2,
+      "title": "Competition in Pricing Algorithms: Stability, Exploration, and Supracompetitive Outcomes",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=317",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Ömer Saritac",
+          "raw_affiliation": "Singapore Management University, Singapore, Singapore"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Meichun Lin",
+          "raw_affiliation": "Singapore Management University"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 12,
+      "session_code": "SA01",
+      "presentation_order": 3,
+      "title": "Beyond One Shot: Contracting for Sequential Trials",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=318",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Jiahua Wu",
+          "raw_affiliation": "Imperial College London, London, United Kingdom"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Yanwei Sun",
+          "raw_affiliation": "Imperial College London"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Jibang Wu",
+          "raw_affiliation": "New York University Shanghai"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 12,
+      "session_code": "SA01",
+      "presentation_order": 4,
+      "title": "Sponsored Auctions to Steer Conversations",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=319",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Giacomo Mantegazza",
+          "raw_affiliation": "University of Southern California, Los Angeles, CA, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Yeganeh Alimohammadi",
+          "raw_affiliation": "University of Southern California"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 26,
+      "session_code": "SA15",
+      "presentation_order": 1,
+      "title": "Climate Risk Exposure and Supply Chain Restructuring: A Large Language Model Approach",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5103",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Jiong Sun",
+          "raw_affiliation": "Purdue University, West Lafayette, IN, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Leyao Tan",
+          "raw_affiliation": "University of British Columbia"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Cyndia Wang",
+          "raw_affiliation": "University of Utah"
+        },
+        {
+          "author_order": 4,
+          "raw_name": "Yi Qian",
+          "raw_affiliation": "UBC"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 26,
+      "session_code": "SA15",
+      "presentation_order": 2,
+      "title": "How Generative AI Adoption Shapes Green IS Sustainability",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5104",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Maryam Noorymotlagh",
+          "raw_affiliation": "The University of Texas at Arlington, Arlington, TX, United States"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 26,
+      "session_code": "SA15",
+      "presentation_order": 3,
+      "title": "Few-Shot Prompt Learning for Steel Defect Localization under Multi-Illumination Imaging",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5105",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Minjoo Park",
+          "raw_affiliation": "Pohang University of Science and Technology, Pohang, Korea, Republic of"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Hyunbo Cho",
+          "raw_affiliation": "Pohang University of Science and Technology"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 26,
+      "session_code": "SA15",
+      "presentation_order": 4,
+      "title": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5106",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Taehwan Kim",
+          "raw_affiliation": "UNIST, Ulsan, Korea, Republic of"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Adrian Chung Baek",
+          "raw_affiliation": "Georgia Institute of Technology"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Minkyu Seong",
+          "raw_affiliation": "UNIST"
+        },
+        {
+          "author_order": 4,
+          "raw_name": "Namhun Kim",
+          "raw_affiliation": "UNIST"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 26,
+      "session_code": "SA15",
+      "presentation_order": 5,
+      "title": "Flooded with Information: A Laboratory Experiment on Information Sharing and Choice Overload in Supply Chain Decision-Making",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=6248",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Grace Zhang",
+          "raw_affiliation": "The State University of New York, Buffalo, Buffalo, NY, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Charles Wang",
+          "raw_affiliation": "The State University of New York, Buffalo"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Inki Sul",
+          "raw_affiliation": "The State University of New York, Buffalo"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 26,
+      "session_code": "SA15",
+      "presentation_order": 6,
+      "title": "Securing the Chain with Trade Credit: How Disruption Risks Shift Financing from Suppliers?",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=6249",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "zhaohui wang",
+          "raw_affiliation": "Renmin University of China, Beijing, China, People's Republic of"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Yuhe Dong",
+          "raw_affiliation": "Renmin University of China"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 47,
+      "session_code": "SA36",
+      "presentation_order": 1,
+      "title": "Fault type-specific symbolic regression for interpretable bearing fault classificaiton",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5735",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Hyo Beom Heo",
+          "raw_affiliation": "School of Mechanical Engineering, Chungnam National University, Daejeon, Korea, Republic of"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Seungeon Lee",
+          "raw_affiliation": "School of Mechanical Engineering, Chungnam National University"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Hyunsoo Yoon",
+          "raw_affiliation": "Yonsei University"
+        },
+        {
+          "author_order": 4,
+          "raw_name": "Seung Hwan Park",
+          "raw_affiliation": "School of Mechanical Engineering, Chungnam National University"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 47,
+      "session_code": "SA36",
+      "presentation_order": 2,
+      "title": "Feasibility Study on Video-Based Virtual Metrology for Local Ice Load Estimation of Icebreaker",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5736",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Yeongeol Kim",
+          "raw_affiliation": "Chungnam National University, Yuseong-Gu, Korea, Republic of"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Eun-Jin Oh",
+          "raw_affiliation": "Korea Research Institute of Ships & Ocean Engineering"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Seung Hwan Park",
+          "raw_affiliation": "Chungnam National University"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 47,
+      "session_code": "SA36",
+      "presentation_order": 3,
+      "title": "A Quantum-Inspired Multi-Modal Acoustic Framework for Industrial Stirring Process Status Monitoring",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5737",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "yimeng min",
+          "raw_affiliation": "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China, Shenyang, China, People's Republic of"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Hanrui Zhang",
+          "raw_affiliation": "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Shuangshuang Chang",
+          "raw_affiliation": "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China"
+        },
+        {
+          "author_order": 4,
+          "raw_name": "Xiaolin Guo",
+          "raw_affiliation": "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China"
+        },
+        {
+          "author_order": 5,
+          "raw_name": "Xiangman Song",
+          "raw_affiliation": "National Frontiers Science Center for Industrial Intelligence and Systems Optimization, Northeastern University, Shenyang, China"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 47,
+      "session_code": "SA36",
+      "presentation_order": 4,
+      "title": "Optimizing maintenance of heavy equipment: A data-driven approach",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5739",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Sandjai Bhulai",
+          "raw_affiliation": "Vrije Universiteit Amsterdam, Amsterdam, Netherlands"
+        }
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "source_ordinal": 138,
+      "session_code": "SB61",
+      "presentation_order": 2,
+      "title": "Case-pack allocation in e-commerce supply chains",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1698",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Myungeun Eom",
+          "raw_affiliation": "Georgia Institute of Technology, Atlanta, GA, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Alejandro Toriello",
+          "raw_affiliation": "Georgia Tech ISyE"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 275,
+      "session_code": "SD57",
+      "presentation_order": 1,
+      "title": "Large-Scale Resilience Planning for Wildfire-Prone Electricity-System via Adaptive Robust Optimization",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2469",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Shuyi Chen",
+          "raw_affiliation": "Carnegie Mellon University, Pittsburgh, PA, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Shixiang Woody Zhu",
+          "raw_affiliation": "Carnegie Mellon University"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Ramteen Sioshansi",
+          "raw_affiliation": "Carnegie Mellon University"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 335,
+      "session_code": "SE51",
+      "presentation_order": 2,
+      "title": "An Extreme Value Perspective on Learning Stress Laws",
+      "kind": "talk",
+      "day": "2026-11-01",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1031",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Anand Deo",
+          "raw_affiliation": "Decision Sciences, Indian Institute of Management Bangalore, Bangalore, India"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Mantu Gupta",
+          "raw_affiliation": "Indian Institute of Management Bangalore"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 461,
+      "session_code": "MB34",
+      "presentation_order": 5,
+      "title": "Function-free Optimization via Comparison Oracles",
+      "kind": "talk",
+      "day": "2026-11-02",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1082",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Zikai Xiong",
+          "raw_affiliation": "Northwestern University, Evanston, IL, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Katya Scheinberg",
+          "raw_affiliation": "Georgia Institute of Technology"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 464,
+      "session_code": "MB37",
+      "presentation_order": 5,
+      "title": "Explaining LLM Rankings with Human-Interpretable Concept Axes",
+      "kind": "talk",
+      "day": "2026-11-02",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3274",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Yunxin Sang",
+          "raw_affiliation": "University of Texas at Austin, Austin, TX, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Yan Leng",
+          "raw_affiliation": "University of Texas at Austin"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 653,
+      "session_code": "ME19",
+      "presentation_order": 1,
+      "title": "Degradation-Aware Workload Allocation and Maintenance Scheduling for Fleet Operations",
+      "kind": "talk",
+      "day": "2026-11-02",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2832",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Ying Fu",
+          "raw_affiliation": "University of Wisconsin-Madison, Madison, WI, United States"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 795,
+      "session_code": "TB32",
+      "presentation_order": 3,
+      "title": "Optimization over Trained Neural Networks: Going Large with Gradient-Based Algorithms",
+      "kind": "talk",
+      "day": "2026-11-03",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2059",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Thiago Serra",
+          "raw_affiliation": "University of Iowa, Iowa City, IA, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Jiatai Tong",
+          "raw_affiliation": "Northwestern University"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Yilin Zhu",
+          "raw_affiliation": "University of Iowa"
+        },
+        {
+          "author_order": 4,
+          "raw_name": "Samuel Burer",
+          "raw_affiliation": "University of Iowa"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 875,
+      "session_code": "TC52",
+      "presentation_order": 5,
+      "title": "Can Price Discrimination be Progressive?",
+      "kind": "talk",
+      "day": "2026-11-03",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=697",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Enfeng Xing",
+          "raw_affiliation": "Tianjin University, Tianjin, China, People's Republic of"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Max Biggs",
+          "raw_affiliation": "University of Virginia"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Titing Cui",
+          "raw_affiliation": "University of Tulsa"
+        },
+        {
+          "author_order": 4,
+          "raw_name": "Michael Hamilton",
+          "raw_affiliation": "University of Pittsburgh"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 934,
+      "session_code": "TD50",
+      "presentation_order": 1,
+      "title": "The Limit of Concave Optimal Transport",
+      "kind": "talk",
+      "day": "2026-11-03",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2601",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Yash Kanoria",
+          "raw_affiliation": "Columbia Business School, New York, NY, United States"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 1048,
+      "session_code": "WA43",
+      "presentation_order": 1,
+      "title": "Reliable AI Policy Selection",
+      "kind": "talk",
+      "day": "2026-11-04",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1309",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Evelyn Xiao-Yue Gong",
+          "raw_affiliation": "Carnegie Mellon University, Pittsburgh, PA, United States"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Mark Sellke",
+          "raw_affiliation": "OpenAI"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Rui Sun",
+          "raw_affiliation": "Stanford University"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 1052,
+      "session_code": "WA55",
+      "presentation_order": 4,
+      "title": "Restoring, Optimizing, and Evaluating Calibration in Large Language Models",
+      "kind": "talk",
+      "day": "2026-11-04",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2218",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "JIancong Xiao",
+          "raw_affiliation": "University of Pennsylvania, Philadelphia, PA, United States"
+        }
+      ]
+    },
+    {
+      "source_ordinal": 1102,
+      "session_code": "WB53",
+      "presentation_order": 2,
+      "title": "Dynamic Relief Provision Planning for En Route Refugees: Modeling Probabilistic Movements Using Migration Pull Drivers Pull Drivers Pull Drivers",
+      "kind": "talk",
+      "day": "2026-11-04",
+      "detail_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5247",
+      "authors": [
+        {
+          "author_order": 1,
+          "raw_name": "Dilek Günneç",
+          "raw_affiliation": "Ozyegin University, Istanbul, Turkey"
+        },
+        {
+          "author_order": 2,
+          "raw_name": "Amirreza Pashapour",
+          "raw_affiliation": "University of Bath"
+        },
+        {
+          "author_order": 3,
+          "raw_name": "Sibel Salman",
+          "raw_affiliation": "Koc University"
+        },
+        {
+          "author_order": 4,
+          "raw_name": "Eda Yucel",
+          "raw_affiliation": "TOBB University"
+        }
+      ]
+    }
+  ]
+}

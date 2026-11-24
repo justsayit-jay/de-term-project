@@ -1,0 +1,110 @@
+{
+  "source_file": "informs_2026_program_20261121T175658225Z.html",
+  "sha256": "d0835f444974b4f5b6d86f4bda173cd356956f84311b584e0c3523ae65792a25",
+  "source_elements": {
+    "EventNumber": 1114,
+    "EventTitle": 1114,
+    "SubmissionTitle": 5082,
+    "AuthorBlock": 5082
+  },
+  "coverage": {
+    "sessions": {
+      "source": 1114,
+      "parsed": 1114,
+      "rejected": 0,
+      "unaccounted": 0
+    },
+    "items": {
+      "source": 5082,
+      "parsed": 5082,
+      "rejected": 0,
+      "unaccounted": 0
+    }
+  },
+  "session_types": {
+    "Award Session": {
+      "sessions": 57,
+      "items": 203
+    },
+    "Contributed Session": {
+      "sessions": 214,
+      "items": 1140
+    },
+    "Exhibitor Workshop": {
+      "sessions": 11,
+      "items": 11
+    },
+    "Invited Session": {
+      "sessions": 670,
+      "items": 2991
+    },
+    "Job Market Showcase": {
+      "sessions": 79,
+      "items": 280
+    },
+    "Panel Session": {
+      "sessions": 43,
+      "items": 222
+    },
+    "Plenary Keynote": {
+      "sessions": 13,
+      "items": 13
+    },
+    "Poster Session": {
+      "sessions": 6,
+      "items": 194
+    },
+    "Technology Showcase": {
+      "sessions": 8,
+      "items": 15
+    },
+    "TutORial session": {
+      "sessions": 13,
+      "items": 13
+    }
+  },
+  "item_distributions": {
+    "parser_kind": {
+      "talk": 4654,
+      "panel_role": 221,
+      "keynote": 13,
+      "poster": 194
+    },
+    "reviewed_kind": {
+      "talk": 4652,
+      "panel_role": 222,
+      "keynote": 13,
+      "poster": 194,
+      "discussant": 1
+    },
+    "parser_status": {
+      "unmarked": 4827,
+      "no_show": 209,
+      "cancelled": 46
+    },
+    "reviewed_status": {
+      "unmarked": 4802,
+      "no_show": 214,
+      "cancelled": 66
+    }
+  },
+  "issue_counts": {
+    "error": {},
+    "review": {
+      "abstract_boundary_join": 817,
+      "status_marker": 25,
+      "role_as_talk": 2,
+      "session_cancel_marker": 2,
+      "author_credential_as_name": 1
+    },
+    "source": {
+      "empty_code": 13,
+      "empty_room": 4,
+      "empty_abstract": 173,
+      "empty_track": 2,
+      "session_without_items": 2,
+      "placeholder_text": 1,
+      "nonconsecutive_item_numbers": 3
+    }
+  }
+}

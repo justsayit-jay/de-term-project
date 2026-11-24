@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SA01 · Auctions and Market Design in the age of AI</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; color: #172a32; background: #faf9f5; font: 16px/1.6 "Source Sans 3","Malgun Gothic",sans-serif }
+main { max-width: 830px; margin: auto; padding: 3.5rem clamp(1.15rem,5vw,3.5rem) }
+header { border-top: 5px solid #245851; padding: 1.2rem 0 1.1rem }
+header p { margin: 0; color: #355c56 }
+h1, h2 { text-wrap: balance; font-family: "Source Serif 4", Georgia, serif; line-height: 1.18; font-weight: 500 }
+h1 { font-size: clamp(2rem,6vw,3.35rem); margin: .55rem 0 }
+article { border-top: 1px solid #b6c5be; padding: 1.55rem 0 2.25rem }
+h2 { margin: 0 0 1rem; font-size: clamp(1.45rem,3.5vw,1.95rem) }
+h3 { font-size: .9rem; color: #28564e; margin: 1.2rem 0 .35rem }
+ul { margin: 0; padding-left: 1.15rem }
+li { margin: .2rem 0 }
+.aff { color: #485c62 }
+.presentation-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.15rem; margin: .5rem 0; color: #355c56 }
+.presentation-time { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap }
+.presentation-links { display: inline-flex; flex-wrap: wrap; gap: .25rem .85rem }
+.source { color: #245851; text-underline-offset: .15em }
+header .link-note { color: #485c62; font-size: .875rem; margin-top: .35rem }
+.abstract { white-space: pre-line; font: 1.06rem/1.6 Georgia, serif; margin: .35rem 0 }
+@media print { body { background: white } main { max-width: none; padding: 0 } h1, h2, h3 { break-after: avoid } li { break-inside: avoid } .abstract { orphans: 3; widows: 3 } }
+</style>
+</head>
+<body>
+<main>
+<header>
+<p>INFORMS Annual Meeting 2026 · SA01 · 발표 4편</p>
+<h1 lang="en">Auctions and Market Design in the age of AI</h1>
+<p><time datetime="2026-11-01">2026년 11월 1일</time> · 샌프란시스코 현지 시각 (PST)</p>
+<p class="link-note">초록 인쇄 링크는 MiraSmart 로그인이 필요할 수 있습니다.</p>
+</header>
+<article>
+<h2 lang="en">1. Matching with Deteriorating Quality: The Value of Simultaneous Offers</h2>
+<div class="presentation-meta">
+<span class="presentation-time"><time datetime="2026-11-01T08:00:00-08:00">08:00</time>–<time datetime="2026-11-01T08:18:00-08:00">08:18</time></span>
+<span class="presentation-links"><a class="source" href="https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=316">MiraSmart 발표 상세</a> <a class="source" href="https://submissions.mirasmart.com/InformsAnnual2026/ViewSubmissionFile.aspx?sbmID=484&amp;mode=html&amp;validate=false">초록 인쇄</a></span>
+</div>
+<h3>저자 · 소속</h3>
+<ul>
+<li><strong>Angela Kohlenberg</strong> <span class="aff">— University of Michigan, Ann Arbor, MI, United States</span></li>
+<li><strong>Xin Jennifer Chen</strong> <span class="aff">— Stanford University</span></li>
+<li><strong>Itai Ashlagi</strong> <span class="aff">— Stanford University</span></li>
+</ul>
+<h3>초록</h3>
+<p lang="en" class="abstract">Motivated by applications such as deceased-donor organ allocation, we study a stochastic matching model in which strategic, impatient agents receive offers for heterogeneous items whose quality deteriorates over time. Offers are issued according to a priority rule and may be made simultaneously to multiple agents, with the highest-priority accepting agent receiving the match.
+
+We characterize how deterioration and strategic waiting jointly affect match loss. We show that match loss is governed by a single interpretable quantity: the acceptance threshold, which is the first priority position at which an agent accepts a lower-quality item. Strategic waiting raises this threshold, while deterioration multiplies it through a feedback loop in which rejections delay matching, delay reduces quality, and lower quality induces further rejections.
+
+We then study two levers for reducing deterioration-induced match loss: priority rules under which agents lose priority over time and simultaneous offers. The former improves match rates at the cost of departing from fairness-based rules such as first-come-first-served. Simultaneous offers preserve the underlying priority rule and are most effective under fairness-based rules, reducing match loss while matching higher-priority agents. Counterfactual estimates using kidney allocation data support the theoretical results.</p>
+</article>
+<article>
+<h2 lang="en">2. Competition in Pricing Algorithms: Stability, Exploration, and Supracompetitive Outcomes</h2>
+<div class="presentation-meta">
+<span class="presentation-time"><time datetime="2026-11-01T08:18:00-08:00">08:18</time>–<time datetime="2026-11-01T08:36:00-08:00">08:36</time></span>
+<span class="presentation-links"><a class="source" href="https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=317">MiraSmart 발표 상세</a> <a class="source" href="https://submissions.mirasmart.com/InformsAnnual2026/ViewSubmissionFile.aspx?sbmID=485&amp;mode=html&amp;validate=false">초록 인쇄</a></span>
+</div>
+<h3>저자 · 소속</h3>
+<ul>
+<li><strong>Ömer Saritac</strong> <span class="aff">— Singapore Management University, Singapore, Singapore</span></li>
+<li><strong>Meichun Lin</strong> <span class="aff">— Singapore Management University</span></li>
+</ul>
+<h3>초록</h3>
+<p lang="en" class="abstract">Antitrust regulators are increasingly concerned that firms employing advanced reinforcement learning techniques may &quot;learn to collude&quot;. But is complex artificial intelligence, such as Q-learning algorithms or pricing LLMs, necessary to sustain prices above competitive levels? We argue that the barrier to collusion is far lower. We investigate a dynamic setting where firms employ a widely adopted form of a misspecified demand model. Using tools from Stochastic Approximation and Lyapunov Analysis, we analyse this dynamic system. We derive a stability condition, which identifies a tension between the stabilizing force of demand learning and the destabilizing feedback loops induced by misspecification. We provide insights into how this tension may lead to supracompetitive prices that mimic collusion: (i) correlated exploration or common market shocks mask signals related to competition, which cause the market to mimic collusive outcomes without explicit communication between the firms; (ii) asymmetric information and algorithmic speed may allow a fast-reacting firm to exploit bias from omitting competitor prices, strategically inducing its competitor to underestimate price elasticity; (iii) when the stability condition is violated, due to high market coupling or insucient price experimentation, destabilizing feedback loops drive the system toward outcomes where firms misperceive demand as inelastic. Taken together, our study shows that supracompetitive prices can emerge as a statistical artifact of learning under a misspecified model, complementing prior work that attributes such outcomes to more sophisticated forward-looking mechanisms, such as reward-and-punishment schemes. This underscores the need for regulators to scrutinize algorithmic design choices that could inadvertently lead to supracompetitive pricing.</p>
+</article>
+<article>
+<h2 lang="en">3. Beyond One Shot: Contracting for Sequential Trials</h2>
+<div class="presentation-meta">
+<span class="presentation-time"><time datetime="2026-11-01T08:36:00-08:00">08:36</time>–<time datetime="2026-11-01T08:54:00-08:00">08:54</time></span>
+<span class="presentation-links"><a class="source" href="https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=318">MiraSmart 발표 상세</a> <a class="source" href="https://submissions.mirasmart.com/InformsAnnual2026/ViewSubmissionFile.aspx?sbmID=486&amp;mode=html&amp;validate=false">초록 인쇄</a></span>
+</div>
+<h3>저자 · 소속</h3>
+<ul>
+<li><strong>Jiahua Wu</strong> <span class="aff">— Imperial College London, London, United Kingdom</span></li>
+<li><strong>Yanwei Sun</strong> <span class="aff">— Imperial College London</span></li>
+<li><strong>Jibang Wu</strong> <span class="aff">— New York University Shanghai</span></li>
+</ul>
+<h3>초록</h3>
+<p lang="en" class="abstract">We study contract design in a setting where an agent can adaptively choose among several costly actions and resample the same action, while the principal observes only the final reported outcome. Given a contract, the agent&#x27;s best response has a reservation-value structure. Unlike Weitzman&#x27;s classic search problem, however, these reservation values are stage-dependent because the agent&#x27;s willingness to continue depends on how many trials remain. Our main result is that a calibrated debt contract, which pays the agent only for outcomes above a face value set at the highest Weitzman index, nearly solves this dynamic incentive problem. Its payoff loss relative to the second best decays exponentially in the trial cap. In the infinite-trial benchmark, the same contract is exactly optimal: it implements the first-best value and leaves the agent with zero expected rent. We also show that more experimentation opportunities need not benefit either party. Increasing the trial cap can expand the agent&#x27;s hidden continuation opportunities enough that the re-optimized second-best contract may simultaneously lower both the principal&#x27;s and the agent&#x27;s equilibrium payoffs. Finally, we extend the analysis to time-contingent payments, correlated sampling, and multiple agents, where our main insight about the asymptotic optimality of a calibrated debt contract still holds.</p>
+</article>
+<article>
+<h2 lang="en">4. Sponsored Auctions to Steer Conversations</h2>
+<div class="presentation-meta">
+<span class="presentation-time"><time datetime="2026-11-01T08:54:00-08:00">08:54</time>–<time datetime="2026-11-01T09:12:00-08:00">09:12</time></span>
+<span class="presentation-links"><a class="source" href="https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=319">MiraSmart 발표 상세</a> <a class="source" href="https://submissions.mirasmart.com/InformsAnnual2026/ViewSubmissionFile.aspx?sbmID=487&amp;mode=html&amp;validate=false">초록 인쇄</a></span>
+</div>
+<h3>저자 · 소속</h3>
+<ul>
+<li><strong>Giacomo Mantegazza</strong> <span class="aff">— University of Southern California, Los Angeles, CA, United States</span></li>
+<li><strong>Yeganeh Alimohammadi</strong> <span class="aff">— University of Southern California</span></li>
+</ul>
+<h3>초록</h3>
+<p lang="en" class="abstract">AI assistants are beginning to embed sponsored content directly into multi-turn conversations, creating advertising opportunities that differ sharply from traditional sponsored search. In this paper, we develop a framework for studying auction design in conversational environments where user interest evolves over time, platform responses can shape future engagement, and the platform’s information about the user is imperfect. We compare two natural ways to sell attention: prompt-level mechanisms, which adapt advertising choices throughout the conversation, and conversation-level mechanisms, which commit in advance to a stable distribution of exposure. Our analysis highlights the basic tradeoff between flexibility and commitment. When the platform observes the conversational state well and the environment is stable, adaptive prompt-level mechanisms can exploit dynamic information and persuasion more effectively. However, when it is difficult to ascertain users&#x27; interests, frequent switching harms the user experience, or the platform faces uncertainty about how persuasion operates, simpler conversation-level mechanism become attractive. The paper provides a foundation for understanding how auction design should change as advertising moves from search pages into AI-mediated conversations.</p>
+</article>
+</main>
+</body>
+</html>

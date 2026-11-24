@@ -1,0 +1,44 @@
+{
+  "database": "informs_sample",
+  "program_sha256": "d0835f444974b4f5b6d86f4bda173cd356956f84311b584e0c3523ae65792a25",
+  "author_rows": 39,
+  "statuses": {
+    "verified": 31,
+    "unresolved": 3,
+    "candidate": 5
+  },
+  "sessions": {
+    "SA01": {
+      "verified": 9,
+      "unresolved": 1
+    },
+    "SA15": {
+      "verified": 12,
+      "unresolved": 2,
+      "candidate": 2
+    },
+    "SA36": {
+      "verified": 10,
+      "candidate": 3
+    }
+  },
+  "verified_researchers": 30,
+  "affiliations": 44,
+  "works": 536,
+  "changed_rows": {
+    "researcher": 6,
+    "orcid_snapshot": 6,
+    "orcid_sync_run": 6,
+    "orcid_affiliation": 7,
+    "orcid_work": 8,
+    "author_orcid_match": 12
+  },
+  "replay_changes": {
+    "researcher": 0,
+    "orcid_snapshot": 0,
+    "orcid_sync_run": 0,
+    "orcid_affiliation": 0,
+    "orcid_work": 0,
+    "author_orcid_match": 0
+  }
+}

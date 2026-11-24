@@ -1,0 +1,52 @@
+{
+  "program_sha256": "d0835f444974b4f5b6d86f4bda173cd356956f84311b584e0c3523ae65792a25",
+  "rule_sha256": "675dc0265a43efacd916d81006b50616306b697e4680021a954f598ca43b262e",
+  "pilot": {
+    "rows": 39,
+    "proposals": 4,
+    "confirmed_references": 31,
+    "agreement": 4,
+    "wrong_id": 0,
+    "unjudged_proposals": 0,
+    "abstentions": 35,
+    "manual_only": 27,
+    "unknown_reference": 8,
+    "judged_precision": 1.0,
+    "auto_proposal_rate": 0.10256410256410256,
+    "agreed_auto_link_rate": 0.10256410256410256,
+    "reviewed_link_rate": 0.7948717948717948,
+    "recall_on_confirmed": 0.12903225806451613,
+    "sessions": 3,
+    "searches": 90,
+    "failed_searches": 0,
+    "reference_statuses": {
+      "verified": 31,
+      "unresolved": 3,
+      "candidate": 5
+    }
+  },
+  "holdout": {
+    "rows": 29,
+    "proposals": 9,
+    "confirmed_references": 26,
+    "agreement": 9,
+    "wrong_id": 0,
+    "unjudged_proposals": 0,
+    "abstentions": 20,
+    "manual_only": 17,
+    "unknown_reference": 3,
+    "judged_precision": 1.0,
+    "auto_proposal_rate": 0.3103448275862069,
+    "agreed_auto_link_rate": 0.3103448275862069,
+    "reviewed_link_rate": 0.896551724137931,
+    "recall_on_confirmed": 0.34615384615384615,
+    "sessions": 12,
+    "searches": 67,
+    "failed_searches": 0,
+    "reference_statuses": {
+      "verified": 26,
+      "candidate": 1,
+      "unresolved": 2
+    }
+  }
+}
