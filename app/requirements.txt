@@ -1,0 +1,2 @@
+# Streamlit Community Cloud installs from this file because it sits beside the entrypoint, app/dashboard.py.
+-r ../requirements-dashboard.txt

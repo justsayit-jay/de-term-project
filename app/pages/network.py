@@ -34,6 +34,7 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from app.agent import api_key, verified_orcids  # noqa: E402
+from app.hosted import own_database  # noqa: E402
 from app.program import MENTIONS, closest, embeddings, spread  # noqa: E402
 from app.views import INK, card, chain, diagram, people_and_links, show, symbol, work  # noqa: E402
 from scripts.build_abstract_embeddings import MODEL  # noqa: E402
@@ -295,6 +296,7 @@ def track_network(query, listed, people, links, track, ink):
 def main():
     st.set_page_config(page_title="INFORMS 2026 · Co-author network", layout="wide")
     ink = INK[st.context.theme.type or "light"]
+    own_database()
     try:
         conn = psycopg.connect(database_url(), autocommit=True, connect_timeout=5,
                                options="-c default_transaction_read_only=on")

@@ -17,6 +17,7 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from app.hosted import own_database  # noqa: E402
 from src.informs_program.__main__ import database_url  # noqa: E402
 
 # Mark and label colors for Streamlit's light and dark themes.
@@ -205,6 +206,7 @@ def panel(title, sql, frame, figure=None, caption=None):
 def main():
     st.set_page_config(page_title="INFORMS 2026 · Pipeline dashboard", layout="wide")
     ink = INK[st.context.theme.type or "light"]
+    own_database()
     try:
         conn = psycopg.connect(database_url(), autocommit=True, connect_timeout=5,
                                options="-c default_transaction_read_only=on")

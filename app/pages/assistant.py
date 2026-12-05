@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from app.agent import CALLS, KEY_FILE, MODEL, api_key, verified_orcids  # noqa: E402
+from app.hosted import own_database  # noqa: E402
 from app.program import MENTIONS  # noqa: E402
 from app.views import INK, people_and_links, show, work  # noqa: E402
 from src.informs_program.__main__ import database_url  # noqa: E402
@@ -42,6 +43,7 @@ def main():
                 f"`{KEY_FILE.relative_to(ROOT).as_posix()}` (that folder is not committed).")
         st.stop()
     request = st.chat_input("Ask about talks, people or the schedule") or st.session_state.pop("ask", None)
+    own_database()
     try:
         conn = psycopg.connect(database_url(), autocommit=True, connect_timeout=5,
                                options="-c default_transaction_read_only=on")
