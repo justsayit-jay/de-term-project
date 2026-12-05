@@ -1,0 +1,733 @@
+{
+  "sql": "sql/recommend_interests.sql",
+  "sql_sha256": "e1bb6b3d858e84785112ebf3a955dcd2be4bd3f1ca922e716ad385045ae1de4b",
+  "profiles": [
+    {
+      "input": "manufacturing",
+      "parameters": {
+        "topics": [
+          "manufacturing"
+        ],
+        "patterns": [
+          "(?<![[:alnum:]_])(?:manufacturing|제조|제조업)(?![[:alnum:]_])"
+        ],
+        "excluded_author_keys": []
+      },
+      "interests": [
+        "manufacturing"
+      ],
+      "snapshot_sha256": "d0835f444974b4f5b6d86f4bda173cd356956f84311b584e0c3523ae65792a25",
+      "eligible_sessions": 1067,
+      "eligible_researchers": 12209,
+      "session_candidates": 120,
+      "researcher_candidates": 495,
+      "sessions": [
+        {
+          "rank": 1,
+          "session": {
+            "source_ordinal": 424,
+            "code": "MA68",
+            "title": "Manufacturing Analytics",
+            "room": "Marriott Marquis-Sierra C (5th Floor)",
+            "starts_at": "2026-11-02T08:00",
+            "ends_at": "2026-11-02T09:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 4,
+          "eligible_presentations": 4,
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 424,
+              "presentation_order": 1,
+              "put_code": null,
+              "field": "title",
+              "title": "Manufacturing 4.0: Temporal anomaly detection of manufacturing devices",
+              "excerpt": "Manufacturing 4.0: Temporal anomaly detection of manufacturing devices",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3577",
+              "matched_text": "Manufacturing",
+              "match_start": 0
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "session": {
+            "source_ordinal": 783,
+            "code": "TB20",
+            "title": "Data-driven Methods for Complex Data Modeling, Monitoring and Analysis in Advanced Manufacturing Systems",
+            "room": "Moscone South-158 (Upper Mezz)",
+            "starts_at": "2026-11-03T11:00",
+            "ends_at": "2026-11-03T12:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 4,
+          "eligible_presentations": 4,
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 783,
+              "presentation_order": 3,
+              "put_code": null,
+              "field": "title",
+              "title": "Data-Agent: Agentic AI for Autonomous Time-Series Data Curation for Multi-Agent System in Advanced Manufacturing",
+              "excerpt": "Data-Agent: Agentic AI for Autonomous Time-Series Data Curation for Multi-Agent System in Advanced Manufacturing",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1799",
+              "matched_text": "Manufacturing",
+              "match_start": 99
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "session": {
+            "source_ordinal": 1020,
+            "code": "WA15",
+            "title": "Inventory and Manufacturing Analytics",
+            "room": "Moscone South-153 (Upper Mezz)",
+            "starts_at": "2026-11-04T08:00",
+            "ends_at": "2026-11-04T09:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 4,
+          "eligible_presentations": 5,
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 1020,
+              "presentation_order": 4,
+              "put_code": null,
+              "field": "title",
+              "title": "Integrated Resource Planning for Software-Defined Manufacturing Systems",
+              "excerpt": "Integrated Resource Planning for Software-Defined Manufacturing Systems",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5162",
+              "matched_text": "Manufacturing",
+              "match_start": 50
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "session": {
+            "source_ordinal": 661,
+            "code": "ME27",
+            "title": "Reliability and Machine Learning in Manufacturing",
+            "room": "Moscone South-205 (Level 2)",
+            "starts_at": "2026-11-02T16:15",
+            "ends_at": "2026-11-02T17:30",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 3,
+          "eligible_presentations": 4,
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 661,
+              "presentation_order": 3,
+              "put_code": null,
+              "field": "title",
+              "title": "Data-driven Adaptive Modeling, Monitoring, and Control for Complex Processes in Advanced Manufacturing Systems",
+              "excerpt": "Data-driven Adaptive Modeling, Monitoring, and Control for Complex Processes in Advanced Manufacturing Systems",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=4064",
+              "matched_text": "Manufacturing",
+              "match_start": 89
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "session": {
+            "source_ordinal": 710,
+            "code": "TA06",
+            "title": "Applications of AI/LLMs in Operations Management",
+            "room": "Moscone South-74 (Lower Mezz)",
+            "starts_at": "2026-11-03T08:00",
+            "ends_at": "2026-11-03T09:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 3,
+          "eligible_presentations": 4,
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 710,
+              "presentation_order": 2,
+              "put_code": null,
+              "field": "title",
+              "title": "Bridging Simulation and Reality in Manufacturing Systems with LLM-Assisted Diagnostics",
+              "excerpt": "Bridging Simulation and Reality in Manufacturing Systems with LLM-Assisted Diagnostics",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=2663",
+              "matched_text": "Manufacturing",
+              "match_start": 35
+            }
+          ]
+        }
+      ],
+      "researchers": [
+        {
+          "rank": 1,
+          "author_key": "program:980b14a171556faf417b68a6e260928f5dc2ce0e737f96603b638d983d8fd239",
+          "name": "Kan Fang",
+          "affiliation": "Tianjin University",
+          "orcid_id": null,
+          "session": {
+            "source_ordinal": 799,
+            "code": "TB36",
+            "title": "Integer Programming for Production and Project Scheduling",
+            "room": "Moscone South-214 (Level 2)",
+            "starts_at": "2026-11-03T11:00",
+            "ends_at": "2026-11-03T12:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "Exact Methods for Integrated No-Wait Batch Scheduling in Three-Stage Exchangeable-Chamber Additive Manufacturing Systems",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5540",
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 799,
+              "presentation_order": 1,
+              "put_code": null,
+              "field": "title",
+              "title": "Exact Methods for Integrated No-Wait Batch Scheduling in Three-Stage Exchangeable-Chamber Additive Manufacturing Systems",
+              "excerpt": "Exact Methods for Integrated No-Wait Batch Scheduling in Three-Stage Exchangeable-Chamber Additive Manufacturing Systems",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5540",
+              "matched_text": "Manufacturing",
+              "match_start": 99
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "author_key": "0000-0002-4372-1866",
+          "name": "Haekwon Adrian Matias Chung Baek",
+          "affiliation": "Georgia Institute of Technology",
+          "orcid_id": "0000-0002-4372-1866",
+          "session": {
+            "source_ordinal": 26,
+            "code": "SA15",
+            "title": "AI for Forecasting, Manufacturing, and Supply Chaings",
+            "room": "Moscone South-153 (Upper Mezz)",
+            "starts_at": "2026-11-01T08:00",
+            "ends_at": "2026-11-01T09:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5106",
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 26,
+              "presentation_order": 4,
+              "put_code": null,
+              "field": "title",
+              "title": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+              "excerpt": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5106",
+              "matched_text": "Manufacturing",
+              "match_start": 102
+            },
+            {
+              "topic": "manufacturing",
+              "kind": "orcid_work",
+              "session_ordinal": null,
+              "presentation_order": null,
+              "put_code": 126437788,
+              "field": "title",
+              "title": "In situ monitoring-based feature extraction for metal additive manufacturing products warpage prediction",
+              "excerpt": "In situ monitoring-based feature extraction for metal additive manufacturing products warpage prediction",
+              "url": "https://doi.org/10.12989/sss.2022.29.6.767",
+              "matched_text": "manufacturing",
+              "match_start": 63
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "author_key": "0000-0003-4429-2191",
+          "name": "Namhun Kim",
+          "affiliation": "UNIST",
+          "orcid_id": "0000-0003-4429-2191",
+          "session": {
+            "source_ordinal": 26,
+            "code": "SA15",
+            "title": "AI for Forecasting, Manufacturing, and Supply Chaings",
+            "room": "Moscone South-153 (Upper Mezz)",
+            "starts_at": "2026-11-01T08:00",
+            "ends_at": "2026-11-01T09:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5106",
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 26,
+              "presentation_order": 4,
+              "put_code": null,
+              "field": "title",
+              "title": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+              "excerpt": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5106",
+              "matched_text": "Manufacturing",
+              "match_start": 102
+            },
+            {
+              "topic": "manufacturing",
+              "kind": "orcid_work",
+              "session_ordinal": null,
+              "presentation_order": null,
+              "put_code": 55432170,
+              "field": "title",
+              "title": "Sequence Based Optimization of Manufacturing Complexity in a Mixed Model Assembly Line",
+              "excerpt": "Sequence Based Optimization of Manufacturing Complexity in a Mixed Model Assembly Line",
+              "url": "https://doi.org/10.1109/access.2019.2897735",
+              "matched_text": "Manufacturing",
+              "match_start": 31
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "author_key": "0009-0000-9670-4667",
+          "name": "Taehwan Kim",
+          "affiliation": "UNIST, Ulsan, Korea, Republic of",
+          "orcid_id": "0009-0000-9670-4667",
+          "session": {
+            "source_ordinal": 26,
+            "code": "SA15",
+            "title": "AI for Forecasting, Manufacturing, and Supply Chaings",
+            "room": "Moscone South-153 (Upper Mezz)",
+            "starts_at": "2026-11-01T08:00",
+            "ends_at": "2026-11-01T09:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5106",
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 26,
+              "presentation_order": 4,
+              "put_code": null,
+              "field": "title",
+              "title": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+              "excerpt": "EMAR: A Dual-Efficient Multimodal Action Recognition Framework for Human-Robot Collaboration in Smart Manufacturing",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5106",
+              "matched_text": "Manufacturing",
+              "match_start": 102
+            },
+            {
+              "topic": "manufacturing",
+              "kind": "orcid_work",
+              "session_ordinal": null,
+              "presentation_order": null,
+              "put_code": 234085205,
+              "field": "title",
+              "title": "A computationally and data-efficient multimodal action recognition framework for scalable mobile robot-based human-robot collaboration in manufacturing systems",
+              "excerpt": "A computationally and data-efficient multimodal action recognition framework for scalable mobile robot-based human-robot collaboration in manufacturing systems",
+              "url": "https://doi.org/10.1007/s00170-026-19388-5",
+              "matched_text": "manufacturing",
+              "match_start": 138
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "author_key": "program:9fae78295f41dca1cca0fe60afd625e6f9f52863d35743b4fab9f81adb2d696b",
+          "name": "Abhishek Hanchate",
+          "affiliation": "Industrial and Systems Engineering, Texas A&M University, College Station, TX, United States",
+          "orcid_id": null,
+          "session": {
+            "source_ordinal": 724,
+            "code": "TA24",
+            "title": "Reliable Learning for Cyber-Physical Systems",
+            "room": "Moscone South-202 (Level 2)",
+            "starts_at": "2026-11-03T08:00",
+            "ends_at": "2026-11-03T09:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "Cyber-Physical Intelligence for Explainable, Resilient Manufacturing",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3850",
+          "evidence": [
+            {
+              "topic": "manufacturing",
+              "kind": "presentation",
+              "session_ordinal": 724,
+              "presentation_order": 1,
+              "put_code": null,
+              "field": "title",
+              "title": "Cyber-Physical Intelligence for Explainable, Resilient Manufacturing",
+              "excerpt": "Cyber-Physical Intelligence for Explainable, Resilient Manufacturing",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3850",
+              "matched_text": "Manufacturing",
+              "match_start": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "input": "scheduling",
+      "parameters": {
+        "topics": [
+          "scheduling"
+        ],
+        "patterns": [
+          "(?<![[:alnum:]_])(?:scheduling|스케줄링|일정계획|일정[-[:space:]‐‑–]+계획)(?![[:alnum:]_])"
+        ],
+        "excluded_author_keys": []
+      },
+      "interests": [
+        "scheduling"
+      ],
+      "snapshot_sha256": "d0835f444974b4f5b6d86f4bda173cd356956f84311b584e0c3523ae65792a25",
+      "eligible_sessions": 1067,
+      "eligible_researchers": 12209,
+      "session_candidates": 199,
+      "researcher_candidates": 684,
+      "sessions": [
+        {
+          "rank": 1,
+          "session": {
+            "source_ordinal": 840,
+            "code": "TC15",
+            "title": "Workforce Assignment and Scheduling",
+            "room": "Moscone South-153 (Upper Mezz)",
+            "starts_at": "2026-11-03T13:15",
+            "ends_at": "2026-11-03T14:30",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 6,
+          "eligible_presentations": 6,
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 840,
+              "presentation_order": 1,
+              "put_code": null,
+              "field": "title",
+              "title": "MIP-based Rolling-Horizon Approach for Berth Scheduling Problem with Maintenance and Vessel Shifting",
+              "excerpt": "MIP-based Rolling-Horizon Approach for Berth Scheduling Problem with Maintenance and Vessel Shifting",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5082",
+              "matched_text": "Scheduling",
+              "match_start": 45
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "session": {
+            "source_ordinal": 235,
+            "code": "SD15",
+            "title": "Learning-Based, Agile, and Adaptive Scheduling",
+            "room": "Moscone South-153 (Upper Mezz)",
+            "starts_at": "2026-11-01T14:45",
+            "ends_at": "2026-11-01T16:00",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 3,
+          "eligible_presentations": 3,
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 235,
+              "presentation_order": 1,
+              "put_code": null,
+              "field": "title",
+              "title": "Multi-Service Scheduling for Intelligent Manufacturing Service Platforms under Personalized Customization Considering Data Security Using Gray Wolf-Firefly-Bat Hybrid Algorithm",
+              "excerpt": "Multi-Service Scheduling for Intelligent Manufacturing Service Platforms under Personalized Customization Considering Data Security Using Gray Wolf-Firefly-Bat Hybrid Algorithm",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5111",
+              "matched_text": "Scheduling",
+              "match_start": 14
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "session": {
+            "source_ordinal": 1070,
+            "code": "WB11",
+            "title": "Operations Research for Hospital Logistics",
+            "room": "Moscone South-104 (South Lobby)",
+            "starts_at": "2026-11-04T09:30",
+            "ends_at": "2026-11-04T10:45",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 3,
+          "eligible_presentations": 3,
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 1070,
+              "presentation_order": 3,
+              "put_code": null,
+              "field": "title",
+              "title": "Optimizing Multidisciplinary Care: Offline Vs. Online Scheduling Approaches",
+              "excerpt": "Optimizing Multidisciplinary Care: Offline Vs. Online Scheduling Approaches",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3513",
+              "matched_text": "Scheduling",
+              "match_start": 54
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "session": {
+            "source_ordinal": 521,
+            "code": "MC23",
+            "title": "Optimization for Complex Operational Systems",
+            "room": "Moscone South-201 (Level 2)",
+            "starts_at": "2026-11-02T13:15",
+            "ends_at": "2026-11-02T14:30",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 2,
+          "eligible_presentations": 2,
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 521,
+              "presentation_order": 2,
+              "put_code": null,
+              "field": "title",
+              "title": "Rural School Bus Routing and Scheduling",
+              "excerpt": "Rural School Bus Routing and Scheduling",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3863",
+              "matched_text": "Scheduling",
+              "match_start": 29
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "session": {
+            "source_ordinal": 685,
+            "code": "ME51",
+            "title": "Markov Lecture",
+            "room": "Moscone South-314 (Level 3)",
+            "starts_at": "2026-11-02T16:15",
+            "ends_at": "2026-11-02T17:30",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "matching_presentations": 1,
+          "eligible_presentations": 1,
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 685,
+              "presentation_order": 1,
+              "put_code": null,
+              "field": "title",
+              "title": "Markov Lecture: The Joys of Stochastic Scheduling",
+              "excerpt": "Markov Lecture: The Joys of Stochastic Scheduling",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=531",
+              "matched_text": "Scheduling",
+              "match_start": 39
+            }
+          ]
+        }
+      ],
+      "researchers": [
+        {
+          "rank": 1,
+          "author_key": "program:980b14a171556faf417b68a6e260928f5dc2ce0e737f96603b638d983d8fd239",
+          "name": "Kan Fang",
+          "affiliation": "Tianjin University",
+          "orcid_id": null,
+          "session": {
+            "source_ordinal": 799,
+            "code": "TB36",
+            "title": "Integer Programming for Production and Project Scheduling",
+            "room": "Moscone South-214 (Level 2)",
+            "starts_at": "2026-11-03T11:00",
+            "ends_at": "2026-11-03T12:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "Exact Methods for Integrated No-Wait Batch Scheduling in Three-Stage Exchangeable-Chamber Additive Manufacturing Systems",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5540",
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 799,
+              "presentation_order": 1,
+              "put_code": null,
+              "field": "title",
+              "title": "Exact Methods for Integrated No-Wait Batch Scheduling in Three-Stage Exchangeable-Chamber Additive Manufacturing Systems",
+              "excerpt": "Exact Methods for Integrated No-Wait Batch Scheduling in Three-Stage Exchangeable-Chamber Additive Manufacturing Systems",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=5540",
+              "matched_text": "Scheduling",
+              "match_start": 43
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "author_key": "program:238a0e74ecd3daad7519b0125ded11f1bfaebb49c98be1985a1d920d202f4ad8",
+          "name": "Karel Devriesere",
+          "affiliation": "Ghent University",
+          "orcid_id": null,
+          "session": {
+            "source_ordinal": 677,
+            "code": "ME43",
+            "title": "SpORts III",
+            "room": "Moscone South-305 (Level 3)",
+            "starts_at": "2026-11-02T16:15",
+            "ends_at": "2026-11-02T17:30",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "Metaheuristic neighborhood structures for incomplete round-robin scheduling",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1528",
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 677,
+              "presentation_order": 1,
+              "put_code": null,
+              "field": "title",
+              "title": "Metaheuristic neighborhood structures for incomplete round-robin scheduling",
+              "excerpt": "Metaheuristic neighborhood structures for incomplete round-robin scheduling",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=1528",
+              "matched_text": "scheduling",
+              "match_start": 65
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "author_key": "program:8c3ea638aff52f5219c1846a82c3f7a793b6c1e1b20942a7d460faf41d27821f",
+          "name": "Vikrant Vaze",
+          "affiliation": "Dartmouth College",
+          "orcid_id": null,
+          "session": {
+            "source_ordinal": 521,
+            "code": "MC23",
+            "title": "Optimization for Complex Operational Systems",
+            "room": "Moscone South-201 (Level 2)",
+            "starts_at": "2026-11-02T13:15",
+            "ends_at": "2026-11-02T14:30",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "Rural School Bus Routing and Scheduling",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3863",
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 521,
+              "presentation_order": 2,
+              "put_code": null,
+              "field": "title",
+              "title": "Rural School Bus Routing and Scheduling",
+              "excerpt": "Rural School Bus Routing and Scheduling",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3863",
+              "matched_text": "Scheduling",
+              "match_start": 29
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "author_key": "program:024866972229eedd630ea0826b2a5211c5a0948dff4ac93ee7eb0b0b359aee64",
+          "name": "Abhijit Gosavi",
+          "affiliation": "Missouri University of Science and Technology",
+          "orcid_id": null,
+          "session": {
+            "source_ordinal": 442,
+            "code": "MB15",
+            "title": "Fairness, Equity, and Resource Allocation in Public-Service Operations",
+            "room": "Moscone South-153 (Upper Mezz)",
+            "starts_at": "2026-11-02T11:00",
+            "ends_at": "2026-11-02T12:15",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "A GENETIC ALGORITHM APPROACH TO NURSE SCHEDULING WITH FAIRNESS AND WELLBEING",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=6342",
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 442,
+              "presentation_order": 5,
+              "put_code": null,
+              "field": "title",
+              "title": "A GENETIC ALGORITHM APPROACH TO NURSE SCHEDULING WITH FAIRNESS AND WELLBEING",
+              "excerpt": "A GENETIC ALGORITHM APPROACH TO NURSE SCHEDULING WITH FAIRNESS AND WELLBEING",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=6342",
+              "matched_text": "SCHEDULING",
+              "match_start": 38
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "author_key": "program:8fef4d1dce8f4048490201cbdf9c0f219edb49308a6ceed20b3fa17349944818",
+          "name": "Abhishrut Sinha",
+          "affiliation": "State University of New York, Binghamton, Binghamton, NY, United States",
+          "orcid_id": null,
+          "session": {
+            "source_ordinal": 174,
+            "code": "SC24",
+            "title": "Emergency, Relief, and Routing Under Uncertainty",
+            "room": "Moscone South-202 (Level 2)",
+            "starts_at": "2026-11-01T13:15",
+            "ends_at": "2026-11-01T14:30",
+            "timezone": "America/Los_Angeles",
+            "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/EventsAAG.aspx"
+          },
+          "program_title": "A Two-Stage Robust Optimization Approach for Relief-based Anesthesiologist Scheduling",
+          "program_url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3888",
+          "evidence": [
+            {
+              "topic": "scheduling",
+              "kind": "presentation",
+              "session_ordinal": 174,
+              "presentation_order": 3,
+              "put_code": null,
+              "field": "title",
+              "title": "A Two-Stage Robust Optimization Approach for Relief-based Anesthesiologist Scheduling",
+              "excerpt": "A Two-Stage Robust Optimization Approach for Relief-based Anesthesiologist Scheduling",
+              "url": "https://submissions.mirasmart.com/InformsAnnual2026/Itinerary/PresentationDetail.aspx?evdid=3888",
+              "matched_text": "Scheduling",
+              "match_start": 75
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

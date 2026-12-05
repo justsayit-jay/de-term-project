@@ -2,6 +2,8 @@
 __pycache__/
 *.pyc
 .local/
+/.streamlit/secrets.toml
+/.env
 
 # Internal handoff and working notes
 /docs/handoff.md

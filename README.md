@@ -1,6 +1,8 @@
 # Academic Conference Assistant · INFORMS 2026
 
-INFORMS 2026 프로그램과 MiraSmart 발표 상세, ORCID 저자 검토 결과를 PostgreSQL에서 조회할 수 있다. 저장소에는 완성된 DB 백업과 원본부터 다시 적재하는 데 필요한 데이터·코드가 함께 들어 있다.
+Explore the INFORMS 2026 conference program, MiraSmart presentation details, and reviewed ORCID links in PostgreSQL. The repository includes a restorable database and the source data and code needed to rebuild it.
+
+To share a browser link with other attendees, follow the [Streamlit Community Cloud and Neon deployment guide](docs/deployment.md).
 
 ## 클론 후 전체 DB 복원하기
 
