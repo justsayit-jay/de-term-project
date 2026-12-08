@@ -1,0 +1,214 @@
+{
+  "program_sha256": "d0835f444974b4f5b6d86f4bda173cd356956f84311b584e0c3523ae65792a25",
+  "keywords_by": {
+    "model": "claude-haiku-5-5",
+    "on": "2026-12-08"
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "profiles": 10,
+  "top": 5,
+  "keyword_seeds": 12,
+  "precision": {
+    "keyword": 0.34,
+    "abstract": 0.48
+  },
+  "base_rate": 0.038,
+  "by_profile": [
+    {
+      "label": "hospital-operations",
+      "keywords": [
+        "operating room scheduling",
+        "nurse scheduling",
+        "patient flow",
+        "emergency department waiting time",
+        "hospital operations",
+        "healthcare scheduling",
+        "surgical scheduling",
+        "emergency department throughput"
+      ],
+      "relevant_tracks": [
+        "health"
+      ],
+      "base_rate": 0.072,
+      "keyword": 0.4,
+      "abstract": 0.6
+    },
+    {
+      "label": "pricing",
+      "keywords": [
+        "dynamic pricing",
+        "revenue management",
+        "airline revenue management",
+        "hotel revenue management",
+        "online retail pricing",
+        "customer choice model",
+        "assortment optimization",
+        "assortment planning"
+      ],
+      "relevant_tracks": [
+        "revenue management"
+      ],
+      "base_rate": 0.048,
+      "keyword": 0.6,
+      "abstract": 0.8
+    },
+    {
+      "label": "power-systems",
+      "keywords": [
+        "power grid operations",
+        "electricity markets",
+        "renewable energy variability",
+        "energy storage",
+        "unit commitment",
+        "generator scheduling",
+        "stochastic optimization power systems",
+        "renewable integration"
+      ],
+      "relevant_tracks": [
+        "electricity",
+        "energy"
+      ],
+      "base_rate": 0.047,
+      "keyword": 0.2,
+      "abstract": 0.6
+    },
+    {
+      "label": "urban-mobility",
+      "keywords": [
+        "vehicle routing problem",
+        "last-mile delivery",
+        "ride-hailing",
+        "shared mobility",
+        "ridesharing",
+        "electric vehicle fleet charging",
+        "electric vehicle routing",
+        "charging station scheduling"
+      ],
+      "relevant_tracks": [
+        "tsl",
+        "urban transportation",
+        "intelligent transportation",
+        "freight",
+        "logistics"
+      ],
+      "base_rate": 0.044,
+      "keyword": 0.4,
+      "abstract": 0.2
+    },
+    {
+      "label": "integer-programming",
+      "keywords": [
+        "mixed-integer programming",
+        "branch and bound",
+        "cutting planes",
+        "decomposition methods",
+        "large-scale combinatorial optimization",
+        "Benders decomposition",
+        "Dantzig-Wolfe decomposition",
+        "integer programming algorithms"
+      ],
+      "relevant_tracks": [
+        "integer and discrete",
+        "computational optimization"
+      ],
+      "base_rate": 0.027,
+      "keyword": 0.2,
+      "abstract": 0.2
+    },
+    {
+      "label": "decisions-under-uncertainty",
+      "keywords": [
+        "distributionally robust optimization",
+        "robust optimization",
+        "stochastic programming",
+        "chance constraints",
+        "decision making under uncertainty",
+        "two-stage stochastic programming",
+        "ambiguity set",
+        "uncertainty set"
+      ],
+      "relevant_tracks": [
+        "optimization under uncertainty"
+      ],
+      "base_rate": 0.027,
+      "keyword": 0.6,
+      "abstract": 0.6
+    },
+    {
+      "label": "market-design",
+      "keywords": [
+        "auction design",
+        "matching markets",
+        "mechanism design",
+        "school choice",
+        "kidney exchange",
+        "online advertising auctions",
+        "market design",
+        "stable matching"
+      ],
+      "relevant_tracks": [
+        "auctions and market design"
+      ],
+      "base_rate": 0.019,
+      "keyword": 0.4,
+      "abstract": 0.6
+    },
+    {
+      "label": "supply-chain",
+      "keywords": [
+        "inventory management",
+        "supply chain resilience",
+        "multi-sourcing",
+        "multiple suppliers",
+        "supply disruption",
+        "bullwhip effect",
+        "dual sourcing",
+        "supply chain risk"
+      ],
+      "relevant_tracks": [
+        "supply chain"
+      ],
+      "base_rate": 0.024,
+      "keyword": 0.0,
+      "abstract": 0.0
+    },
+    {
+      "label": "queueing",
+      "keywords": [
+        "queueing theory",
+        "stochastic networks",
+        "heavy-traffic analysis",
+        "load balancing",
+        "server farms",
+        "job scheduling",
+        "scheduling queueing systems",
+        "diffusion approximation"
+      ],
+      "relevant_tracks": [
+        "applied probability"
+      ],
+      "base_rate": 0.032,
+      "keyword": 0.4,
+      "abstract": 0.4
+    },
+    {
+      "label": "reliability",
+      "keywords": [
+        "degradation modeling",
+        "predictive maintenance",
+        "statistical process monitoring",
+        "design of experiments",
+        "reliability engineering",
+        "quality engineering",
+        "remaining useful life",
+        "control charts"
+      ],
+      "relevant_tracks": [
+        "quality, statistics and reliability"
+      ],
+      "base_rate": 0.04,
+      "keyword": 0.2,
+      "abstract": 0.8
+    }
+  ]
+}

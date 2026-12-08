@@ -1,0 +1,101 @@
+﻿profile,method,rank,presentation_id,similarity,relevant,title,session_code,track
+hospital-operations,keyword,1,2027,,False,A GENETIC ALGORITHM APPROACH TO NURSE SCHEDULING WITH FAIRNESS AND WELLBEING,MB15,Public Sector OR
+hospital-operations,keyword,2,1239,,False,Operations-informed probabilistic forecasting of emergency department wait times,SD46,Revenue Management Section
+hospital-operations,keyword,3,4666,,True,Last in Line: Implicit Racial Bias in Healthcare Scheduling Delays,WA18,Healthcare
+hospital-operations,keyword,4,183,,True,An Uncertainty-aware Framework for Reducing Operating Room Overtime through Stochastic Optimization and Machine Learning-based Surgery duration Predictions,SA12,Health Applications Society
+hospital-operations,keyword,5,2110,,False,A Data-Driven Two-Stage Wasserstein Distributionally Robust Optimization Model for Interventional Radiology Surgery Scheduling,MB36,Optimization Under Uncertainty
+hospital-operations,abstract,1,2110,0.843,False,A Data-Driven Two-Stage Wasserstein Distributionally Robust Optimization Model for Interventional Radiology Surgery Scheduling,MB36,Optimization Under Uncertainty
+hospital-operations,abstract,2,183,0.84,True,An Uncertainty-aware Framework for Reducing Operating Room Overtime through Stochastic Optimization and Machine Learning-based Surgery duration Predictions,SA12,Health Applications Society
+hospital-operations,abstract,3,3235,0.836,True,Controlling Delay Cascades in Operating Rooms Through Variance-Aware Buffer Placement,TA09,MSOM: Healthcare
+hospital-operations,abstract,4,11,0.814,True,Decision-driven Learning in Master Surgical Scheduling,SA09,Manufacturing and Service Operations: Healthcare
+hospital-operations,abstract,5,2994,0.813,False,Data-Rich Planning and Scheduling of Operating Rooms Using Surgery Duration Prediction,ME21,Decision Analysis Society
+pricing,keyword,1,809,,False,Solving Assortment Optimization with First-Order Methods and Neural Networks: A Computational Framework and Public Benchmark,SC14,Manufacturing and Service Operations Management (MSOM)
+pricing,keyword,2,4188,,False,Educational Timetabling with Unconstrained Demand Forecasting,TD35,Machine Learning
+pricing,keyword,3,589,,True,Joint Assortment Planning and Inventory Control under General Choice Models,SB43,Revenue Management
+pricing,keyword,4,598,,True,Dynamic Assortment Planning under Markov Chain Choice Model: Facing Impatient Customers,SB45,Revenue Management Section
+pricing,keyword,5,1849,,True,Balancing Sales and Ad Revenue with Click-Based Consideration Set Model: Choice Modeling and Assortment Optimization,MA44,Revenue Management Section
+pricing,abstract,1,598,0.833,True,Dynamic Assortment Planning under Markov Chain Choice Model: Facing Impatient Customers,SB45,Revenue Management Section
+pricing,abstract,2,589,0.814,True,Joint Assortment Planning and Inventory Control under General Choice Models,SB43,Revenue Management
+pricing,abstract,3,2930,0.779,False,Pricing and Demand Learning in Queueing Systems,ME03,MSOM: Service Operations
+pricing,abstract,4,1236,0.774,True,Designing Strategic Buying Agents,SD45,Revenue Management Section
+pricing,abstract,5,2150,0.771,True,Dynamic Reward Collection with Reusable Resources,MB45,Revenue Management Section
+power-systems,keyword,1,1827,,False,Toward AI-Enabled Unit Commitment: Lessons from EPRI's AI-ccelerating UC competition,MA40,Data Mining Society
+power-systems,keyword,2,2056,,False,Rethinking Quantum Supremacy: Hybrid Quantum-Classical Methods for Power Systems Optimization,MB23,Job Market Showcase
+power-systems,keyword,3,53,,False,Nested Decomposition for Scalable Stochastic Hydrothermal Unit Commitment,nan,
+power-systems,keyword,4,3431,,True,Shortage Pricing for Energy Storage State-of-Charge Management in Real-Time Markets,TA57,ENRE: Electricity
+power-systems,keyword,5,2803,,False,Pricing Discrete and Nonlinear Markets With Semidefinite Relaxations,MD44,Revenue Management Section
+power-systems,abstract,1,2528,0.803,True,Chance-Constrained Optimization of Energy Storage Capacity for Electric Process Heating,MC57,ENRE: Electricity
+power-systems,abstract,2,1756,0.775,False,Modeling price formation and resource adequacy uncertainty in power system planning models with improved battery storage representation,MA23,Job Market Showcase
+power-systems,abstract,3,2194,0.774,True,Do power markets provide the right investment incentives? Enabling detailed experiments with a new scalable decomposition algorithm for stochastic equilibrium problems,MB57,ENRE: Electricity
+power-systems,abstract,4,5044,0.773,True,Day-Ahead Offering for Virtual Power Plants: A Stochastic Linear Programming Reformulation and Projected Subgradient Method,WB57,Electricity
+power-systems,abstract,5,1487,0.773,False,Uncertainty-Aware Power System Expansion Planning via Gradient Descent,SE36,Optimization Under Uncertainty
+urban-mobility,keyword,1,627,,False,Optimizing on-demand ride-hailing services in two-sided coupled markets with impatient riders,SB52,Service Science
+urban-mobility,keyword,2,1667,,False,A Multi-Layer Depot-Hub Optimization Model for Resilient Crowdsourced Last-Mile Delivery,MA04,Supply Chain
+urban-mobility,keyword,3,380,,True,A Queueing-Theoretic Approximation of Truck–Drone Collaborative Delivery,SA61,TSL: Freight Transportation
+urban-mobility,keyword,4,2294,,False,Extraction or Efficiency? Designing Two-Part Courier Contracts in Last-Mile Delivery,MC02,Behavioral Operations Management Section
+urban-mobility,keyword,5,2541,,True,Training Feasibility Composition as a Design Variable in Learning-Based Electric Vehicle Routing,MC60,Freight Transportation
+urban-mobility,abstract,1,118,0.796,False,A two-stage optimization framework for fare discounts in hybrid ride-pooling systems with single- and multi-hop services,nan,
+urban-mobility,abstract,2,3567,0.789,False,"Admission, Routing, and Pricing Control in Queueing Systems and Ride-Hailing Platforms",TB24,Job Market Showcase
+urban-mobility,abstract,3,3742,0.782,True,Determining the Optimal Autonomous Vehicle Concentration in Ride-Hailing Fleets: A Simulation-Based Approach,TB63,TSL: Intelligent Transportation Systems
+urban-mobility,abstract,4,5027,0.776,False,"Harness the power of patience: Evaluating on-demand, reservation, and hybrid service models in ride-hailing",WB52,Service Science Society
+urban-mobility,abstract,5,627,0.773,False,Optimizing on-demand ride-hailing services in two-sided coupled markets with impatient riders,SB52,Service Science
+integer-programming,keyword,1,3003,,False,Integrality-Aware Benders Decomposition: Methods and Software (BendersX.jl),ME23,Job Market Showcase
+integer-programming,keyword,2,3618,,True,Exact Methods for Integrated No-Wait Batch Scheduling in Three-Stage Exchangeable-Chamber Additive Manufacturing Systems,TB36,Integer and Discrete Optimization
+integer-programming,keyword,3,3129,,False,Joint Optimization of Drone Base Station Locationing for Cross-Obstacle Coordinative Delivery with Riders,ME52,Service Science Society
+integer-programming,keyword,4,4715,,False,Stochastic Bilevel Optimization for the Network Design of Multimodal Transit Systems,WA28,Computing Society
+integer-programming,keyword,5,2420,,False,EnerGNN: Learning Energy Landscapes for Scalable Combinatorial Optimization with Hard Constraint Satisfaction,MC35,Machine Learning
+integer-programming,abstract,1,681,0.793,False,Air Service Hub Network Design for Express Delivery Operations.,SB62,Air Transportation Section
+integer-programming,abstract,2,2885,0.791,False,Air Service Hub Network Design for Express Delivery Operations,MD62,Air Transportation Section
+integer-programming,abstract,3,139,0.787,False,"Hexaly, Beyond Traditional MIP",nan,Exhibitor Workshop
+integer-programming,abstract,4,3586,0.768,False,Augmented Lagrangian Duality-based Intersection Cuts for Stochastic Integer Optimization,TB29,OPT: Global Optimization
+integer-programming,abstract,5,3036,0.758,True,Learning Parametric Valid Inequalities for Mixed-Integer Optimization,ME31,OPT: Integer and Discrete Optimization
+decisions-under-uncertainty,keyword,1,3882,,True,Multistage Distributionally Robust Optimization under Streaming Data,TC30,OPT: Optimization Under Uncertainty
+decisions-under-uncertainty,keyword,2,2378,,False,A Decision-Dependent Distributionally Robust Optimization Model for Proactive Mitigation of Infectious Disease Outbreaks,MC24,Job Market Showcase
+decisions-under-uncertainty,keyword,3,3058,,True,Distributionally Robust Statistical Modeling with Noncommutative Wasserstein Ambiguity Sets,ME36,Optimization Under Uncertainty
+decisions-under-uncertainty,keyword,4,3062,,True,Ordering and Inventory Planning under Distributionally Robust Optimization with Regime Switching,ME36,Optimization Under Uncertainty
+decisions-under-uncertainty,keyword,5,4465,,False,Research on Distributionally Robust Optimization of Overseas Warehouse Location under Risk Aversion,TE36,Integer and Discrete Optimization
+decisions-under-uncertainty,abstract,1,3903,0.816,False,Robust Out-of-Distribution Stochastic Optimization,TC35,Machine Learning
+decisions-under-uncertainty,abstract,2,3876,0.795,False,Distributionally Robust Optimization via Targeted Integral Probability Metrics for General Data Processes,TC29,OPT: Global Optimization
+decisions-under-uncertainty,abstract,3,3034,0.772,True,Residuals-Based Contextual Distributionally Robust Optimization with Decision-Dependent Uncertainty,ME30,OPT: Optimization Under Uncertainty
+decisions-under-uncertainty,abstract,4,3882,0.77,True,Multistage Distributionally Robust Optimization under Streaming Data,TC30,OPT: Optimization Under Uncertainty
+decisions-under-uncertainty,abstract,5,3591,0.759,True,A Scalable Shrinkage Heuristic for Wasserstein Distributionally Robust Optimization,TB30,OPT: Optimization Under Uncertainty
+market-design,keyword,1,4211,,False,Stable Matching with Predictions: Robustness and Efficiency under Pruned Preferences,TD39,Artificial Intelligence
+market-design,keyword,2,1655,,True,Sequential Static and Dynamic Matching Markets: School Choice and Billet Assignment,MA01,Auctions and Market Design Section
+market-design,keyword,3,412,,True,Stable Matching with Shortlists: The Cost of (A Little) Preference Correlation,SB01,Auctions and Market Design Section
+market-design,keyword,4,2071,,False,Estimation of Private Value Distributions in Markets from Field Data,MB27,Job Market Showcase
+market-design,keyword,5,1770,,False,Self-Funded Marketplaces: Mechanism Design for GenAI Content Ecosystems,MA28,Job Market Showcase
+market-design,abstract,1,4211,0.784,False,Stable Matching with Predictions: Robustness and Efficiency under Pruned Preferences,TD39,Artificial Intelligence
+market-design,abstract,2,3460,0.783,True,Optimizing for fairness in generalized kidney exchange - some empirical explorations,TB01,Auctions and Market Design Section
+market-design,abstract,3,1998,0.738,False,Optimizing for Fairness in Generalized Kidney Exchange: Theory and Computations,MB09,MSOM: Healthcare
+market-design,abstract,4,412,0.726,True,Stable Matching with Shortlists: The Cost of (A Little) Preference Correlation,SB01,Auctions and Market Design Section
+market-design,abstract,5,5014,0.72,True,Two-Sided Learning in Matching Markets with Interviews,WB41,Auctions and Market Design Section
+supply-chain,keyword,1,2059,,False,Risk Propagation in Climate-Sensitive Supply Chains: Temperature Triggers in Food Systems and Demand Lags in Healthcare Operations,MB24,Job Market Showcase
+supply-chain,keyword,2,4397,,False,Triumph of the Space: Urban Spatial Structure and Supply Chain Resilience,TE21,Decision Analysis Society
+supply-chain,keyword,3,1011,,False,Procurement Intelligence at the Design Stage: How Early Sourcing Input Prevents Supply Chain Risk in Project-Based Environments,SC61,Transportation Science and Logistics (TSL) Society
+supply-chain,keyword,4,3483,,False,Building Supply Chain Resilience Through Vertical Control,TB05,MSOM: Sustainable Operations
+supply-chain,keyword,5,805,,False,Optimality Gap of Tailored Base-Surge Policies Decays Exponentially in Regular-Source Lead Times for Dual-Sourcing Models.,SC13,Manufacturing and Service Operations Management (MSOM)
+supply-chain,abstract,1,3483,0.75,False,Building Supply Chain Resilience Through Vertical Control,TB05,MSOM: Sustainable Operations
+supply-chain,abstract,2,4826,0.691,False,Optimality Gap of TBS Policies Decays Exponential in the Regular-Source Lead Time for Dual-Sourcing Models,WA61,Transportation Science and Logistics (TSL) Society
+supply-chain,abstract,3,2431,0.689,False,On the Bullwhip Effect in Newsvendor Models with Cost Uncertainty and Soft Capacity,MC36,Optimization Under Uncertainty
+supply-chain,abstract,4,1452,0.685,False,The AI Supply Chain: Overproduction in Model Marketplaces,SE29,Job Market Showcase
+supply-chain,abstract,5,2939,0.677,False,Coordinating Perishable Product Supply Chains,ME05,MSOM: Sustainable Operations
+queueing,keyword,1,4518,,True,A Game-Theoretic Framework for Distributed Load Balancing: Static and Dynamic Game Models,TE48,Applied Probability Society
+queueing,keyword,2,3423,,False,Multi-Player Games and Queues,TA55,Telecommunications
+queueing,keyword,3,2572,,False,A Time-Indexed MIP for Print-on-Demand Job Scheduling,MC69,Practice Track
+queueing,keyword,4,3691,,True,Multiserver-Job Scheduling with Varying Resource Requirement,TB50,Applied Probability Society
+queueing,keyword,5,3813,,False,Coupling job scheduling with truck loading: A Branch-and-Check Approach,TC15,Manufacturing
+queueing,abstract,1,3691,0.768,True,Multiserver-Job Scheduling with Varying Resource Requirement,TB50,Applied Probability Society
+queueing,abstract,2,4874,0.753,False,On Gradient-Based Optimization of Transient Dynamics in Non-Stationary Mt/Mt/1 Queues,WB09,Health Applications Society
+queueing,abstract,3,1746,0.753,False,Dynamic Admission and Matching with Reusable Resources,MA21,Decision Analysis Society
+queueing,abstract,4,2928,0.75,False,On-Off Systems with Strategic Customers,ME03,MSOM: Service Operations
+queueing,abstract,5,3695,0.75,True,The Quality-Urgency Tradeoff in Service Systems with Impatient Customers,TB50,Applied Probability Society
+reliability,keyword,1,1749,,False,Statistical Process Monitoring of Multifractal Profiles,MA22,Decision Analysis Society
+reliability,keyword,2,3430,,False,A Murmuration of Turbines: Co-Optimizing Degradation and Production Under Wake Effects in Offshore Wind O and M,TA56,ENRE: Energy
+reliability,keyword,3,4145,,True,Reliability-centered predictive maintenance based on remaining useful life prediction for hard failures,TD26,"Quality, Statistics and Reliability"
+reliability,keyword,4,2346,,False,Feature-Wise Error Composition Analysis for Predictive Maintenance of Manufacturing Equipment,MC15,Manufacturing
+reliability,keyword,5,4105,,False,A Surrogate-Assisted Multi-Population Memetic Algorithm for Joint Production and Maintenance Scheduling in Stochastic Distributed Heterogeneous Flexible Job Shops,TD15,Manufacturing
+reliability,abstract,1,4145,0.764,True,Reliability-centered predictive maintenance based on remaining useful life prediction for hard failures,TD26,"Quality, Statistics and Reliability"
+reliability,abstract,2,1942,0.748,False,Manufacturing 4.0: Temporal anomaly detection of manufacturing devices,MA68,Practice Track
+reliability,abstract,3,2982,0.722,True,Degradation-Aware Workload Allocation and Maintenance Scheduling for Fleet Operations,ME19,"Quality, Statistics and Reliability Section"
+reliability,abstract,4,497,0.72,True,BEIFSurv: Bayesian Ensemble-Induced Finite Function-Space Survival Model for Multi-Sensor Data and Multi-Mode Failure Prediction,SB20,"Quality, Statistics and Reliability Section"
+reliability,abstract,5,2594,0.701,True,BEIFSurv: Bayesian Ensemble-Induced Finite Function-Space Survival Model for Multi-Sensor Data and Multi-Mode Failure Prediction.,MD Poster,"Quality, Statistics and Reliability Section"

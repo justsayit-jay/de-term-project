@@ -1,0 +1,195 @@
+{
+  "note": "Evaluation profiles for scripts/evaluate_recommendations.py. answer: what an attendee might reply to the profile page's opening question. relevant_tracks: a recommended presentation counts as relevant when its primary track contains one of these, in any letter case. summary and keywords are written by the interview model from the answer (--interview) and are not edited by hand.",
+  "keywords_by": {
+    "model": "claude-haiku-5-5",
+    "on": "2026-12-08"
+  },
+  "profiles": [
+    {
+      "label": "hospital-operations",
+      "answer": "I work on hospital operations: scheduling operating rooms and nurses, patient flow, and reducing waiting times in emergency departments.",
+      "relevant_tracks": [
+        "health"
+      ],
+      "summary": "The attendee works on hospital operations, looking for talks on operating room and nurse scheduling, patient flow, and reducing emergency department waiting times.",
+      "keywords": [
+        "operating room scheduling",
+        "nurse scheduling",
+        "patient flow",
+        "emergency department waiting time",
+        "hospital operations",
+        "healthcare scheduling",
+        "surgical scheduling",
+        "emergency department throughput"
+      ]
+    },
+    {
+      "label": "pricing",
+      "answer": "Dynamic pricing and revenue management, especially for airlines, hotels and online retail, including customer choice models and assortment planning.",
+      "relevant_tracks": [
+        "revenue management"
+      ],
+      "summary": "The attendee is looking for talks on dynamic pricing and revenue management, particularly for airlines, hotels and online retail, including customer choice models and assortment planning.",
+      "keywords": [
+        "dynamic pricing",
+        "revenue management",
+        "airline revenue management",
+        "hotel revenue management",
+        "online retail pricing",
+        "customer choice model",
+        "assortment optimization",
+        "assortment planning"
+      ]
+    },
+    {
+      "label": "power-systems",
+      "answer": "전력망 운영과 전력 시장을 연구합니다. 재생에너지의 변동성, 에너지 저장 장치, 발전기 기동정지 계획에 관심이 있습니다.",
+      "relevant_tracks": [
+        "electricity",
+        "energy"
+      ],
+      "summary": "The attendee studies power grid operations and electricity markets, focusing on renewable generation variability, energy storage devices, and generator unit commitment scheduling.",
+      "keywords": [
+        "power grid operations",
+        "electricity markets",
+        "renewable energy variability",
+        "energy storage",
+        "unit commitment",
+        "generator scheduling",
+        "stochastic optimization power systems",
+        "renewable integration"
+      ]
+    },
+    {
+      "label": "urban-mobility",
+      "answer": "Vehicle routing and last-mile delivery, ride-hailing and shared mobility, and charging of electric vehicle fleets.",
+      "relevant_tracks": [
+        "tsl",
+        "urban transportation",
+        "intelligent transportation",
+        "freight",
+        "logistics"
+      ],
+      "summary": "The attendee is looking for talks on vehicle routing and last-mile delivery, ride-hailing and shared mobility, and charging scheduling for electric vehicle fleets.",
+      "keywords": [
+        "vehicle routing problem",
+        "last-mile delivery",
+        "ride-hailing",
+        "shared mobility",
+        "ridesharing",
+        "electric vehicle fleet charging",
+        "electric vehicle routing",
+        "charging station scheduling"
+      ]
+    },
+    {
+      "label": "integer-programming",
+      "answer": "Algorithms for mixed-integer programming: branch and bound, cutting planes, and decomposition methods for large combinatorial problems.",
+      "relevant_tracks": [
+        "integer and discrete",
+        "computational optimization"
+      ],
+      "summary": "The attendee is looking for talks on algorithms for mixed-integer programming, focusing on branch and bound, cutting planes, and decomposition methods for large combinatorial problems.",
+      "keywords": [
+        "mixed-integer programming",
+        "branch and bound",
+        "cutting planes",
+        "decomposition methods",
+        "large-scale combinatorial optimization",
+        "Benders decomposition",
+        "Dantzig-Wolfe decomposition",
+        "integer programming algorithms"
+      ]
+    },
+    {
+      "label": "decisions-under-uncertainty",
+      "answer": "Making decisions when the data are uncertain: robust and distributionally robust optimization, stochastic programming and chance constraints.",
+      "relevant_tracks": [
+        "optimization under uncertainty"
+      ],
+      "summary": "The attendee is looking for talks on decision-making under data uncertainty, specifically robust and distributionally robust optimization, stochastic programming, and chance constraints.",
+      "keywords": [
+        "distributionally robust optimization",
+        "robust optimization",
+        "stochastic programming",
+        "chance constraints",
+        "decision making under uncertainty",
+        "two-stage stochastic programming",
+        "ambiguity set",
+        "uncertainty set"
+      ]
+    },
+    {
+      "label": "market-design",
+      "answer": "Auctions, matching markets and mechanism design, for example school choice, kidney exchange and online advertising auctions.",
+      "relevant_tracks": [
+        "auctions and market design"
+      ],
+      "summary": "The attendee is looking for talks on auctions, matching markets and mechanism design, with applications such as school choice, kidney exchange and online advertising auctions.",
+      "keywords": [
+        "auction design",
+        "matching markets",
+        "mechanism design",
+        "school choice",
+        "kidney exchange",
+        "online advertising auctions",
+        "market design",
+        "stable matching"
+      ]
+    },
+    {
+      "label": "supply-chain",
+      "answer": "Inventory management and supply chain resilience: sourcing from several suppliers, disruptions, and the bullwhip effect.",
+      "relevant_tracks": [
+        "supply chain"
+      ],
+      "summary": "The attendee is looking for talks on inventory management and supply chain resilience, especially multi-supplier sourcing under disruption risk and the bullwhip effect.",
+      "keywords": [
+        "inventory management",
+        "supply chain resilience",
+        "multi-sourcing",
+        "multiple suppliers",
+        "supply disruption",
+        "bullwhip effect",
+        "dual sourcing",
+        "supply chain risk"
+      ]
+    },
+    {
+      "label": "queueing",
+      "answer": "Queueing theory and stochastic networks: heavy-traffic analysis, load balancing in server farms, and scheduling of jobs.",
+      "relevant_tracks": [
+        "applied probability"
+      ],
+      "summary": "The attendee is looking for talks on queueing theory and stochastic networks, especially heavy-traffic analysis, load balancing in server farms, and job scheduling.",
+      "keywords": [
+        "queueing theory",
+        "stochastic networks",
+        "heavy-traffic analysis",
+        "load balancing",
+        "server farms",
+        "job scheduling",
+        "scheduling queueing systems",
+        "diffusion approximation"
+      ]
+    },
+    {
+      "label": "reliability",
+      "answer": "Reliability and quality engineering: degradation modelling, predictive maintenance, statistical process monitoring and design of experiments.",
+      "relevant_tracks": [
+        "quality, statistics and reliability"
+      ],
+      "summary": "The attendee is looking for talks on reliability and quality engineering, including degradation modelling, predictive maintenance, statistical process monitoring and design of experiments.",
+      "keywords": [
+        "degradation modeling",
+        "predictive maintenance",
+        "statistical process monitoring",
+        "design of experiments",
+        "reliability engineering",
+        "quality engineering",
+        "remaining useful life",
+        "control charts"
+      ]
+    }
+  ]
+}

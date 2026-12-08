@@ -252,6 +252,22 @@ def closest(ids, vectors, own, count):
             [float(best[row]) for row in top])
 
 
+def toward(ids, vectors, own, count):
+    """The items closest in abstract to the items in `own` taken together, these included: their ids and scores.
+
+    The items in `own` are compared as one direction, the mean of their vectors, so an item ranks high when
+    it is close to what they share and not merely to one of them.
+    """
+    row_of = {item: row for row, item in enumerate(ids.tolist())}
+    rows = [row_of[item] for item in own if item in row_of]
+    if not rows:
+        return [], []
+    centre = vectors[rows].mean(axis=0)
+    scores = vectors @ (centre / np.linalg.norm(centre))
+    top = np.argsort(-scores, kind="stable")[:count]
+    return [int(ids[row]) for row in top], [float(scores[row]) for row in top]
+
+
 def report():
     """Print what the rules decide on the loaded program."""
     import psycopg
