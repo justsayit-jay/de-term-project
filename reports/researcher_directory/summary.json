@@ -1,0 +1,185 @@
+{
+  "people": 804,
+  "profiles": {
+    "orcid": {
+      "before": 180,
+      "after": 424,
+      "new": 244,
+      "open": 380,
+      "conflict": 0
+    },
+    "scholar": {
+      "before": 447,
+      "after": 451,
+      "new": 4,
+      "open": 353,
+      "conflict": 0
+    },
+    "any": {
+      "before": 513,
+      "after": 561,
+      "new": 48
+    },
+    "both": {
+      "before": 114,
+      "after": 314,
+      "new": 200
+    }
+  },
+  "ror": {
+    "people": 803,
+    "all_credits_people": 803,
+    "credits": 1956,
+    "total_credits": 1958,
+    "forms": 478,
+    "total_forms": 479,
+    "organizations": 216,
+    "multi_credits": 2,
+    "pilot_people": 50,
+    "additional_people": 753
+  },
+  "academic": {
+    "people_with_works": 597,
+    "author_works": 11168,
+    "unique_dois": 5636,
+    "people_with_dois": 480,
+    "people_with_positions": 323,
+    "positions": 720,
+    "people_with_pages": 329,
+    "people_with_keywords": 32,
+    "people_with_citations": 446
+  },
+  "original_overlap": {
+    "orcid": {
+      "before": 124,
+      "after": 231,
+      "new": 107,
+      "open": 269,
+      "conflict": 0
+    },
+    "scholar": {
+      "before": 219,
+      "after": 221,
+      "new": 2,
+      "open": 279,
+      "conflict": 0
+    },
+    "any": {
+      "before": 268,
+      "after": 296,
+      "new": 28
+    },
+    "both": {
+      "before": 75,
+      "after": 156,
+      "new": 81
+    }
+  },
+  "as_of_kst": "2026-12-12",
+  "baseline_commit": "4b8211c686661eb2c485b2e4c55420851139cae9",
+  "scholar_access_exceptions": [
+    {
+      "id": 383,
+      "name": "Kuofu Liu",
+      "status": "unresolved",
+      "access": {
+        "url": "https://scholar.google.com/citations?user=dDHnI24AAAAJ",
+        "http_status": 404,
+        "observed_at": "2026-12-11T16:23:37.418203+00:00"
+      }
+    },
+    {
+      "id": 431,
+      "name": "Mohammad Mahdi Ahmadi",
+      "status": "existing",
+      "access": {
+        "url": "https://scholar.google.com/citations?user=QCzh1QsAAAAJ",
+        "http_status": 404,
+        "observed_at": "2026-12-11T16:23:40.755241+00:00"
+      }
+    }
+  ],
+  "archive_sha256": "fd342098a377330a0cef8ab4d77c49e7ed4a70178a38e41267e03c6e51e72fd1",
+  "credits_by_edition": {
+    "informs-annual-2025": 954,
+    "informs-annual-2026": 1004
+  },
+  "in_both_editions": 776,
+  "collection": {
+    "crossref-title": {
+      "items": 992,
+      "requests": 992,
+      "http_200": 992
+    },
+    "crossref-peer": {
+      "items": 414,
+      "requests": 414,
+      "http_200": 414
+    },
+    "datacite": {
+      "items": 624,
+      "requests": 629,
+      "http_200": 628
+    },
+    "registry": {
+      "items": 804,
+      "requests": 765,
+      "http_200": 765
+    },
+    "records": {
+      "items": 4355,
+      "requests": 4355,
+      "http_200": 4355
+    },
+    "academic_directory": {
+      "queries": 653,
+      "people": 653,
+      "with_results": 652
+    },
+    "public_scholar_index": {
+      "queries": 355,
+      "people": 355,
+      "with_results": 0
+    },
+    "research_team_or_title": {
+      "queries": 524,
+      "people": 524,
+      "with_results": 515
+    },
+    "institutional_directory": {
+      "queries": 98,
+      "people": 98,
+      "with_results": 83
+    },
+    "academic_pages": {
+      "people_with_requests": 787,
+      "distinct_requested_urls": 3914,
+      "successful_urls": 3288
+    },
+    "ror": {
+      "printed_queries": 479
+    }
+  },
+  "scholar_recheck": {
+    "previous_links": 448,
+    "checked": 356,
+    "new": 3,
+    "decisions": {
+      "no_candidate": 110,
+      "insufficient": 185,
+      "confirmed": 3,
+      "different_owner": 52,
+      "unavailable": 5,
+      "existing_profile": 1
+    },
+    "queries": 1082,
+    "title_queries": 712,
+    "pages": 1664,
+    "individual_profile_reads": 52,
+    "after": 451,
+    "existing_accounts_reused": 1,
+    "directory_entries_gaining_access": 4,
+    "entries_with_access": 452,
+    "remaining": 352
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "population": 500,
+  "sample": 50,
+  "seed": "informs-profile-pilot-v1/",
+  "baseline_commit": "4b8211c686661eb2c485b2e4c55420851139cae9",
+  "coverage": {
+    "orcid": {
+      "before": 12,
+      "new": 9,
+      "after": 21,
+      "unresolved": 29,
+      "conflict": 0
+    },
+    "scholar": {
+      "before": 21,
+      "new": 0,
+      "after": 21,
+      "unresolved": 29,
+      "conflict": 0
+    },
+    "affiliations": {
+      "credits": 119,
+      "matched_credits": 119,
+      "raw_forms": 56,
+      "matched_forms": 56,
+      "organizations": 45,
+      "people_fully_matched": 50
+    },
+    "people_with_any_new_link": 9
+  },
+  "pilot_results_sha256": "6c42553137d2d9f90cd5fac0c89f762e6db137e829b0a97440473c6e59cc4c7c"
+}
