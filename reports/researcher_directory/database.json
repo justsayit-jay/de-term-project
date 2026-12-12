@@ -1,0 +1,116 @@
+{
+  "verified_at_utc": "2026-12-12T05:05:48.944747+00:00",
+  "dataset_sha256": "2ef38b1b7c46b28a4ead9cc0fd28c9d3052a1a9747b8215782afb7dab6b21065",
+  "initial_publication": {
+    "dataset_sha256": "a41dbdd8c2b351008827a6c43b1bc44003f0d5b05c648fc8c70e5a144af42434",
+    "database": "informs_sample",
+    "committed": true,
+    "researchers_added": 248,
+    "credit_assignments_added": 572,
+    "researcher_profiles_written": 804
+  },
+  "institutional_update": {
+    "database": "informs_sample",
+    "committed": true,
+    "researchers_added": 0,
+    "credit_assignments_added": 0,
+    "researcher_profiles_written": 122
+  },
+  "replay": {
+    "database": "informs_sample",
+    "committed": true,
+    "researchers_added": 0,
+    "credit_assignments_added": 0,
+    "researcher_profiles_written": 0
+  },
+  "readback": {
+    "researchers": 804,
+    "orcid": 424,
+    "scholar": 451,
+    "any_profile": 561,
+    "credits": 1958,
+    "ror_credits": 1956,
+    "ror_organizations": 216,
+    "researcher_works": 11168,
+    "unique_dois": 5636,
+    "positions": 720,
+    "sql_directory_search": true,
+    "streamlit_profile_links": true
+  },
+  "report_check": {
+    "initial": "1–25 of 804 researchers",
+    "search": "1–1 of 1 researchers",
+    "scholarLinked": true,
+    "openRor": "Yi Zhang",
+    "counts": {
+      "recheck": "1–25 of 356 researchers",
+      "recheck_connected": "1–4 of 4 researchers",
+      "recheck_open": "1–25 of 352 researchers"
+    },
+    "alias": true,
+    "named": true,
+    "javascriptErrors": 0
+  },
+  "prior_directory_verification": {
+    "verified_at_utc": "2026-12-11 16:48:29 UTC",
+    "dataset_sha256": "5b0b2b3b15b0ef1385e6fd78d5eb23cee3917a62ab5b5fbfda047b4df5ed4224",
+    "replay": {
+      "database": "informs_sample",
+      "committed": true,
+      "researchers_added": 0,
+      "credit_assignments_added": 0,
+      "researcher_profiles_written": 0
+    },
+    "readback": {
+      "researchers": 804,
+      "orcid": 424,
+      "scholar": 448,
+      "any_profile": 561,
+      "credits": 1958,
+      "ror_credits": 1956,
+      "ror_organizations": 216,
+      "researcher_works": 11168,
+      "unique_dois": 5636,
+      "positions": 720,
+      "sql_directory_search": true,
+      "streamlit_profile_links": true
+    },
+    "report_check": {
+      "initial": "1–25 of 804 researchers",
+      "search": "1–1 of 1 researchers",
+      "scholarLinked": true,
+      "openRor": "Yi Zhang",
+      "javascriptErrors": 0
+    },
+    "database_enabled_tests": 44
+  },
+  "scholar_recheck_publications": [
+    {
+      "database": "informs_sample",
+      "committed": true,
+      "researchers_added": 0,
+      "credit_assignments_added": 0,
+      "researcher_profiles_written": 356
+    },
+    {
+      "database": "informs_sample",
+      "committed": true,
+      "researchers_added": 0,
+      "credit_assignments_added": 0,
+      "researcher_profiles_written": 9
+    }
+  ],
+  "scholar_recheck": {
+    "checked_decisions": 356,
+    "all_direct_account_owners_verified": 804,
+    "distinct_scholar_accounts": 451,
+    "entries_with_scholar_link": 452,
+    "open_after_recheck": 352,
+    "streamlit_new_and_alternate_name": true
+  },
+  "regression_tests": {
+    "discovered": 186,
+    "skipped": 52,
+    "successful": true
+  }
+}

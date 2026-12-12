@@ -4,6 +4,8 @@ Explore the INFORMS 2026 conference program, MiraSmart presentation details, and
 
 To share a browser link with other attendees, follow the [Streamlit Community Cloud and Neon deployment guide](docs/deployment.md).
 
+The [researcher identity and affiliation review](docs/data-decisions/researcher-identity-enrichment.md) documents how conference credits, ROR records, ORCID iDs and Google Scholar accounts were reconciled across the two meetings.
+
 ## 클론 후 전체 DB 복원하기
 
 PostgreSQL 18 서버와 같은 버전의 클라이언트 도구를 준비한다. [전체 DB 백업](db/informs_2026.dump)은 PostgreSQL 18.6에서 생성하고 빈 DB에 복원해 검증했다. 복원에는 Python이나 외부 API 키가 필요 없다.
